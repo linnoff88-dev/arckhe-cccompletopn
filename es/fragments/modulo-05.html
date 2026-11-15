@@ -1,0 +1,200 @@
+<header class="hero"><div class="hero-inner">
+<div>
+<p class="kicker">Claude Code para Personas Normales · Módulo 5</p>
+<h1>Lo que recuerda la IA<br/><em>y qué vale la pena automatizar</em></h1>
+<p class="promise">Al final de este módulo podrás explicar la diferencia entre la memoria automática de Claude Code y tu CLAUDE.md, decidir qué proceso de tu trabajo conviene automatizar primero usando la lógica del cuello de botella y definir una sola métrica que demuestre si funcionó, sin necesitar nada más de lo que ya tienes hoy.</p>
+<p class="why">Ya corriges lo mismo en cada conversación con la IA y, cuando piensas en automatizar algo de tu trabajo, no sabes por dónde empezar ni cómo sabrás después si realmente valió la pena el esfuerzo.</p>
+<p class="cue"><span class="arw">↓</span> rol para estudiar</p>
+</div>
+<div class="herofig"><svg aria-hidden="true" fill="none" viewbox="0 0 300 240">
+<rect height="18" rx="3" stroke="var(--ink-soft)" stroke-width="2.5" width="26" x="24" y="70"></rect>
+<line stroke="var(--ink-soft)" stroke-width="2.5" x1="50" x2="70" y1="79" y2="79"></line>
+<path d="M70 79 C 95 79, 100 110, 120 118 C 145 128, 150 95, 168 100 C 180 103, 178 118, 168 122 C 155 127, 160 150, 185 155 C 210 160, 220 140, 240 148" stroke="var(--accent)" stroke-linecap="round" stroke-width="4"></path>
+<path d="M232 150 L246 195 L288 195 L296 150 Z" stroke="var(--ink-soft)" stroke-linejoin="round" stroke-width="2.5"></path>
+<line stroke="var(--ink-soft)" stroke-width="2" x1="228" x2="300" y1="150" y2="150"></line>
+<circle cx="256" cy="205" fill="var(--warm)" r="3"></circle>
+<circle cx="270" cy="211" fill="var(--warm)" r="2.5"></circle>
+<line stroke="var(--line2)" stroke-width="1.5" x1="10" x2="290" y1="205" y2="205"></line>
+<rect height="32" rx="3" stroke="var(--warm)" stroke-width="2" width="44" x="118" y="28"></rect>
+<line stroke="var(--warm)" stroke-width="1.5" x1="126" x2="154" y1="39" y2="39"></line>
+<line stroke="var(--warm)" stroke-width="1.5" x1="126" x2="148" y1="48" y2="48"></line>
+</svg></div>
+</div></header>
+<div class="layout">
+<div class="col">
+<section class="step" data-fig="1" data-kind="ferramenta">
+<h2><span class="n">01</span> Claude Code aprende por sí solo — hasta cierto punto</h2>
+<p>Después de un tiempo de uso, Claude Code empieza a escribir por su cuenta los datos que aprendió sobre ti y tu trabajo, sin que se lo pidas. Esta <span class="gterm" data-def="Um recurso do Claude Code que, depois de um tempo de uso, escreve sozinho os fatos que aprendeu sobre você e seu trabalho, num arquivo separado — sem você precisar repetir tudo de novo toda conversa." tabindex="0">memoria automática</span> guarda cada dato aprendido en un archivo propio y breve, dentro de una carpeta exclusiva: en el caso de quien grabó este curso, ya son 72 archivos individuales, cada uno con un nombre que explica de qué trata, como «cómo le gusta a Noel que organice los recordatorios» o «cómo funciona la estructura de la empresa». Al inicio de cada archivo hay una etiqueta breve que indica si se trata de una preferencia, una corrección o una referencia, y un archivo índice las reúne todas.</p>
+<p>Para comprobar si está activada —viene activada de forma predeterminada— hay un comando específico que muestra el estado, pero solo aparece en la versión de Claude Code que funciona con comandos de texto escritos en una pantalla, no en la aplicación más sencilla, con ventanas y botones. Una contadora independiente que corrige tres veces a Claude Code sobre cómo prefiere que se separen las facturas por cliente no tendrá que corregirlo una cuarta vez: después de algunas sesiones, eso ya quedó como un dato recordado. Lo mismo ocurre con un profesor que siempre repite el mismo criterio de evaluación: la memoria automática aprende ese patrón por sí sola.</p>
+<div class="qbefore-after">
+<div class="qba-col qba-before"><p class="qba-lbl">Antes</p><p class="qba-txt">Repites el mismo contexto —tus preferencias, tu forma de organizarte, la corrección que haces siempre— en prácticamente cada conversación nueva.</p></div>
+<div class="qba-col qba-depois"><p class="qba-lbl">Después</p><p class="qba-txt">Lo que corregiste se convierte por sí solo en un dato recordado: la próxima vez, Claude Code ya lo sabe, sin que tengas que repetirlo.</p></div>
+<p class="qba-saldo"><b>Saldo:</b> menos tiempo repitiendo lo obvio, más sesiones que ya empiezan donde terminó la anterior.</p>
+</div>
+<div class="mobfig" data-mobfig="1"></div>
+<button class="readbtn" data-read="s1">marcar como leído</button>
+</section>
+<section class="step" data-fig="2" data-kind="fundamento">
+<h2><span class="n">02</span> Regla, hecho aprendido o mapa: tres capas diferentes</h2>
+<p>Es fácil confundir tres cosas que parecen la misma "memoria", pero cumplen funciones diferentes. El CLAUDE.md son las <b>reglas</b> que escribes: lo que la IA siempre debe hacer, a tu manera, sin excepciones. El archivo de memoria automática contiene los <b>hechos aprendidos</b> — preferencias corregidas, decisiones tomadas, referencias guardadas, escritas por la propia IA con el tiempo. Y hay una tercera capa, más grande: un <span class="gterm" data-def="Uma coleção organizada de documentos em texto simples que guarda o conhecimento de um negócio ou área inteira, escrita de um jeito que tanto uma pessoa quanto uma IA conseguem consultar rapidamente." tabindex="0">segundo cerebro</span> — un mapa de todo el negocio, no solo de tus preferencias personales (este curso profundiza en esta idea en el módulo 8). CLAUDE.md funciona como un enrutador: cuando la IA no sabe algo de inmediato, indica dónde buscar más: en la memoria, en el mapa general, en los proyectos.</p>
+<p>La idea del segundo cerebro viene de una publicación que se volvió viral: en vez de usar bases de datos tecnológicas complicadas, basta con organizar documentos en texto simple. El propio modelo puede mantener índices y resúmenes, y navegar entre ellos sin perderse, incluso entre cien artículos o medio millón de palabras. Un caso real citado: alguien organizó 383 archivos sueltos y más de cien transcripciones de reuniones en una wiki compacta, y el gasto de «munición de lectura» de la IA en cada consulta (del que dependen el costo y la velocidad) bajó un 95%.</p>
+<p>Un coordinador de RR. HH. que tiene las políticas internas dispersas en quince archivos sueltos gana mucho más al organizarlo todo en un único lugar fácil de recorrer que corrigiendo a la IA sesión tras sesión; una consultora freelance que atiende a doce clientes distintos solo evita confundir el contexto de un cliente con el de otro si cuenta con este mapa más amplio, y no solo con la memoria automática de preferencias generales.</p>
+<div class="mobfig" data-mobfig="2"></div>
+<button class="readbtn" data-read="s2">marcar como leído</button>
+</section>
+<section class="step" data-fig="3" data-kind="fundamento">
+<h2><span class="n">03</span> Antes de automatizar, encuentra el cuello de botella</h2>
+<p>Piensa en tu negocio como una tubería de agua: los pedidos y los clientes entran por un lado, atraviesan el proceso y, por el otro, sale el resultado —el trabajo entregado, la ganancia. En algún punto de esta tubería siempre hay un cuello de botella, un <span class="gterm" data-def="O ponto mais apertado de um processo — aquele que trava tudo o que vem depois dele, mesmo que o resto funcione bem." tabindex="0">cuello de botella</span>, que limita cuánto puede pasar, sin importar qué tan bien funcione el resto. Automatizar una parte del conducto que ya fluye bien no cambia lo que sale del otro lado: solo cambiar el cuello de botella, cuando se destraba, modifica el resultado final.</p>
+<p>La pregunta que revela dónde está: «Si mañana tuviera cinco veces más clientes, ¿qué se rompería primero?». Esta pregunta te obliga a trazar el proceso real, en vez de adivinar. Y después de destrabar un cuello de botella, pasa más agua por el conducto y aparece el siguiente atasco en otro lugar. Es un ciclo sin fin, pero cada vuelta te da una ruta clara para saber por dónde seguir.</p>
+<div class="qanchor"><p>La restricción es el único lugar donde el trabajo realmente se acumula; automatizar el resto es solo mantenerse ocupado.</p></div>
+<p>La dueña de una tienda pequeña descubre, al hacer esta pregunta, que el cuello de botella no es vender más, sino poder responder a tiempo los pedidos que ya llegan por WhatsApp para no perder la venta. Un contador independiente descubre que el cuello de botella no es cerrar las cuentas más rápido, sino el tiempo que pierde esperando a que los clientes reúnan los documentos correctos.</p>
+<div class="mobfig" data-mobfig="3"></div>
+<button class="readbtn" data-read="s3">marcar como leído</button>
+</section>
+<section class="step" data-fig="4" data-kind="fundamento">
+<h2><span class="n">04</span> Una sola métrica, definida antes de empezar</h2>
+<p>Todo proyecto o automatización necesita una <span class="gterm" data-def="O número único que todo mundo concorda, antes de começar, que vai provar se aquele projeto ou automação deu certo — não uma sensação, um número." tabindex="0">métrica principal</span> — definida antes de construir cualquier cosa, no después. Volviendo al ejemplo de la tubería: si el cuello de botella identificado es "entran pocos pedidos" (digamos, cinco por semana), la métrica clave pasa a ser "quince por semana". Sin acordar ese número de antemano, nadie sabe, meses después, si la automatización valió el esfuerzo; medir el retorno de una automatización no es tan directo como "gasté X en anuncios, entró Y de ingresos".</p>
+<p>Una profesora que decide automatizar parte de la corrección de exámenes solo sabrá si valió la pena si, antes de empezar, define el número: por ejemplo, pasar de tres horas a una hora por grupo. Una consultora freelance que automatiza el seguimiento de propuestas enviadas necesita la misma claridad previa: la métrica puede ser la tasa de respuesta de los clientes, no "parece que está funcionando mejor".</p>
+<div class="mobfig" data-mobfig="4"></div>
+<button class="readbtn" data-read="s4">marcar como leído</button>
+</section>
+<section class="step" data-fig="5" data-kind="fundamento">
+<h2><span class="n">05</span> No automatizas lo que no puedes dibujar en papel</h2>
+<p>Si tu trabajo todavía no tiene la escala necesaria para pensar en cuellos de botella formales, hay un ejercicio más sencillo: escribir, literalmente en un papel, qué procesos y herramientas usas cada semana, qué se repite y cuáles son tus <span class="gterm" data-def="O evento que dispara uma tarefa — um pedido chegando, um chamado de suporte abrindo, um e-mail novo caindo na caixa de entrada." tabindex="0">disparadores</span> — qué sucede para que actúes. Esto suele revelar de cinco a diez procesos candidatos; elige el que ocurre con más frecuencia, a menos que sea demasiado arriesgado intervenir en él ahora.</p>
+<p>No importa qué tan bueno sea el modelo de IA que hay detrás: sin un conocimiento profundo del proceso y la experiencia que solo tú tienes sobre tu propio trabajo, la IA no hace nada significativo con los datos de tu negocio. Es la misma lógica detrás de la frase atribuida a Abraham Lincoln: "si tuviera seis horas para derribar un árbol, pasaría las primeras cuatro afilando el hacha". El tiempo que dedicas a mapear y planificar antes de automatizar vale mucho más que saltar directamente a la ejecución.</p>
+<div class="quiz" data-answer="b">
+<p class="qk">Ponte a prueba</p>
+<p class="q">Antes de automatizar cualquier proceso de tu trabajo, ¿cuál de estos pasos va primero?</p>
+<button class="opt" data-k="a">elegir la herramienta de IA más avanzada disponible</button>
+<button class="opt" data-fb="Sem mapear o processo real, a IA não tem o que usar — é a mesma lógica de afiar o machado antes de derrubar a árvore: o tempo gasto mapeando vale mais do que pular direto pra execução." data-k="b">mapear el proceso real en papel y encontrar el cuello de botella, aunque cueste trabajo</button>
+<button class="opt" data-k="c">preguntarle a la propia IA qué proceso automatizar primero, sin darle ningún contexto</button>
+<p class="qfb"></p>
+</div>
+<p>Una profesora que traza en papel las etapas de la corrección — leer, comparar con la clave de respuestas, poner la calificación, escribir el comentario — descubre con claridad qué etapa vale la pena delegar a la IA. Un coordinador de RR. HH. que traza las etapas de selección de currículums antes de automatizar cualquier parte evita automatizar justo la etapa equivocada.</p>
+<div class="mobfig" data-mobfig="5"></div>
+<button class="readbtn" data-read="s5">marcar como leído</button>
+</section>
+<section class="practice" data-mode="tarefa" data-practice="p1">
+<p class="pk">Practica ahora <span class="pcount">0/2 completados</span></p>
+<h3 class="ph">Encuentra tu cuello de botella y escribe tu métrica norte</h3>
+<p class="pgoal">Meta: enumerar tus procesos de la semana, marcar el cuello de botella más urgente y escribir la única métrica que demostrará si resolverlo valió la pena. ~10 min.</p>
+<p class="psafe">Nada de esto cambia nada en tu trabajo real: es solo una lista en papel o en una aplicación de notas. ¿No te gustó el resultado? Táchalo y empieza de nuevo.</p>
+<p>A continuación tienes un modelo listo, como una ficha con espacios en blanco. Solo tienes que completar lo que está marcado entre <b>&lt; &gt;</b>.</p>
+<div class="pcodewrap"><button class="pcopy" type="button">copiar</button><pre class="pcode">Meu cano esta semana:
+- Processos e ferramentas que uso toda semana: &lt;liste de 3 a 5&gt;
+- O que mais se repete ou trava: &lt;o que acontece com mais frequência&gt;
+- Se amanhã eu tivesse 5x mais clientes/alunos/pedidos, o que quebraria primeiro: &lt;seu gargalo&gt;
+
+Minha métrica norte pra esse gargalo: &lt;o número que prova que deu certo, ex.: "de 5 pra 15 por semana"&gt;</pre></div>
+<ol class="psteps">
+<li><label><input data-ptask="1" type="checkbox"/> Completa el modelo de arriba con una semana real tuya, sin adornarla.</label></li>
+<li><label><input data-ptask="2" type="checkbox"/> Vuelve a leer en voz alta la métrica principal. Si no es un único número claro, reescríbela hasta que lo sea.</label></li>
+</ol>
+<p class="pdone">Acabas de hacer, en la práctica, lo que distingue a quien automatiza por casualidad de quien automatiza lo que realmente importa: encontraste el cuello de botella correcto y decidiste cómo sabrás si funcionó.</p>
+</section>
+</div>
+<aside class="rail"><div class="railsticky">
+<div class="figstage">
+<div class="fig on" data-cap="&lt;b&gt;Fig.&lt;/b&gt; cada fato aprendido vira um arquivo próprio, reunido num índice — a memória automática" data-fig="1"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<rect height="20" rx="3" stroke="var(--line2)" stroke-width="2" width="26" x="20" y="30"></rect>
+<rect height="20" rx="3" stroke="var(--line2)" stroke-width="2" width="26" x="20" y="60"></rect>
+<rect height="20" rx="3" stroke="var(--line2)" stroke-width="2" width="26" x="20" y="90"></rect>
+<rect height="20" rx="3" stroke="var(--line2)" stroke-width="2" width="26" x="20" y="120"></rect>
+<text fill="var(--muted)" font-family="var(--mono)" font-size="7" text-anchor="middle" x="33" y="44">.md</text>
+<text fill="var(--muted)" font-family="var(--mono)" font-size="7" text-anchor="middle" x="33" y="74">.md</text>
+<text fill="var(--muted)" font-family="var(--mono)" font-size="7" text-anchor="middle" x="33" y="104">.md</text>
+<text fill="var(--muted)" font-family="var(--mono)" font-size="7" text-anchor="middle" x="33" y="134">.md</text>
+<path d="M50 40 L110 95" stroke="var(--line2)" stroke-width="1.5"></path>
+<path d="M50 70 L110 95" stroke="var(--line2)" stroke-width="1.5"></path>
+<path d="M50 100 L110 95" stroke="var(--line2)" stroke-width="1.5"></path>
+<path d="M50 130 L110 95" stroke="var(--line2)" stroke-width="1.5"></path>
+<rect height="34" rx="8" stroke="var(--accent)" stroke-width="2.5" width="90" x="112" y="78"></rect>
+<text fill="var(--accent)" font-family="var(--mono)" font-size="9.5" text-anchor="middle" x="157" y="99">memory.md</text>
+</svg></div>
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; regra, fato aprendido e mapa do negócio — três camadas, três funções diferentes" data-fig="2"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<rect height="34" rx="8" stroke="var(--accent)" stroke-width="2.5" width="140" x="40" y="24"></rect>
+<text fill="var(--accent)" font-family="var(--mono)" font-size="9.5" text-anchor="middle" x="110" y="45">CLAUDE.md · reglas</text>
+<path d="M110 58 L110 76" stroke="var(--line2)" stroke-width="2"></path>
+<path d="M110 76 L102 68 M110 76 L118 68" stroke="var(--line2)" stroke-width="2"></path>
+<rect height="34" rx="8" stroke="var(--warm)" stroke-width="2.5" width="140" x="40" y="80"></rect>
+<text fill="var(--warm)" font-family="var(--mono)" font-size="9" text-anchor="middle" x="110" y="101">memory.md · hechos</text>
+<path d="M110 114 L110 132" stroke="var(--line2)" stroke-width="2"></path>
+<path d="M110 132 L102 124 M110 132 L118 124" stroke="var(--line2)" stroke-width="2"></path>
+<rect height="34" rx="8" stroke="var(--ink-soft)" stroke-width="2.5" width="140" x="40" y="136"></rect>
+<text fill="var(--muted)" font-family="var(--mono)" font-size="9" text-anchor="middle" x="110" y="157">wiki · todo el negocio</text>
+</svg></div>
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; o cano tem um aperto — o gargalo é o que decide quanto passa, não o resto do cano" data-fig="3"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<rect height="28" stroke="var(--line2)" stroke-width="2.5" width="60" x="10" y="86"></rect>
+<path d="M70 86 L120 96 L120 104 L70 114 Z" stroke="var(--warm)" stroke-linejoin="round" stroke-width="2.5"></path>
+<rect height="16" stroke="var(--line2)" stroke-width="2.5" width="90" x="120" y="92"></rect>
+<text fill="var(--muted)" font-family="var(--mono)" font-size="9" text-anchor="middle" x="40" y="70">clientes</text>
+<text fill="var(--warm)" font-family="var(--mono)" font-size="9" text-anchor="middle" x="95" y="130">cuello de botella</text>
+<text fill="var(--muted)" font-family="var(--mono)" font-size="9" text-anchor="middle" x="165" y="70">ganancia</text>
+<circle cx="25" cy="100" fill="var(--ink-soft)" r="3"></circle>
+<circle cx="45" cy="100" fill="var(--ink-soft)" r="3"></circle>
+<circle cx="150" cy="100" fill="var(--accent)" r="3"></circle>
+</svg></div>
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; um único número, combinado antes de começar — é ele que prova se o gargalo foi resolvido" data-fig="4"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<circle cx="110" cy="90" r="60" stroke="var(--line2)" stroke-width="2"></circle>
+<circle cx="110" cy="90" r="38" stroke="var(--line2)" stroke-width="2"></circle>
+<circle cx="110" cy="90" r="16" stroke="var(--accent)" stroke-width="2.5"></circle>
+<circle cx="110" cy="90" fill="var(--accent)" r="4"></circle>
+<text fill="var(--accent)" font-family="var(--mono)" font-size="9.5" text-anchor="middle" x="110" y="168">5 → 15 pedidos/semana</text>
+</svg></div>
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; escrever no papel revela de 5 a 10 processos — o mais frequente é o candidato certo" data-fig="5"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<rect height="150" rx="6" stroke="var(--ink-soft)" stroke-width="2" width="130" x="30" y="20"></rect>
+<line stroke="var(--line2)" stroke-width="2" x1="46" x2="144" y1="46" y2="46"></line>
+<line stroke="var(--line2)" stroke-width="2" x1="46" x2="144" y1="72" y2="72"></line>
+<rect fill="none" height="24" rx="4" stroke="var(--warm)" stroke-width="2.5" width="112" x="40" y="90"></rect>
+<line stroke="var(--warm)" stroke-width="2" x1="46" x2="144" y1="102" y2="102"></line>
+<line stroke="var(--line2)" stroke-width="2" x1="46" x2="144" y1="128" y2="128"></line>
+<line stroke="var(--line2)" stroke-width="2" x1="46" x2="144" y1="150" y2="150"></line>
+</svg></div>
+</div>
+<p class="railcap"></p>
+<div class="steps-ind"></div>
+<p class="sidenote">El segundo cerebro (la wiki más amplia del negocio) se aborda con más profundidad en el módulo 8; aquí solo necesitas saber que existe y dónde encaja.</p>
+</div></aside>
+</div>
+<div class="fecho-wrap">
+<div class="recap-autor">
+<p class="rak">Resumen</p>
+<ul>
+<li>La memoria automática guarda datos que la IA aprendió por sí sola; CLAUDE.md guarda reglas que tú escribiste; un segundo cerebro organiza el conocimiento más amplio del negocio: tres capas diferentes, no lo mismo.</li>
+<li>No todo proceso merece automatizarse primero: el cuello de botella es el único punto donde destrabar el trabajo cambia el resultado final; lo demás es solo mantenerse ocupado.</li>
+<li>Sin acordar una métrica antes de empezar, nadie podrá demostrar después que la automatización valió el esfuerzo.</li>
+</ul>
+</div>
+<div class="next-action">
+<p class="nak">Tu próximo paso</p>
+<p class="na-win">Acabas de identificar tu cuello de botella real y la métrica que demostrará si valió la pena resolverlo.</p>
+<p class="na-action">En los próximos 15 minutos, en tu trabajo de verdad: escribe la métrica norte que definiste en un lugar visible y muéstrasela a alguien de tu trabajo o de tu familia. Si esa persona entiende el número sin que se lo expliques, ya está listo.</p>
+<p class="na-hook">En el próximo módulo, aprenderás a delegar partes de este trabajo a subagentes: equipos de IA que trabajan en paralelo sin desordenar la conversación principal.</p>
+</div>
+</div>
+<nav class="lnav"><a href="#trilha">← recorrido</a><a href="#trilha">concluir ✓ →</a></nav>
+<footer>Módulo 5 · INEMA.CLUB PRO</footer>
+<script id="cards-5" type="application/json">
+[
+  {"front":"Qual a diferença entre o que fica no CLAUDE.md e o que fica no arquivo de memória automática?","back":"CLAUDE.md são regras que você escreve (o que sempre fazer); no arquivo automático, é a própria IA quem registra, sozinha, as correções e preferências ao longo das sessões."},
+  {"front":"Você quer automatizar um processo do seu negócio, mas não sabe por onde começar. Qual pergunta faz primeiro?","back":"Se amanhã eu tivesse 5x mais clientes, o que quebraria primeiro? — essa pergunta revela o gargalo real, o ponto que trava tudo o resto, mesmo com o resto funcionando bem."},
+  {"front":"Depois de destravar um gargalo, o processo para de travar em algum lugar?","back":"Não — mais água passa pelo cano, e um novo aperto aparece em outro ponto. É um ciclo sem fim, mas cada rodada dá um roteiro claro de por onde seguir."},
+  {"front":"Você automatizou um processo, mas ninguém sabe se ele funcionou de verdade. O que provavelmente faltou antes de começar?","back":"Uma métrica norte combinada com antecedência — sem ela, ninguém prova depois que o esforço valeu a pena, porque medir retorno de automação não é tão direto quanto medir retorno de anúncio."},
+  {"front":"Por que a ideia de afiar o machado antes de derrubar a árvore se aplica a automatizar com IA?","back":"Porque sem mapear o processo real primeiro, mesmo o melhor modelo não tem o que usar — o tempo gasto entendendo o processo vale mais do que pular direto pra execução."}
+]
+</script>
+<!-- COMPLETUDE aula-5 | tipo=FUNDAMENTO | steps=5
+  [OK] promise            .promise no cold-open (1)
+  [OK] why                .why após a promessa (1)
+  [OK] tempo              valor calculado = 20min (1879 palavras/200 + 10min prática + 0.5min por 1 pergunta de teste-se), aplicado em data-tempo="20min" no fragments/00-shell.html (1)
+  [OK] exemplo-profissao  exemplo aplicado em 100% dos steps (5/5)
+  [OK] apoio-visual       figura conceitual legendada em 100% dos steps (5/5)
+  [OK] practice           .practice[data-mode] (exatamente 1)
+  [OK] psafe              .psafe dentro da prática (1)
+  [OK] pgoal-tempo        .pgoal com tempo declarado (1)
+  [OK] recap-autor        .recap-autor no fecho (1)
+  [OK] next-action        .next-action no fecho (1)
+  [OK] cards              <script id="cards-5"> presente (1)
+  [OK] anti-duplicacao    nenhum cartão repete ≥6 palavras seguidas do recap; cartões são pergunta/decisão/contraste/diagnóstico/aplicação, nunca afirmação
+  [OK] teste-se-FUND      tipo=FUNDAMENTO: 1 quiz data-fb presente (step 5, data-answer="b")
+-->
