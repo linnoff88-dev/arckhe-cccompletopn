@@ -1,0 +1,235 @@
+<header class="hero"><div class="hero-inner">
+<div>
+<p class="kicker">Claude Code para Personas Normales · Módulo 8</p>
+<h1>Un lugar que recuerda<br/><em>lo que ya resolviste</em></h1>
+<p class="promise">Al final de este módulo podrás reconocer en cuál de los 5 niveles de segundo cerebro está hoy tu problema de organización, decidir qué conviene guardar como memoria permanente y qué debe quedar fuera, y crear tu primera carpeta de segundo cerebro con ayuda de la IA, sin necesitar nada más de lo que ya tienes hoy.</p>
+<p class="why">Ya perdiste media hora buscando un documento que sabías que habías escrito, o volviste a tomar desde cero una decisión que ya habías tomado meses atrás porque no recordabas dónde la guardaste. Tu cabeza no debería ser el único lugar donde guardas esas cosas, y la IA solo puede ayudar de verdad cuando hay un lugar organizado donde buscar.</p>
+<p class="cue"><span class="arw">↓</span> rol para estudiar</p>
+</div>
+<div class="herofig"><svg aria-hidden="true" fill="none" viewbox="0 0 300 240">
+<rect height="58" rx="3" stroke="var(--ink-soft)" stroke-width="2" transform="rotate(-6 43 89)" width="46" x="20" y="60"></rect>
+<rect height="58" rx="3" stroke="var(--ink-soft)" stroke-width="2" transform="rotate(4 68 124)" width="46" x="45" y="95"></rect>
+<rect height="58" rx="3" stroke="var(--ink-soft)" stroke-width="2" transform="rotate(-3 38 159)" width="46" x="15" y="130"></rect>
+<path d="M108 120 L158 120" stroke="var(--line2)" stroke-dasharray="6 6" stroke-width="2"></path>
+<path d="M151 113 L161 120 L151 127" stroke="var(--line2)" stroke-width="2"></path>
+<circle cx="210" cy="80" r="10" stroke="var(--accent)" stroke-width="2.5"></circle>
+<circle cx="250" cy="70" r="10" stroke="var(--accent)" stroke-width="2.5"></circle>
+<circle cx="240" cy="120" r="10" stroke="var(--accent)" stroke-width="2.5"></circle>
+<circle cx="195" cy="130" r="10" stroke="var(--accent)" stroke-width="2.5"></circle>
+<circle cx="230" cy="165" r="12" stroke="var(--warm)" stroke-width="2.5"></circle>
+<line stroke="var(--line2)" stroke-width="1.5" x1="210" x2="250" y1="80" y2="70"></line>
+<line stroke="var(--line2)" stroke-width="1.5" x1="210" x2="240" y1="80" y2="120"></line>
+<line stroke="var(--line2)" stroke-width="1.5" x1="240" x2="195" y1="120" y2="130"></line>
+<line stroke="var(--line2)" stroke-width="1.5" x1="240" x2="230" y1="120" y2="165"></line>
+<line stroke="var(--line2)" stroke-width="1.5" x1="195" x2="230" y1="130" y2="165"></line>
+<line stroke="var(--line2)" stroke-width="1.5" x1="0" x2="300" y1="205" y2="205"></line>
+</svg></div>
+</div></header>
+<div class="layout">
+<div class="col">
+<section class="step" data-fig="1" data-kind="fundamento">
+<h2><span class="n">01</span> Deja de confiar solo en tu memoria</h2>
+<p>Hay una forma sencilla de darle a la IA acceso a lo que ya sabes, sin necesitar herramientas costosas ni complicadas. La idea se hizo famosa después de que Andrej Karpathy, uno de los nombres más respetados del área, describiera el método que él mismo usa: guardar todo en <span class="gterm" data-def="Arquivo de texto simples — o mesmo tipo que abre em qualquer bloco de notas, sem formatação especial, fácil de a IA ler e escrever." tabindex="0">archivo de texto simple</span> organizado en dos carpetas. Una carpeta llamada <b>raw</b> guarda las fuentes originales: los artículos, las transcripciones y las anotaciones tal como llegaron. Otra carpeta llamada <b>wiki</b> guarda lo que la propia IA organizó a partir de esas fuentes: resúmenes, conexiones entre temas y lo que es importante. Un archivo <b>index.md</b> funciona como resumen de todo, y un <b>log.md</b> guarda el historial de lo que se hizo, para que tú o la IA puedan entender después qué se procesó.</p>
+<p>Una herramienta llamada Obsidian puede mostrar esas mismas carpetas como un mapa visual, con puntos conectados, pero es solo un adorno opcional sobre el mismo sistema de archivos de texto. Lo importante no es que el mapa se vea bonito, sino que la IA pueda encontrar y usar lo que está guardado.</p>
+<div class="qbefore-after">
+<div class="qba-col qba-before"><p class="qba-lbl">Antes</p><p class="qba-txt">Lees un artículo importante, subrayas un fragmento y se pierde entre las pestañas del navegador y las capturas de pantalla del celular; dentro de tres meses, ni siquiera recuerdas haberlo leído.</p></div>
+<div class="qba-col qba-depois"><p class="qba-lbl">Después</p><p class="qba-txt">Pegas el texto en la carpeta raw y le pides a la IA que lo organice; en minutos crea un resumen en la wiki, conectado con otros temas parecidos que ya habías guardado.</p></div>
+<p class="qba-saldo"><b>Saldo:</b> lo que lees una vez ya no se pierde: se convierte en parte de un sistema que crece, en vez de desaparecer cuando cierras la siguiente pestaña.</p>
+</div>
+<p>Una contadora independiente que recibe un cambio en la ley cada mes puede pegar el texto oficial en la carpeta raw y pedir un resumen práctico en la wiki; un profesor que reúne materiales de varios cursos que ya hizo puede usar el mismo sistema para no volver a buscar la misma nota en tres lugares distintos. En la práctica, procesar un artículo denso toma de 10 a 15 minutos la primera vez, y organizar 36 transcripciones de una vez, por lotes, toma cerca de 14 minutos.</p>
+<div class="mobfig" data-mobfig="1"></div>
+<button class="readbtn" data-read="s1">marcar como leído</button>
+</section>
+<section class="step" data-fig="2" data-kind="fundamento">
+<h2><span class="n">02</span> Los 5 niveles —empieza por el más simple que resuelve el problema</h2>
+<p>Hay cinco formas de construir un segundo cerebro, cada una responde a una pregunta diferente, y no existe un nivel «mejor» que los demás: existe el nivel adecuado para el problema que tienes ahora. La regla práctica es empezar siempre por la opción más sencilla que resuelva tu problema y subir de nivel solo cuando el nivel actual realmente te limite.</p>
+<p>O <b>Nivel 1</b> es una búsqueda por palabra exacta: un archivo raíz que funciona como guía, más carpetas simples —una para el contexto general, otra para proyectos en curso y otra para decisiones ya tomadas—. La pregunta que responde es: "¿puedo encontrar este archivo buscando su nombre o una palabra exacta?". El riesgo es que crezca demasiado sin estructura y se convierta en un desorden que la propia IA termina ignorando.</p>
+<p>O <b>Nivel 2</b> es la wiki con relaciones: el sistema raw/wiki del paso anterior, con enlaces entre los textos guardados (un documento apunta a otro relacionado), más un archivo de memoria automática con lo que ya se había acordado. La pregunta que responde es: "¿puedo reunir todo lo que ya sé sobre un tema, aunque esté en textos diferentes?". Para la mayoría de los pequeños negocios, este es el nivel en el que conviene quedarse durante bastante tiempo.</p>
+<p>Un dueño de un pequeño negocio que solo necesita encontrar el contrato del proveedor por su nombre ya resuelve el problema con el Nivel 1; una consultora freelance que atiende a varios clientes y quiere que la IA reúna todo lo que ya habló con un cliente específico, repartido en distintas reuniones, necesita el Nivel 2.</p>
+<div class="mobfig" data-mobfig="2"></div>
+<button class="readbtn" data-read="s2">marcar como leído</button>
+</section>
+<section class="step" data-fig="3" data-kind="fundamento">
+<h2><span class="n">03</span> Cuando falla la «búsqueda por significado»</h2>
+<p>O <b>Nivel 3</b> entra cuando buscas con palabras distintas de las que escribiste y aun así quieres encontrar lo que necesitas; se llama <span class="gterm" data-def="Jeito de guardar textos organizados não pela palavra exata, mas pelo significado — parecido com separar músicas por 'clima' em vez de por nome do artista ou álbum." tabindex="0">búsqueda semántica</span>. Para que esto funcione, cada documento se divide en fragmentos más pequeños y cada fragmento se convierte en un punto en una especie de mapa de significados, donde los puntos cercanos representan ideas parecidas.</p>
+<p>El problema es que este mapa no es mágico. Si preguntas "resume la reunión del 5 de marzo" y esa reunión se dividió en 20 partes dispersas, la búsqueda puede traer solo las 5 partes más parecidas a la palabra "resumen" y pasar por alto la parte con el dato más importante. Ya pasó que una búsqueda así trajera la "semana 6" cuando la mayor venta del período había ocurrido en la "semana 19", solo porque la parte de la semana 19 no usaba las mismas palabras de la pregunta.</p>
+<div class="qanchor"><p>No existe un segundo cerebro perfecto: existe el nivel adecuado para el problema que tienes hoy.</p></div>
+<p>Para los datos que hay que leer completos para que tengan sentido —como una reunión completa o un contrato—, un archivo de texto organizado (Nivel 1 o 2) sigue siendo más confiable que la búsqueda semántica. Una coordinadora de RR. HH. que guarda entrevistas completas gana más al confiar en la wiki organizada que al cortar cada entrevista en fragmentos sueltos; en cambio, un profesor con una biblioteca de cientos de textos breves, donde cada uno ya tiene sentido por sí solo, puede beneficiarse de la búsqueda por significado.</p>
+<div class="mobfig" data-mobfig="3"></div>
+<button class="readbtn" data-read="s3">marcar como leído</button>
+</section>
+<section class="step" data-fig="4" data-kind="fundamento">
+<h2><span class="n">04</span> Cuando lo importante es la conexión entre las cosas</h2>
+<p>O <b>Nivel 4</b> entra cuando no solo necesitas encontrar una información, sino seguir una cadena de relaciones entre ellas: un <span class="gterm" data-def="Sistema que guarda não só as informações, mas como elas se conectam entre si — quem trabalha com quem, quem indicou quem, quem compete com quem." tabindex="0">grafo de conocimiento</span>. Por ejemplo: «Fulano trabaja en la empresa X; la empresa X es recomendada por la empresa Y; la empresa Y es competidora de la empresa Z». Solo vale la pena el esfuerzo de configurarlo cuando tienes muchos datos de clientes o negocios relacionados entre sí; no es el caso de la mayoría de los profesionales independientes.</p>
+<p>O <b>Nivel 5</b> es el "cerebro siempre encendido": un sistema que se actualiza solo, sin que tengas que agregarle nada manualmente. Vale la pena hacer una salvedad: suele ser más conveniente controlar lo que entra en tu segundo cerebro que automatizarlo por completo; sin curaduría, con el tiempo el sistema se convierte en ruido en lugar de volverse más útil.</p>
+<p>Una coordinadora de RR. HH. con cientos de candidatos, empresas asociadas y recomendaciones cruzadas quizá algún día justifique un grafo de conocimiento; el dueño de un pequeño negocio que solo quiere recordar qué acordó con cada proveedor no necesita nada tan avanzado, y se beneficia más de desconfiar de cualquier sistema que promete actualizarse solo sin que sepa siquiera qué se incorporó.</p>
+<div class="mobfig" data-mobfig="4"></div>
+<button class="readbtn" data-read="s4">marcar como leído</button>
+</section>
+<section class="step" data-fig="5" data-kind="fundamento">
+<h2><span class="n">05</span> Qué vale la pena guardar para siempre y qué no</h2>
+<p>Hay una distinción práctica para decidir qué merece convertirse en memoria permanente. <b>Contexto</b> es lo que no cambia de una semana a otra: decisiones ya tomadas, la forma en que funciona tu negocio e información que seguiría siendo útil dentro de un año; eso vale la pena guardarlo en el segundo cerebro. <b>Conexiones</b> son datos que cambian todo el tiempo: una conversación de ayer, un correo de hoy, un número de cliente que cambia cada semana; no vale la pena guardarlos de forma permanente porque se convierten en basura desactualizada demasiado rápido.</p>
+<div class="quiz" data-answer="a">
+<p class="qk">Ponte a prueba</p>
+<p class="q">Tu hoja de cálculo de ventas del mes cambia todos los días. ¿Debería convertirse en un archivo permanente en tu segundo cerebro?</p>
+<button class="opt" data-fb="Certo — isso é 'conexão', não 'contexto'. Melhor dar à IA acesso à planilha viva pra consultar quando precisar, do que copiar um retrato desatualizado pra dentro do segundo cérebro." data-k="a">No: es un dato vivo; es mejor dar acceso directo a la hoja de cálculo que copiarlo</button>
+<button class="opt" data-k="b">Sí: cuantos más datos guardes, mejor</button>
+<button class="opt" data-k="c">No importa, da igual dónde esté</button>
+<p class="qfb"></p>
+</div>
+<p>Si ya tienes acceso a una herramienta de trabajo —una hoja de cálculo, un sistema de gestión—, lo más adecuado suele ser darle a la IA acceso a esa herramienta activa, en lugar de copiar los datos al segundo cerebro. Un profesor que actualiza las calificaciones de sus alumnos cada semana gana más si deja que la IA consulte la hoja de calificaciones actual que si pega una copia desactualizada; una consultora freelance con un acuerdo fijo con cada cliente, que rara vez cambia, sí puede guardar ese acuerdo como contexto permanente.</p>
+<div class="mobfig" data-mobfig="5"></div>
+<button class="readbtn" data-read="s5">marcar como leído</button>
+</section>
+<section class="step" data-fig="6" data-kind="fundamento">
+<h2><span class="n">06</span> El cuello de botella no es la IA: es sacar las cosas de tu cabeza</h2>
+<p>Antes de crear cualquier sistema nuevo con la IA, hay un paso que casi todo el mundo se salta: sacar el conocimiento de tu propia cabeza. Un resumen rápido de 5 minutos casi nunca es suficiente: sabes mucho más sobre tu propio trabajo de lo que puedes recordar y escribir de una sola vez. Hay una instrucción breve y lista para resolverlo, apodada <b>«entrevístame»</b>: le pides a la IA que te entreviste sin parar sobre cada parte de un plan o proceso, recorriendo una decisión a la vez, siempre dando una recomendación y preguntando solo una cosa a la vez, hasta llegar a una comprensión completa y compartida.</p>
+<p>Un dueño de un pequeño negocio, en vez de intentar explicar de una sola vez cómo atiende a un cliente difícil, deja que la IA le haga preguntas paso a paso hasta que el proceso quede claro incluso para quien nunca ha visto la tienda; una coordinadora de RR. HH. puede usar «interrógame» para registrar cómo decide entre dos candidatos parecidos, un criterio que solo estaba en su cabeza y nunca había escrito en ningún lugar. Con cada respuesta, conviene ir guardando el progreso en un archivo propio —un resumen, las decisiones tomadas, el historial de preguntas y respuestas— para no perder nada, incluso en una conversación larga. El beneficio es real: un proceso nuevo creado sin esta entrevista suele acertar cerca del 70% de lo que querías y mejora poco a poco con cada corrección; creado después de una buena entrevista, ya acierta cerca del 90% en la primera versión. Como dice la frase atribuida a Lincoln: si tuviera seis horas para cortar un árbol, dedicaría las primeras cuatro a afilar el hacha.</p>
+<div class="mobfig" data-mobfig="6"></div>
+<button class="readbtn" data-read="s6">marcar como leído</button>
+</section>
+<section class="practice" data-mode="tarefa" data-practice="p1">
+<p class="pk">Practica ahora <span class="pcount">0/2 completados</span></p>
+<h3 class="ph">Crea tu primera carpeta de segundo cerebro — Nivel 1</h3>
+<p class="pgoal">Meta: crear dos carpetas simples en tu computadora y pedirle a la IA que organice el primer documento en ellas. ~10 min.</p>
+<p class="psafe">Nada de esto borra ni reemplaza ninguno de tus archivos: solo estás creando carpetas nuevas y copiando un documento en ellas. ¿No te gustó el resultado? Borra las carpetas y empieza de nuevo.</p>
+<p>A continuación tienes un modelo de instrucción listo, como una receta con espacios en blanco. Solo tienes que completar lo que está marcado entre <b>&lt; &gt;</b>.</p>
+<div class="pcodewrap"><button class="pcopy" type="button">copiar</button><pre class="pcode">Eu criei duas pastas: "raw" e "wiki".
+Vou colar um documento meu logo abaixo. Leia, e crie
+dentro da pasta wiki um resumo organizado desse documento,
+com um título claro e as informações mais importantes em tópicos.
+
+Documento: &lt;cole aqui um texto real seu — um e-mail, uma
+decisão, um resumo de reunião, qualquer coisa que você queira
+guardar&gt;</pre></div>
+<ol class="psteps">
+<li><label><input data-ptask="1" type="checkbox"/> Crea dos carpetas en tu computadora, llamadas "raw" y "wiki".</label></li>
+<li><label><input data-ptask="2" type="checkbox"/> Pega el modelo de arriba en la IA que ya usas (o en Claude Code, si ya lo instalaste), complétalo con un documento tuyo real y revisa el resumen que te devuelve.</label></li>
+</ol>
+<p class="pdone">Acabas de crear, en la práctica, el primer nivel de tu segundo cerebro: la base que sostiene todos los demás niveles de este módulo.</p>
+</section>
+</div>
+<aside class="rail"><div class="railsticky">
+<div class="figstage">
+<div class="fig on" data-cap="&lt;b&gt;Fig.&lt;/b&gt; fontes brutas viram wiki organizada — o index.md aponta o caminho pra tudo" data-fig="1"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<rect height="40" rx="6" stroke="var(--ink-soft)" stroke-width="2" width="60" x="15" y="70"></rect>
+<text fill="var(--muted)" font-family="var(--mono)" font-size="10" text-anchor="middle" x="45" y="94">raw</text>
+<path d="M78 90 L118 90" stroke="var(--line2)" stroke-width="2"></path>
+<path d="M111 84 L120 90 L111 96" stroke="var(--line2)" stroke-width="2"></path>
+<rect height="40" rx="6" stroke="var(--accent)" stroke-width="2.5" width="60" x="122" y="70"></rect>
+<text fill="var(--accent)" font-family="var(--mono)" font-size="10" text-anchor="middle" x="152" y="94">wiki</text>
+<rect height="30" rx="6" stroke="var(--line2)" stroke-width="1.5" width="100" x="60" y="140"></rect>
+<text fill="var(--muted)" font-family="var(--mono)" font-size="9.5" text-anchor="middle" x="110" y="159">index.md</text>
+<path d="M110 140 L110 112" stroke="var(--line2)" stroke-dasharray="4 4" stroke-width="1.5"></path>
+</svg></div>
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; cinco níveis, uma escada — comece no degrau mais baixo que resolve" data-fig="2"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<line stroke="var(--line2)" stroke-width="2" x1="40" x2="40" y1="180" y2="20"></line>
+<line stroke="var(--accent)" stroke-width="3" x1="40" x2="90" y1="170" y2="170"></line>
+<text fill="var(--accent)" font-family="var(--mono)" font-size="9.5" x="100" y="174">nivel 1</text>
+<line stroke="var(--accent)" stroke-width="3" x1="40" x2="90" y1="135" y2="135"></line>
+<text fill="var(--accent)" font-family="var(--mono)" font-size="9.5" x="100" y="139">nivel 2</text>
+<line stroke="var(--line2)" stroke-width="2" x1="40" x2="90" y1="100" y2="100"></line>
+<text fill="var(--faint)" font-family="var(--mono)" font-size="9.5" x="100" y="104">nivel 3</text>
+<line stroke="var(--line2)" stroke-width="2" x1="40" x2="90" y1="65" y2="65"></line>
+<text fill="var(--faint)" font-family="var(--mono)" font-size="9.5" x="100" y="69">nivel 4</text>
+<line stroke="var(--line2)" stroke-width="2" x1="40" x2="90" y1="30" y2="30"></line>
+<text fill="var(--faint)" font-family="var(--mono)" font-size="9.5" x="100" y="34">nivel 5</text>
+</svg></div>
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; a busca por significado pode trazer só o que 'parece' com a pergunta — e perder o pedaço certo" data-fig="3"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<rect height="70" rx="4" stroke="var(--ink-soft)" stroke-width="2" width="50" x="20" y="30"></rect>
+<line stroke="var(--line2)" stroke-width="1.5" x1="28" x2="62" y1="45" y2="45"></line>
+<line stroke="var(--line2)" stroke-width="1.5" x1="28" x2="62" y1="58" y2="58"></line>
+<line stroke="var(--line2)" stroke-width="1.5" x1="28" x2="62" y1="71" y2="71"></line>
+<line stroke="var(--line2)" stroke-width="1.5" x1="28" x2="62" y1="84" y2="84"></line>
+<path d="M75 65 L110 65" stroke="var(--line2)" stroke-width="2"></path>
+<path d="M103 59 L112 65 L103 71" stroke="var(--line2)" stroke-width="2"></path>
+<circle cx="140" cy="55" fill="none" r="16" stroke="var(--accent)" stroke-width="2"></circle>
+<circle cx="130" cy="60" fill="var(--accent)" r="4"></circle>
+<circle cx="145" cy="50" fill="var(--accent)" r="4"></circle>
+<circle cx="148" cy="62" fill="var(--accent)" r="4"></circle>
+<circle cx="195" cy="130" fill="var(--warm)" r="4"></circle>
+<text fill="var(--warm)" font-family="var(--mono)" font-size="9" x="160" y="150">semana 19</text>
+<line stroke="var(--warm)" stroke-dasharray="3 3" stroke-width="1.5" x1="163" x2="192" y1="145" y2="132"></line>
+</svg></div>
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; grafo de conhecimento — o que importa é como cada peça se liga à outra" data-fig="4"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<circle cx="50" cy="60" r="14" stroke="var(--accent)" stroke-width="2.5"></circle>
+<text fill="var(--accent)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="50" y="64">Jordan</text>
+<circle cx="130" cy="40" r="14" stroke="var(--ink-soft)" stroke-width="2"></circle>
+<text fill="var(--muted)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="130" y="44">Acme</text>
+<circle cx="180" cy="100" r="14" stroke="var(--ink-soft)" stroke-width="2"></circle>
+<text fill="var(--muted)" font-family="var(--mono)" font-size="7.5" text-anchor="middle" x="180" y="104">Postpilot</text>
+<circle cx="110" cy="150" r="14" stroke="var(--ink-soft)" stroke-width="2"></circle>
+<text fill="var(--muted)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="110" y="154">Cadently</text>
+<line stroke="var(--line2)" stroke-width="1.5" x1="62" x2="118" y1="65" y2="45"></line>
+<line stroke="var(--line2)" stroke-width="1.5" x1="142" x2="170" y1="48" y2="90"></line>
+<line stroke="var(--line2)" stroke-width="1.5" x1="180" x2="122" y1="114" y2="146"></line>
+</svg></div>
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; contexto se guarda; conexão se consulta ao vivo" data-fig="5"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<rect height="80" rx="8" stroke="var(--accent)" stroke-width="2.5" width="70" x="25" y="60"></rect>
+<circle cx="60" cy="90" r="12" stroke="var(--accent)" stroke-width="2"></circle>
+<line stroke="var(--accent)" stroke-width="2" x1="60" x2="60" y1="102" y2="115"></line>
+<text fill="var(--accent)" font-family="var(--mono)" font-size="9.5" text-anchor="middle" x="60" y="155">contexto</text>
+<text fill="var(--faint)" font-family="var(--mono)" font-size="11" x="130" y="30">o</text>
+<circle cx="163" cy="98" r="34" stroke="var(--line2)" stroke-width="2"></circle>
+<path d="M163 74 A24 24 0 1 1 141 100" fill="none" stroke="var(--warm)" stroke-width="2.5"></path>
+<path d="M133 94 L141 100 L149 90" fill="none" stroke="var(--warm)" stroke-width="2.5"></path>
+<text fill="var(--warm)" font-family="var(--mono)" font-size="9.5" text-anchor="middle" x="163" y="155">conexión</text>
+</svg></div>
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; uma pergunta de cada vez, gravando o progresso — até o entendimento ficar completo" data-fig="6"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<circle cx="55" cy="70" r="26" stroke="var(--ink-soft)" stroke-width="2"></circle>
+<text fill="var(--muted)" font-family="var(--mono)" font-size="16" text-anchor="middle" x="55" y="75">?</text>
+<path d="M85 90 Q 120 110 150 100" fill="none" stroke="var(--line2)" stroke-width="2"></path>
+<path d="M142 94 L151 100 L141 106" stroke="var(--line2)" stroke-width="2"></path>
+<rect height="46" rx="6" stroke="var(--accent)" stroke-width="2.5" width="60" x="150" y="130"></rect>
+<line stroke="var(--accent)" stroke-width="1.5" x1="158" x2="200" y1="144" y2="144"></line>
+<line stroke="var(--accent)" stroke-width="1.5" x1="158" x2="200" y1="154" y2="154"></line>
+<line stroke="var(--accent)" stroke-width="1.5" x1="158" x2="185" y1="164" y2="164"></line>
+</svg></div>
+</div>
+<p class="railcap"></p>
+<div class="steps-ind"></div>
+<p class="sidenote">Resalta cualquier fragmento de esta clase para convertirlo en una tarjeta de repaso automática; funciona en cualquier step.</p>
+</div></aside>
+</div>
+<div class="fecho-wrap">
+<div class="recap-autor">
+<p class="rak">Resumen</p>
+<ul>
+<li>El segundo cerebro tiene 5 niveles, y el adecuado para ti siempre es el más simple que resuelve el problema que tienes hoy —no el más avanzado que existe.</li>
+<li>El contexto (lo que no cambia) conviene guardarlo para siempre; las conexiones (lo que cambia cada semana) es mejor consultarlas en vivo que copiarlas.</li>
+<li>Antes de construir cualquier proceso nuevo con IA, dejar que te entreviste evita buena parte del trabajo de corregir después.</li>
+</ul>
+</div>
+<div class="next-action">
+<p class="nak">Tu próximo paso</p>
+<p class="na-win">Acabas de crear, en la práctica, el primer nivel de tu segundo cerebro y sabes reconocer cuándo (y si) vale la pena subir de nivel.</p>
+<p class="na-action">En los próximos 15 minutos, en tu trabajo de verdad: elige un documento o una decisión que ya hayas explicado de memoria más de una vez a distintas personas y guárdalo en tu carpeta wiki.</p>
+<p class="na-hook">En el próximo módulo, armas un equipo de agentes de IA que debaten entre sí una decisión tuya y pones automatizaciones a funcionar por su cuenta, sin necesidad de tener tu computadora encendida.</p>
+</div>
+</div>
+<nav class="lnav"><a href="#trilha">← recorrido</a><a href="#trilha">concluir ✓ →</a></nav>
+<footer>Módulo 8 · INEMA.CLUB PRO</footer>
+<script id="cards-8" type="application/json">
+[
+  {"front":"Você tem uma pasta bagunçada de anotações e só precisa achar um arquivo pelo nome de vez em quando. Qual nível de segundo cérebro resolve, sem exagero?","back":"Nível 1 — busca por palavra exata, com pastas simples. Subir de nível sem sentir a dor de verdade só cria complexidade desnecessária."},
+  {"front":"Uma busca semântica trouxe 5 pedaços parecidos com 'resumo de vendas', mas perdeu o pedaço com a maior venda do período. O que deu errado?","back":"O documento foi cortado em pedaços antes de virar busca por significado, e a busca priorizou os pedaços mais parecidos com as palavras da pergunta — não necessariamente os mais importantes. Pra dados que precisam ser lidos inteiros, arquivo organizado supera busca semântica."},
+  {"front":"Sua planilha de estoque muda todo dia. Ela deveria virar um arquivo fixo no seu segundo cérebro?","back":"Não — é conexão, não contexto. Melhor dar à IA acesso à planilha viva do que guardar uma cópia que fica desatualizada em poucos dias."},
+  {"front":"Antes de pedir pra IA construir um processo novo pro seu negócio, o que rende mais: descrever tudo em 5 minutos, ou deixar a IA te interrogar primeiro?","back":"Deixar a IA te interrogar (a técnica 'me interroga'). Um processo sem entrevista nasce perto de 70% certo; com entrevista antes, já nasce perto de 90%."},
+  {"front":"Você tem uma central de clientes com centenas de empresas parceiras e indicações cruzadas entre elas. Isso pede wiki simples ou grafo de conhecimento?","back":"Grafo de conhecimento (Nível 4) — quando o que importa é seguir a cadeia de ligações entre muitos registros interligados, não só achar um deles."}
+]
+</script>
+<!-- COMPLETUDE aula-8 | tipo=FUNDAMENTO | steps=6
+  [OK] promise            .promise no cold-open (1)
+  [OK] why                .why após a promessa (1)
+  [OK] tempo              data-tempo no view + render no cold-open (1)
+  [OK] exemplo-profissao  exemplo aplicado em 100% dos steps (6/6)
+  [OK] apoio-visual       figura conceitual legendada em 100% dos steps (6/6)
+  [OK] practice           .practice[data-mode] (exatamente 1)
+  [OK] psafe              .psafe dentro da prática (1)
+  [OK] pgoal-tempo        .pgoal com tempo declarado (1)
+  [OK] recap-autor        .recap-autor no fecho (1)
+  [OK] next-action        .next-action no fecho (1)
+  [OK] cards              <script id="cards-8"> presente (1)
+  [OK] anti-duplicacao    nenhum cartão repete ≥6 palavras seguidas do recap; cartões são pergunta/decisão/contraste/diagnóstico/aplicação, nunca afirmação
+  [OK] teste-se-FUND      tipo=FUNDAMENTO: 1 quiz data-fb presente (step 5, data-answer="a")
+-->

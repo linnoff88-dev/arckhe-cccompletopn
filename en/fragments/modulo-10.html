@@ -1,0 +1,206 @@
+<header class="hero"><div class="hero-inner">
+<div>
+<p class="kicker">Claude Code for Regular People · Module 10</p>
+<h1>The final piece:<br/><em>keep everything lightweight</em></h1>
+<p class="promise">By the end of this module, you’ll be able to explain why a long conversation with AI gets expensive before you notice, find out where your tokens are going in practice and adopt the first habit for reducing that load, and finish this course with a concrete plan for what to do next—all using only what you already have today.</p>
+<p class="why">You’ve felt an AI session get slower, more expensive, or give worse answers after a lot of conversation—and weren’t sure why. It’s not your imagination: every new message reloads the entire conversation from the beginning, and that has a real cost, both in money and in answer quality.</p>
+<p class="cue"><span class="arw">↓</span> role to study</p>
+</div>
+<div class="herofig"><svg aria-hidden="true" fill="none" viewbox="0 0 300 240">
+<rect height="18" rx="3" stroke="var(--ink-soft)" stroke-width="2" width="18" x="20" y="170"></rect>
+<rect height="38" rx="3" stroke="var(--ink-soft)" stroke-width="2" width="30" x="55" y="150"></rect>
+<rect height="68" rx="3" stroke="var(--ink-soft)" stroke-width="2" width="46" x="105" y="120"></rect>
+<rect height="108" rx="3" stroke="var(--warm)" stroke-width="2.5" width="66" x="170" y="80"></rect>
+<line stroke="var(--line2)" stroke-width="1.5" x1="0" x2="300" y1="205" y2="205"></line>
+<line stroke="var(--line2)" stroke-dasharray="8 6" stroke-width="1.5" x1="245" x2="245" y1="205" y2="40"></line>
+<rect height="38" rx="3" stroke="var(--accent)" stroke-width="2.5" width="30" x="255" y="150"></rect>
+<text fill="var(--accent)" font-family="var(--mono)" font-size="9" text-anchor="middle" x="270" y="205">lightweight</text>
+</svg></div>
+</div></header>
+<div class="layout">
+<div class="col">
+<section class="step" data-fig="1" data-kind="fundamento">
+<h2><span class="n">01</span> Why the conversation gets expensive without you noticing</h2>
+<p>Every time you send a message, the AI rereads the entire conversation from the beginning—the cost doesn’t add up, it multiplies. A first message may cost a small number of tokens (the unit that measures how much an AI “reads” and “writes”); the thirtieth message in the same conversation may cost thirty times more because it rereads everything that came before, all over again. A developer measured a session of more than 100 messages and found that 98.5% of the total cost was just rereading old history—not processing anything new.</p>
+<p>There’s also an invisible cost: with every message, instruction files, connected tools, and system rules are reloaded behind the scenes, even for a simple “hi.” And beyond the money, very long sessions make responses worse—the AI tends to pay more attention to the beginning and end of the conversation and “forget” some of what was in the middle.</p>
+<div class="qbefore-after">
+<div class="qba-col qba-before"><p class="qba-lbl">Before</p><p class="qba-txt">You send 30 separate messages in a session without ever clearing it—each new message rereads everything from the first one, and by around the thirtieth, it costs dozens of times more than the first.</p></div>
+<div class="qba-col qba-depois"><p class="qba-lbl">After</p><p class="qba-txt">You clear the conversation whenever you switch topics, combine requests into a single message, and check from time to time where the token is going.</p></div>
+<p class="qba-saldo"><b>Balance:</b> the same amount of work, at a fraction of the cost—and with more precise answers, because the session never gets too bloated.</p>
+</div>
+<p>A freelance consultant who notices more generic responses after an hour of conversation isn’t imagining things—it’s the effect of a bloated session; a teacher who was startled by a higher bill one month later discovered they had left a single conversation open for weeks without ever clearing it.</p>
+<div class="mobfig" data-mobfig="1"></div>
+<button class="readbtn" data-read="s1">mark as read</button>
+</section>
+<section class="step" data-fig="2" data-kind="ferramenta">
+<h2><span class="n">02</span> The basic habits — for everyone</h2>
+<p>A handful of simple habits already solves much of the waste. Clear the conversation whenever the topic changes instead of carrying a new topic on top of the old one. Turn off connected tools you aren’t using—each one brings its own instructions with every message, and some of them cost thousands of tokens per message on their own. Combine requests into one message instead of sending three separately (and if something went wrong, editing the original message is cheaper than sending a new correction on top). Use planning mode before any real task, letting the AI map out an approach and ask questions before spending tokens going down the wrong path. And there are two commands that show exactly where things usually stay hidden: one shows where the tokens are going (history, connected tools, loaded files), and the other shows the session’s estimated spending.</p>
+<p>A small-business owner who sends three separate requests on a busy morning pays for three complete rereads—combining them into one message already saves a lot; an HR coordinator who disconnects a tool they no longer use that week sees the difference directly in that session’s cost.</p>
+<div class="mobfig" data-mobfig="2"></div>
+<button class="readbtn" data-read="s2">mark as read</button>
+</section>
+<section class="step" data-fig="3" data-kind="ferramenta">
+<h2><span class="n">03</span> Habits of people who already use it every week</h2>
+<p>There’s a special file called <span class="gterm" data-def="Arquivo especial que funciona como a constituição do seu projeto — as regras e informações fixas que a IA relê no início de toda conversa nova." tabindex="0">CLAUDE.md</span>, which holds the fixed rules for your project — and it’s reread with every message, even a simple "hi". That’s why it’s worth keeping it lean, treating it as an index that points to where more information lives, rather than an encyclopedia that tries to hold everything. Another helpful habit: point precisely to a specific document instead of asking AI to "search everything." And it’s worth clearing or summarizing the conversation when you’re around 60% of the context window, without waiting for the maximum limit — and be careful with long pauses, because the reuse discount (explained in the next step) expires after some idle time.</p>
+<div class="qsteps">
+<p class="qsk">Step by step</p>
+<ol>
+<li><b>Review</b> — open your CLAUDE.md from time to time and check that it’s still concise.</li>
+<li><b>Point to them, don’t copy them</b> — replace long blocks with a short line that points to where the full information lives.</li>
+<li><b>Summarize early</b> — as soon as you notice the session has passed 60% usage, without waiting for the automatic limit warning.</li>
+</ol>
+</div>
+<p>A teacher who keeps a concise “instruction notebook” for the AI instead of pasting the entire course material every time sees the difference in response speed and cost; a self-employed accountant who makes sure never to leave a session paused for too long avoids reprocessing everything from scratch in the next message.</p>
+<div class="mobfig" data-mobfig="3"></div>
+<button class="readbtn" data-read="s3">mark as read</button>
+</section>
+<section class="step" data-fig="4" data-kind="ferramenta">
+<h2><span class="n">04</span> Choosing the right tool for each task</h2>
+<p>Not every task needs the most expensive, most powerful AI model. A faster, cheaper model handles simple, repetitive tasks well; the default model takes care of everyday work; and the most expensive, slower, deeper model is worth saving for important planning—ideally, less than one-fifth of your total usage. Sub-agents use far more tokens than a regular session because each one starts from scratch with a full context—but they’re still worthwhile for specific tasks that can run in parallel, especially with a cheaper model.</p>
+<p>It’s also good to understand that usage drains faster during peak hours—scheduling big refactors or tasks with multiple agents outside those hours gets more done. And CLAUDE.md works well as a "constitution" for the way you work: keep stable decisions there so you never have to explain the same thing twice.</p>
+<p>A freelance consultant who only needs to format a simple document saves time by using the fastest model, saving the more expensive one for decisions that require deep reasoning; a small business owner who avoids sending a big task at the busiest time of day gets more out of the session.</p>
+<div class="mobfig" data-mobfig="4"></div>
+<button class="readbtn" data-read="s4">mark as read</button>
+</section>
+<section class="step" data-fig="5" data-kind="fundamento">
+<h2><span class="n">05</span> The discount you’re already paying without knowing it</h2>
+<p>There’s a mechanism called <span class="gterm" data-def="Guardar uma cópia do que já foi processado, pra reaproveitar depois por um preço bem menor, em vez de reprocessar tudo de novo do zero." tabindex="0">prompt cache</span> behind much of the savings: tokens reused this way cost only 10% of the regular price. With a standard subscription, this reuse window lasts 1 hour — if you go more than an hour without sending a message, the next one reprocesses the entire conversation from scratch at full price. What breaks this discount along the way: switching models during the same session resets reuse, even if it’s only to save on another task — that’s a conscious trade-off. Editing CLAUDE.md doesn’t break the discount right away; it only does when the session actually restarts.</p>
+<p>Three habits cover most cases: don’t leave a session paused for more than an hour unless necessary; clear or summarize whenever you change topics; and, for large documents you use every week, keep them in one reference location instead of pasting them again into each separate conversation.</p>
+<p>An HR coordinator who steps away for lunch for more than an hour and returns to the same conversation notices the next response takes longer and costs more—that’s the discount expiring; a teacher who always uses the same lesson plan as a reference benefits from keeping that plan in one place for reference, instead of pasting it into every new conversation.</p>
+<div class="mobfig" data-mobfig="5"></div>
+<button class="readbtn" data-read="s5">mark as read</button>
+</section>
+<section class="step" data-fig="6" data-kind="fundamento">
+<h2><span class="n">06</span> Hitting the limit can be a good sign</h2>
+<p>There’s a fairer way to think about hitting your usage limit: if you’re already practicing the habits in this module and still hit the limit, that’s not necessarily bad—it’s a sign you’re really using the tool and getting its real value, not wasting it. The problem is rarely “I need a bigger plan.” It’s usually context hygiene: stop resending the same entire conversation dozens of times when you could send much less, in a more concise form.</p>
+<div class="qanchor"><p>It’s not about knowing more. It’s about where your hand goes by reflex when the task comes up.</p></div>
+<p>This course covered fundamentals, project structure, a second brain, agent teams, automations, and now token management — ten modules that form the foundation for becoming someone who thinks with AI by default. The final invitation is simple: keep practicing, treat this journey as something that never "ends," and build your own way of working around four pieces — what you save (context), what you connect to live (connections), what AI can do for you (capabilities), and how often you repeat this cycle (cadence).</p>
+<p>A teacher who applies just one habit from this module each week will feel the difference in a month; a small business owner who treats this learning as ongoing, instead of something "completed" with a certificate, is the one who really gets value from everything this course has to offer.</p>
+<div class="mobfig" data-mobfig="6"></div>
+<button class="readbtn" data-read="s6">mark as read</button>
+</section>
+<section class="practice" data-mode="tarefa" data-practice="p1">
+<p class="pk">Practice now <span class="pcount">0/2 done</span></p>
+<h3 class="ph">Find out where your tokens are going — and cut the biggest cost first</h3>
+<p class="pgoal">Goal: run two diagnostic commands in your session and apply 1 habit from this module this week. ~10 min.</p>
+<p class="psafe">Nothing here deletes or changes anything—the commands below only show information; they don’t change your session. Don’t like the result? Just run them again whenever you want.</p>
+<p>Enter the two commands below, one at a time, in the same conversation you already have open with Claude Code.</p>
+<div class="pcodewrap"><button class="pcopy" type="button">copy</button><pre class="pcode">/context
+/cost</pre></div>
+<ol class="psteps">
+<li><label><input data-ptask="1" type="checkbox"/> Run /context and see how much of your context window is taken up by conversation history, connected tools, and loaded files.</label></li>
+<li><label><input data-ptask="2" type="checkbox"/> Choose 1 habit from this module (e.g., clearing the conversation between topics or turning off a tool you don't use) and put it into practice this week.</label></li>
+</ol>
+<p class="pdone">You just made something visible that was invisible—the first step to keeping any AI session light, affordable, and more accurate.</p>
+</section>
+</div>
+<aside class="rail"><div class="railsticky">
+<div class="figstage">
+<div class="fig on" data-cap="&lt;b&gt;Fig.&lt;/b&gt; cada mensagem relê tudo desde o início — o custo cresce, não soma" data-fig="1"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<line stroke="var(--line2)" stroke-width="1.5" x1="20" x2="200" y1="175" y2="175"></line>
+<rect height="10" stroke="var(--ink-soft)" stroke-width="2" width="16" x="30" y="165"></rect>
+<rect height="35" stroke="var(--ink-soft)" stroke-width="2" width="16" x="60" y="140"></rect>
+<rect height="70" stroke="var(--ink-soft)" stroke-width="2" width="16" x="90" y="105"></rect>
+<rect height="115" stroke="var(--warm)" stroke-width="2.5" width="16" x="120" y="60"></rect>
+<text fill="var(--muted)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="38" y="188">msg 1</text>
+<text fill="var(--warm)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="128" y="188">msg 30</text>
+<text fill="var(--warm)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="128" y="50">dozens of x</text>
+</svg></div>
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; juntar pedidos numa mensagem só custa uma releitura, não três" data-fig="2"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<rect height="20" rx="5" stroke="var(--line2)" stroke-width="1.5" width="70" x="30" y="40"></rect>
+<rect height="20" rx="5" stroke="var(--line2)" stroke-width="1.5" width="70" x="30" y="70"></rect>
+<rect height="20" rx="5" stroke="var(--line2)" stroke-width="1.5" width="70" x="30" y="100"></rect>
+<path d="M105 50 L140 75 L105 110" fill="none" stroke="var(--accent)" stroke-width="2"></path>
+<rect height="30" rx="6" stroke="var(--accent)" stroke-width="2.5" width="50" x="150" y="60"></rect>
+<text fill="var(--accent)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="175" y="79">1 msg</text>
+<circle cx="45" cy="150" r="14" stroke="var(--faint)" stroke-width="2"></circle>
+<line stroke="var(--faint)" stroke-width="2" x1="36" x2="54" y1="141" y2="159"></line>
+<text fill="var(--faint)" font-family="var(--mono)" font-size="8" x="100" y="155">tool turned off</text>
+</svg></div>
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; um CLAUDE.md enxuto funciona como índice, não como enciclopédia" data-fig="3"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<rect height="90" rx="6" stroke="var(--accent)" stroke-width="2.5" width="70" x="60" y="30"></rect>
+<line stroke="var(--accent)" stroke-width="1.5" x1="72" x2="118" y1="50" y2="50"></line>
+<line stroke="var(--accent)" stroke-width="1.5" x1="72" x2="118" y1="65" y2="65"></line>
+<line stroke="var(--accent)" stroke-width="1.5" x1="72" x2="100" y1="80" y2="80"></line>
+<rect height="18" rx="4" stroke="var(--line2)" stroke-width="1.5" width="45" x="20" y="140"></rect>
+<rect height="18" rx="4" stroke="var(--line2)" stroke-width="1.5" width="45" x="90" y="140"></rect>
+<rect height="18" rx="4" stroke="var(--line2)" stroke-width="1.5" width="45" x="155" y="140"></rect>
+<line stroke="var(--line2)" stroke-dasharray="3 3" stroke-width="1.2" x1="80" x2="42" y1="120" y2="140"></line>
+<line stroke="var(--line2)" stroke-dasharray="3 3" stroke-width="1.2" x1="95" x2="112" y1="120" y2="140"></line>
+<line stroke="var(--line2)" stroke-dasharray="3 3" stroke-width="1.2" x1="110" x2="177" y1="120" y2="140"></line>
+</svg></div>
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; modelo rápido pro simples, padrão pro trabalho, o mais caro só pra planejar fundo" data-fig="4"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<circle cx="45" cy="130" r="16" stroke="var(--line2)" stroke-width="2"></circle>
+<text fill="var(--muted)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="45" y="160">fast</text>
+<circle cx="110" cy="110" r="26" stroke="var(--accent)" stroke-width="2.5"></circle>
+<text fill="var(--accent)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="110" y="160">default</text>
+<circle cx="185" cy="85" r="36" stroke="var(--warm)" stroke-width="2"></circle>
+<text fill="var(--warm)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="185" y="145">~1/5 of usage</text>
+</svg></div>
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; dentro de 1h, o token custa 10% do preço — depois disso, reprocessa tudo de novo" data-fig="5"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<circle cx="80" cy="100" r="55" stroke="var(--accent)" stroke-width="2.5"></circle>
+<line stroke="var(--accent)" stroke-linecap="round" stroke-width="2.5" x1="80" x2="80" y1="100" y2="60"></line>
+<line stroke="var(--accent)" stroke-linecap="round" stroke-width="2.5" x1="80" x2="108" y1="100" y2="112"></line>
+<text fill="var(--accent)" font-family="var(--mono)" font-size="9" text-anchor="middle" x="80" y="170">1h · 10% of the price</text>
+<path d="M150 60 A40 40 0 1 1 149 140" fill="none" stroke="var(--warm)" stroke-dasharray="5 4" stroke-width="2"></path>
+<text fill="var(--warm)" font-family="var(--mono)" font-size="8" x="185" y="103">after: 100%</text>
+</svg></div>
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; contexto, conexões, capacidades, cadência — as 4 peças que continuam depois do curso" data-fig="6"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<circle cx="45" cy="60" r="16" stroke="var(--accent)" stroke-width="2.5"></circle>
+<text fill="var(--accent)" font-family="var(--mono)" font-size="7.5" text-anchor="middle" x="45" y="64">context</text>
+<circle cx="140" cy="50" r="16" stroke="var(--accent)" stroke-width="2.5"></circle>
+<text fill="var(--accent)" font-family="var(--mono)" font-size="6.8" text-anchor="middle" x="140" y="54">connections</text>
+<circle cx="55" cy="140" r="16" stroke="var(--accent)" stroke-width="2.5"></circle>
+<text fill="var(--accent)" font-family="var(--mono)" font-size="6.5" text-anchor="middle" x="55" y="144">capabilities</text>
+<circle cx="155" cy="145" r="16" stroke="var(--accent)" stroke-width="2.5"></circle>
+<text fill="var(--accent)" font-family="var(--mono)" font-size="7" text-anchor="middle" x="155" y="149">cadence</text>
+<path d="M20 175 Q110 210 200 175" stroke="var(--line2)" stroke-dasharray="6 5" stroke-width="2"></path>
+<path d="M190 168 L202 175 L190 182" stroke="var(--line2)" stroke-width="2"></path>
+</svg></div>
+</div>
+<p class="railcap"></p>
+<div class="steps-ind"></div>
+<p class="sidenote">Highlight any passage in this lesson to turn it into an automatic review card—it works in any step.</p>
+</div></aside>
+</div>
+<div class="fecho-wrap">
+<div class="recap-autor">
+<p class="rak">Summary</p>
+<ul>
+<li>The cost of an AI conversation grows because every message rereads everything from the beginning—it’s not your imagination, it’s a real cumulative effect.</li>
+<li>A handful of simple habits—clearing the conversation between topics, keeping CLAUDE.md lean, choosing the right model for each task—fixes most of the waste without needing anything advanced.</li>
+<li>Hitting the limit isn’t a failure if you’re already practicing good context hygiene—it’s a sign that you’re really putting the tool to work.</li>
+</ul>
+</div>
+<div class="next-action">
+<p class="nak">Your next step</p>
+<p class="na-win">You just made it visible where your tokens were going—and finished all ten modules of this course with a concrete way to keep everything light.</p>
+<p class="na-action">In the next 15 minutes, in your actual work: choose 1 habit from this module—the easiest one for you—and apply it in the next conversation you start with AI.</p>
+<p class="na-hook">This course doesn’t have a chapter 11—the next chapter is your real routine. Return to any module whenever you need to, and let each week turn another part of your work into a system.</p>
+</div>
+</div>
+<nav class="lnav"><a href="#trilha">← track</a><a href="#trilha">complete ✓ →</a></nav>
+<footer>Module 10 · INEMA.CLUB PRO</footer>
+<script id="cards-10" type="application/json">
+[
+  {"front":"Sua conversa com a IA está na mensagem 30 e parece mais lenta e mais cara que a mensagem 3. Por quê?","back":"Cada mensagem nova relê a conversa inteira desde o início — o custo é cumulativo, não linear. Em sessões longas, boa parte dos tokens gastos é só relendo histórico antigo."},
+  {"front":"Você ficou 2 horas sem mandar mensagem numa sessão e voltou. O que acontece com o preço da próxima mensagem?","back":"O desconto de reaproveitamento (cache) expira depois de 1 hora parado — a próxima mensagem reprocessa a conversa inteira do zero, no preço cheio, em vez do desconto de uma resposta reaproveitada."},
+  {"front":"Você trocou de modelo mais caro pro mais barato no meio da mesma sessão pra economizar. Isso tem um custo escondido — qual?","back":"Trocar de modelo reinicia o desconto de reaproveitamento (cache), mesmo dentro da mesma sessão — é um trade-off consciente entre economizar no modelo e perder esse desconto."},
+  {"front":"Você segue as boas práticas de token e mesmo assim bate no limite toda semana. Isso é sinal de desperdício?","back":"Não necessariamente — se a higiene de contexto já está sendo aplicada, bater no limite é sinal de que você está extraindo o valor real da ferramenta, não de que precisa de um plano maior."}
+]
+</script>
+<!-- COMPLETUDE aula-10 | tipo=PRATICA | steps=6
+  [OK] promise            .promise no cold-open (1)
+  [OK] why                .why após a promessa (1)
+  [OK] tempo              data-tempo no view + render no cold-open (1)
+  [OK] exemplo-profissao  exemplo aplicado em 100% dos steps (6/6)
+  [OK] apoio-visual       figura conceitual legendada em 100% dos steps (6/6)
+  [OK] practice           .practice[data-mode] (exatamente 1)
+  [OK] psafe              .psafe dentro da prática (1)
+  [OK] pgoal-tempo        .pgoal com tempo declarado (1)
+  [OK] recap-autor        .recap-autor no fecho (1)
+  [OK] next-action        .next-action no fecho (1)
+  [OK] cards              <script id="cards-10"> presente (1)
+  [OK] anti-duplicacao    nenhum cartão repete ≥6 palavras seguidas do recap; cartões são pergunta/decisão/contraste/diagnóstico/aplicação, nunca afirmação
+  [N/A] teste-se-FUND     tipo=PRATICA: item não se aplica (sem teste-se nesta aula)
+-->

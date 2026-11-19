@@ -1,0 +1,238 @@
+<header class="hero"><div class="hero-inner">
+<div>
+<p class="kicker">Claude Code for Regular People · Module 9</p>
+<h1>A team of AIs<br/><em>working while you sleep</em></h1>
+<p class="promise">By the end of this module, you’ll be able to tell sub-agents apart from a true team of agents and choose between them for a decision of your own, and recognize whether an automation should run on a schedule (at a set time) or in response to an event (only when something happens)—all using only what you already have today.</p>
+<p class="why">You’ve delegated a task to someone and gotten back work that didn’t fit with the rest of the team—everyone handled their own part, but no one tied it all together. The same thing happens with AI, and knowing the difference between “delegating” and “building a real team” helps you avoid wasting time trying to make one behave like the other.</p>
+<p class="cue"><span class="arw">↓</span> role to study</p>
+</div>
+<div class="herofig"><svg aria-hidden="true" fill="none" viewbox="0 0 300 240">
+<rect height="30" rx="5" stroke="var(--ink-soft)" stroke-width="2" width="40" x="25" y="40"></rect>
+<rect height="30" rx="5" stroke="var(--ink-soft)" stroke-width="2" width="40" x="25" y="85"></rect>
+<rect height="30" rx="5" stroke="var(--ink-soft)" stroke-width="2" width="40" x="25" y="130"></rect>
+<circle cx="110" cy="100" r="16" stroke="var(--muted)" stroke-width="2"></circle>
+<line stroke="var(--line2)" stroke-width="1.5" x1="94" x2="65" y1="95" y2="55"></line>
+<line stroke="var(--line2)" stroke-width="1.5" x1="94" x2="65" y1="100" y2="100"></line>
+<line stroke="var(--line2)" stroke-width="1.5" x1="94" x2="65" y1="105" y2="145"></line>
+<line stroke="var(--line2)" stroke-dasharray="8 6" stroke-width="1.5" x1="0" x2="300" y1="195" y2="195"></line>
+<ellipse cx="220" cy="150" rx="55" ry="30" stroke="var(--accent)" stroke-width="2"></ellipse>
+<circle cx="190" cy="115" r="10" stroke="var(--accent)" stroke-width="2.5"></circle>
+<circle cx="250" cy="115" r="10" stroke="var(--accent)" stroke-width="2.5"></circle>
+<circle cx="190" cy="185" r="10" stroke="var(--accent)" stroke-width="2.5"></circle>
+<circle cx="250" cy="185" r="10" stroke="var(--accent)" stroke-width="2.5"></circle>
+<line stroke="var(--line2)" stroke-dasharray="2 3" stroke-width="1" x1="196" x2="244" y1="122" y2="122"></line>
+<line stroke="var(--line2)" stroke-dasharray="2 3" stroke-width="1" x1="196" x2="244" y1="178" y2="178"></line>
+<line stroke="var(--line2)" stroke-dasharray="2 3" stroke-width="1" x1="196" x2="196" y1="122" y2="178"></line>
+<line stroke="var(--line2)" stroke-dasharray="2 3" stroke-width="1" x1="244" x2="244" y1="122" y2="178"></line>
+</svg></div>
+</div></header>
+<div class="layout">
+<div class="col">
+<section class="step" data-fig="1" data-kind="ferramenta">
+<h2><span class="n">01</span> Delegating isn't the same as building a team</h2>
+<p>One <span class="gterm" data-def="Um assistente de IA que a sessão principal manda fazer uma tarefa específica, começa do zero e devolve só o resultado — sem conversar com outros assistentes." tabindex="0">sub-agent</span> works like "one to many": the main session delegates a task, the sub-agent handles it on its own in a new window, and reports back only to the main session — sub-agents don't talk to each other. A <span class="gterm" data-def="Um grupo de assistentes de IA que trabalham ao mesmo tempo, compartilham uma lista de tarefas e conversam entre si — diferente de pedir a mesma IA pra fazer uma coisa de cada vez." tabindex="0">agent team</span> is something else: the main session creates the team, there’s a shared task list, and members can communicate with one another and claim tasks from that list—it’s real collaboration, not isolated delegation.</p>
+<p>The trade-off is real: an agent team uses far more tokens and session limits than regular sub-agents, because each member maintains its own context and exchanges messages with the others. Use it sparingly, only when the value of multiple perspectives debating each other is worth the cost.</p>
+<div class="qbefore-after">
+<div class="qba-col qba-before"><p class="qba-lbl">Before</p><p class="qba-txt">You ask AI to “solve this as a team” and get 3 separate answers, each good on its own, but they never connect—no one debated anything.</p></div>
+<div class="qba-col qba-depois"><p class="qba-lbl">After</p><p class="qba-txt">You build a real agent team: members share a task list and talk with one another before arriving at an answer.</p></div>
+<p class="qba-saldo"><b>Balance:</b> decisions with more than one genuine perspective — at the cost of using more tokens, so it’s only worthwhile when the debate justifies the cost.</p>
+</div>
+<p>A freelance consultant who needs to format three similar proposals at the same time can handle the job well with simple sub-agents, each taking care of one proposal; an HR coordinator deciding between two hiring process formats—a decision that really matters—gets more out of an agent team debating the pros and cons among themselves.</p>
+<div class="mobfig" data-mobfig="1"></div>
+<button class="readbtn" data-read="s1">mark as read</button>
+</section>
+<section class="step" data-fig="2" data-kind="ferramenta">
+<h2><span class="n">02</span> The council that debates on your behalf</h2>
+<p>The most common use of an agent team is to put together a kind of "board" or "war room": a team with different personas — for example, a small business owner, a large business owner, and a junior employee — discussing the same report or decision, with several rounds of debate before reaching a collective verdict. The scientific basis for this comes from research at Stanford University: research conducted with multiple personas tackling the same topic from different angles produces a more complete and rigorous result than a single perspective.</p>
+<p>A small-business owner deciding whether to raise the price of a product can set up this council and see the same information debated from different perspectives before deciding; a teacher can set up a debate between personas representing different teaching approaches to choose which one best explains a difficult topic to their class.</p>
+<div class="mobfig" data-mobfig="2"></div>
+<button class="readbtn" data-read="s2">mark as read</button>
+</section>
+<section class="step" data-fig="3" data-kind="ferramenta">
+<h2><span class="n">03</span> Be explicit, or the AI will take the simple path again</h2>
+<div class="qerr">
+<p class="qk">Common mistake</p>
+<p class="qerr-txt"><b>Asking "create a team of agents" and getting regular sub-agents, with no debate between them.</b> By default, the AI may mistake your request for the usual parallel sub-agents. Avoid this by being explicit — ask for the real team feature and check whether there's a shared task list between them, not just parallel responses.</p>
+</div>
+<p>After a long discussion or research session, you can ask "package this into a shareable page" — the AI creates a well-formatted page hosted at a real link (not just on your computer). It updates automatically if you ask for changes later, so you don't have to send a new file to anyone with the link.</p>
+<p>An independent accountant who asks "put together a team to review my fee proposal" needs to check whether the result really came from a debate or just from parallel responses dressed up as a team; a freelance consultant can ask for the same shareable page to send a research result to a client through a direct link, without having to resend anything after making changes.</p>
+<div class="mobfig" data-mobfig="3"></div>
+<button class="readbtn" data-read="s3">mark as read</button>
+</section>
+<section class="step" data-fig="4" data-kind="ferramenta">
+<h2><span class="n">04</span> Automations that run without the computer turned on</h2>
+<p>A <span class="gterm" data-def="Sistema que fica configurado uma vez e roda sozinho, num horário ou intervalo que você escolhe, direto na internet — sem precisar do seu computador ligado." tabindex="0">routine</span> is different from a scheduled reminder on your computer: it runs on the internet, in an infrastructure maintained by the people who make the AI—you don’t need to leave anything running. To set one up, you define: a name; a single prompt (the instruction has to be complete, because no one will be there to answer questions while it runs); which AI model to use; the repository the routine will pull information from; the access keys it will use (pasted in manually, since these keys normally aren’t transferred along with the rest of the project for security reasons); the frequency (at least once an hour); and its level of internet access—trusted and verified sites only, any site, or a specific list you choose.</p>
+<p>Each run takes place on a temporary machine that gets erased afterward, except for two things that are saved: any code changes become a review proposal for you to approve later, and the run history is kept. Practical rule: if something exists only on your computer (a saved browser session, for example) or isn’t accessible externally, the routine simply can’t use it.</p>
+<p>A small-business owner can set up a routine that sends a reminder of the day’s appointments every morning; an HR coordinator can set up one that reviews new candidates every week without having to remember to do it manually.</p>
+<div class="mobfig" data-mobfig="4"></div>
+<button class="readbtn" data-read="s4">mark as read</button>
+</section>
+<section class="step" data-fig="5" data-kind="ferramenta">
+<h2><span class="n">05</span> A real example: an automatic morning briefing every day</h2>
+<p>A well-designed automation follows the rule of always using the simplest tool that gets the job done: a daily briefing sent at 6 a.m. can be designed as a process with fixed steps—research a topic, write a summary with AI, and send the finished message—instead of letting an AI freely decide everything on its own each time it runs. The most important security precaution is to hard-code the message destination as one specific private location, never a public channel—and actually test this before activating the automation for real, so a message never ends up in the wrong place again.</p>
+<div class="qsteps">
+<p class="qsk">Step by step</p>
+<ol>
+<li><b>Define the prompt</b> — one complete instruction, because no one will be there to answer questions during execution.</li>
+<li><b>Point to the repository and keys</b> — the routine can only see what’s in the cloned repository or pasted into the cloud environment’s access variables.</li>
+<li><b>Lock down the destination</b> — in the code for an automation that sends messages, restrict it to one specific private destination, never a public channel.</li>
+<li><b>Choose the cadence</b> — at least once an hour, and check the execution dashboard after it runs for the first time.</li>
+</ol>
+</div>
+<p>A teacher can get a daily summary of news in their own field without having to search for it; a freelance consultant can get a daily briefing about potential new clients, ready when they start their workday.</p>
+<div class="mobfig" data-mobfig="5"></div>
+<button class="readbtn" data-read="s5">mark as read</button>
+</section>
+<section class="step" data-fig="6" data-kind="ferramenta">
+<h2><span class="n">06</span> Ring the doorbell or check the door again?</h2>
+<p>There’s a second type of automation, triggered by an event instead of a schedule. The difference is like the difference between a doorbell and checking the door every 10 minutes: an <span class="gterm" data-def="Aviso automático que um sistema manda pro outro só quando algo realmente acontece — diferente de ficar checando de tempos em tempos se algo mudou." tabindex="0">automatic alert between systems</span> fires only when something actually happens — for example, when someone submits a form — instead of checking in a loop. A real example: a simple contact form fires a notification already formatted for you as soon as it’s submitted. One important point: this specific automation deliberately uses no AI at all — it’s just a template filling in blanks, because adding AI would only add cost and risk (such as "correcting" someone’s typo) without any real benefit.</p>
+<p>As a bonus, there’s a command that exposes an active session to the mobile app on the same account—useful for keeping track or even sending new instructions remotely when you need to leave home but want the work to keep moving.</p>
+<p>A small-business owner with a contact form on their website benefits from an automatic alert (no AI, cheaper and more reliable); a self-employed accountant who goes out to visit clients can use mobile access to monitor an automation without having to return to the computer.</p>
+<div class="mobfig" data-mobfig="6"></div>
+<button class="readbtn" data-read="s6">mark as read</button>
+</section>
+<section class="practice" data-mode="tarefa" data-practice="p1">
+<p class="pk">Practice now <span class="pcount">0/2 done</span></p>
+<h3 class="ph">Decide: team or delegation? Schedule or event?</h3>
+<p class="pgoal">Goal: take one of your repetitive tasks and decide, in writing, on these two things. ~10 min.</p>
+<p class="psafe">Nothing here turns on a real automation—it’s just a decision-making exercise on paper, without changing any actual tools. Don’t like your answer? Cross it out and try again.</p>
+<p>Below is a ready-to-use template—like a recipe with blanks to fill in. You only fill in what’s marked between <b>&lt; &gt;</b>.</p>
+<div class="pcodewrap"><button class="pcopy" type="button">copy</button><pre class="pcode">Tarefa que se repete no meu trabalho: &lt;descreva&gt;
+
+Pergunta 1 — time ou delegação?
+Essa tarefa precisa de várias perspectivas debatendo antes de decidir,
+ou só precisa que pedaços dela sejam feitos em paralelo, sem conversa entre si?
+Resposta: &lt;time / delegação&gt;
+
+Pergunta 2 — agenda ou evento?
+Essa tarefa deveria rodar sempre no mesmo horário (ex.: toda manhã),
+ou só quando algo específico acontece (ex.: alguém preenche um formulário)?
+Resposta: &lt;agenda / evento&gt;</pre></div>
+<ol class="psteps">
+<li><label><input data-ptask="1" type="checkbox"/> Choose a real task of yours that repeats every week and answer the two questions in the model.</label></li>
+<li><label><input data-ptask="2" type="checkbox"/> Review your answer and check that it really matches what you’d actually do, without overcomplicating things.</label></li>
+</ol>
+<p class="pdone">You’ve just applied, to a real task of your own, the same question that keeps you from wasting time and tokens trying to make the wrong tool behave like the right one.</p>
+</section>
+</div>
+<aside class="rail"><div class="railsticky">
+<div class="figstage">
+<div class="fig on" data-cap="&lt;b&gt;Fig.&lt;/b&gt; sub-agentes reportam só pra sessão principal; agent team divide uma lista de tarefas compartilhada" data-fig="1"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<circle cx="45" cy="40" r="14" stroke="var(--ink-soft)" stroke-width="2"></circle>
+<line stroke="var(--line2)" stroke-width="1.5" x1="45" x2="30" y1="54" y2="90"></line>
+<line stroke="var(--line2)" stroke-width="1.5" x1="45" x2="45" y1="54" y2="90"></line>
+<line stroke="var(--line2)" stroke-width="1.5" x1="45" x2="60" y1="54" y2="90"></line>
+<rect height="20" rx="4" stroke="var(--line2)" stroke-width="1.5" width="28" x="16" y="92"></rect>
+<rect height="20" rx="4" stroke="var(--line2)" stroke-width="1.5" width="28" x="31" y="92"></rect>
+<rect height="20" rx="4" stroke="var(--line2)" stroke-width="1.5" width="28" x="46" y="92"></rect>
+<line stroke="var(--line2)" stroke-dasharray="5 5" stroke-width="1" x1="10" x2="210" y1="130" y2="130"></line>
+<rect height="24" rx="5" stroke="var(--accent)" stroke-width="2" width="80" x="70" y="150"></rect>
+<text fill="var(--accent)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="110" y="166">task list</text>
+<circle cx="60" cy="150" r="10" stroke="var(--accent)" stroke-width="2"></circle>
+<circle cx="160" cy="150" r="10" stroke="var(--accent)" stroke-width="2"></circle>
+</svg></div>
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; personas diferentes atacando o mesmo relatório — pesquisa mais completa que uma perspectiva só" data-fig="2"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<rect height="40" rx="5" stroke="var(--ink-soft)" stroke-width="2" width="50" x="85" y="80"></rect>
+<circle cx="50" cy="40" r="12" stroke="var(--accent)" stroke-width="2"></circle>
+<circle cx="170" cy="40" r="12" stroke="var(--accent)" stroke-width="2"></circle>
+<circle cx="50" cy="160" r="12" stroke="var(--accent)" stroke-width="2"></circle>
+<circle cx="170" cy="160" r="12" stroke="var(--accent)" stroke-width="2"></circle>
+<line stroke="var(--line2)" stroke-width="1.2" x1="58" x2="92" y1="50" y2="85"></line>
+<line stroke="var(--line2)" stroke-width="1.2" x1="162" x2="128" y1="50" y2="85"></line>
+<line stroke="var(--line2)" stroke-width="1.2" x1="58" x2="92" y1="150" y2="115"></line>
+<line stroke="var(--line2)" stroke-width="1.2" x1="162" x2="128" y1="150" y2="115"></line>
+</svg></div>
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; o mesmo pedido pode virar 2 coisas diferentes — o padrão erra pro lado mais simples" data-fig="3"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<rect height="30" rx="6" stroke="var(--line2)" stroke-width="2" width="60" x="15" y="85"></rect>
+<text fill="var(--muted)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="45" y="104">"create a team"</text>
+<path d="M78 92 L140 55" stroke="var(--warm)" stroke-width="2"></path>
+<path d="M131 52 L141 55 L138 65" stroke="var(--warm)" stroke-width="2"></path>
+<text fill="var(--warm)" font-family="var(--mono)" font-size="7.5" x="140" y="45">default: sub-agents</text>
+<path d="M78 108 L140 145" stroke="var(--accent)" stroke-width="2.5"></path>
+<path d="M131 148 L141 145 L138 135" stroke="var(--accent)" stroke-width="2.5"></path>
+<text fill="var(--accent)" font-family="var(--mono)" font-size="7.5" x="140" y="163">explicit: team_create</text>
+</svg></div>
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; uma rotina precisa de 5 peças pra rodar sozinha na nuvem" data-fig="4"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<circle cx="110" cy="100" r="34" stroke="var(--accent)" stroke-width="2.5"></circle>
+<text fill="var(--accent)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="110" y="104">routine</text>
+<text fill="var(--muted)" font-family="var(--mono)" font-size="8" x="45" y="35">prompt</text>
+<text fill="var(--muted)" font-family="var(--mono)" font-size="8" x="150" y="35">repository</text>
+<text fill="var(--muted)" font-family="var(--mono)" font-size="8" x="20" y="110">keys</text>
+<text fill="var(--muted)" font-family="var(--mono)" font-size="8" x="170" y="110">cadence</text>
+<text fill="var(--muted)" font-family="var(--mono)" font-size="8" x="80" y="175">network access</text>
+<line stroke="var(--line2)" stroke-width="1.2" x1="65" x2="90" y1="35" y2="75"></line>
+<line stroke="var(--line2)" stroke-width="1.2" x1="150" x2="130" y1="40" y2="75"></line>
+<line stroke="var(--line2)" stroke-width="1.2" x1="45" x2="78" y1="110" y2="105"></line>
+<line stroke="var(--line2)" stroke-width="1.2" x1="168" x2="142" y1="110" y2="105"></line>
+<line stroke="var(--line2)" stroke-width="1.2" x1="105" x2="108" y1="170" y2="132"></line>
+</svg></div>
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; pesquisar → resumir → enviar, travado num único destino privado" data-fig="5"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<rect height="30" rx="6" stroke="var(--ink-soft)" stroke-width="2" width="50" x="10" y="85"></rect>
+<text fill="var(--muted)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="35" y="104">research</text>
+<path d="M63 100 L83 100" stroke="var(--line2)" stroke-width="2"></path>
+<path d="M76 94 L85 100 L76 106" stroke="var(--line2)" stroke-width="2"></path>
+<rect height="30" rx="6" stroke="var(--ink-soft)" stroke-width="2" width="50" x="86" y="85"></rect>
+<text fill="var(--muted)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="111" y="104">summarize</text>
+<path d="M139 100 L159 100" stroke="var(--line2)" stroke-width="2"></path>
+<path d="M152 94 L161 100 L152 106" stroke="var(--line2)" stroke-width="2"></path>
+<rect height="30" rx="6" stroke="var(--accent)" stroke-width="2.5" width="48" x="162" y="85"></rect>
+<text fill="var(--accent)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="186" y="104">send</text>
+<rect height="24" rx="4" stroke="var(--warm)" stroke-width="2" width="28" x="172" y="130"></rect>
+<path d="M178 130 L178 122 A8 8 0 0 1 194 122 L194 130" fill="none" stroke="var(--warm)" stroke-width="2"></path>
+<line stroke="var(--line2)" stroke-dasharray="3 3" stroke-width="1.2" x1="186" x2="186" y1="115" y2="130"></line>
+</svg></div>
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; aviso automático dispara na hora certa; agenda fica checando de tempos em tempos" data-fig="6"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<circle cx="55" cy="90" r="30" stroke="var(--ink-soft)" stroke-width="2.5"></circle>
+<path d="M55 75 L55 90 L67 98" stroke="var(--ink-soft)" stroke-linecap="round" stroke-width="2.5"></path>
+<text fill="var(--muted)" font-family="var(--mono)" font-size="9" text-anchor="middle" x="55" y="140">calendar</text>
+<path d="M150 60 Q150 45 165 45 Q180 45 180 60 Q180 75 165 90 L165 100" fill="none" stroke="var(--accent)" stroke-width="2.5"></path>
+<circle cx="165" cy="112" fill="var(--accent)" r="4"></circle>
+<text fill="var(--accent)" font-family="var(--mono)" font-size="9" text-anchor="middle" x="165" y="140">automatic alert</text>
+</svg></div>
+</div>
+<p class="railcap"></p>
+<div class="steps-ind"></div>
+<p class="sidenote">An agent team costs far more tokens than regular sub-agents—use one when the debate between perspectives is really worth the price.</p>
+</div></aside>
+</div>
+<div class="fecho-wrap">
+<div class="recap-autor">
+<p class="rak">Summary</p>
+<ul>
+<li>Subagents delegate and report only to the main session; a real agent team shares a task list and talks among its members—and costs a lot more tokens, so use it sparingly.</li>
+<li>Routines run in the cloud without your computer turned on, but they can only see what’s in the repository or accessible from outside—nothing that lives only on your computer.</li>
+<li>Not every automation needs AI: when a task is always the same, a fixed workflow (schedule or event, with no AI involved) is cheaper and more reliable.</li>
+</ul>
+</div>
+<div class="next-action">
+<p class="nak">Your next step</p>
+<p class="na-win">You’ve just applied, to a real task of your own, the difference between delegating and building a team—and between scheduling and responding to an event.</p>
+<p class="na-action">In the next 15 minutes, in your actual work: choose the most obvious automation you still do manually every week and decide whether it calls for a schedule or an event.</p>
+<p class="na-hook">In the next and final module, you’ll learn to keep your AI conversations lean and inexpensive—and finish the course with a practical plan for what to do next.</p>
+</div>
+</div>
+<nav class="lnav"><a href="#trilha">← track</a><a href="#trilha">complete ✓ →</a></nav>
+<footer>Module 9 · INEMA.CLUB PRO</footer>
+<script id="cards-9" type="application/json">
+[
+  {"front":"Você pediu 'cria um time de agentes' e recebeu 3 respostas paralelas que não conversam entre si. O que provavelmente aconteceu?","back":"A IA caiu no padrão de sub-agentes comuns em vez de montar um agent team de verdade — é preciso pedir explicitamente a função de time (não sub-agentes paralelos) e observar se existe uma lista de tarefas compartilhada."},
+  {"front":"Uma automação sua deveria rodar toda segunda-feira às 6h, sempre. Ela pede aviso automático por evento ou agenda?","back":"Agenda (horário fixo) — evento previsível não precisa esperar um gatilho externo, só um horário certo."},
+  {"front":"Um formulário de contato do seu site deveria notificar você assim que alguém preenche. Isso pede evento ou agenda?","back":"Evento (aviso automático) — só dispara quando algo acontece de fato, em vez de ficar checando de tempos em tempos."},
+  {"front":"Por que uma automação simples de notificação (formulário → aviso) não precisa de IA generativa no meio?","back":"Porque é só um modelo preenchendo espaços em branco — IA ali só adicionaria custo e risco (como 'corrigir' um erro de digitação) sem ganho real. Use sempre a solução mais simples que resolve."}
+]
+</script>
+<!-- COMPLETUDE aula-9 | tipo=FERRAMENTA | steps=6
+  [OK] promise            .promise no cold-open (1)
+  [OK] why                .why após a promessa (1)
+  [OK] tempo              data-tempo no view + render no cold-open (1)
+  [OK] exemplo-profissao  exemplo aplicado em 100% dos steps (6/6)
+  [OK] apoio-visual       figura conceitual legendada em 100% dos steps (6/6)
+  [OK] practice           .practice[data-mode] (exatamente 1)
+  [OK] psafe              .psafe dentro da prática (1)
+  [OK] pgoal-tempo        .pgoal com tempo declarado (1)
+  [OK] recap-autor        .recap-autor no fecho (1)
+  [OK] next-action        .next-action no fecho (1)
+  [OK] cards              <script id="cards-9"> presente (1)
+  [OK] anti-duplicacao    nenhum cartão repete ≥6 palavras seguidas do recap; cartões são pergunta/decisão/contraste/diagnóstico/aplicação, nunca afirmação
+  [N/A] teste-se-FUND     tipo=FERRAMENTA: item não se aplica (sem teste-se nesta aula)
+-->
