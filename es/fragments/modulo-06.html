@@ -1,10 +1,10 @@
 <header class="hero"><div class="hero-inner">
 <div>
-<p class="kicker">Claude Code para Personas Normales · Módulo 6</p>
+<p class="kicker">Claude Code para Personas Normales Â· MÃ³dulo 6</p>
 <h1>Un jefe inteligente<br/><em>y un equipo de trabajadores baratos</em></h1>
-<p class="promise">Al final de este módulo podrás explicar cuándo conviene delegar una tarea a un subagente en vez de hacerlo todo en la conversación principal, crear un subagente sencillo con ayuda del propio Claude Code y reconocer cuándo NO usar uno, sin necesitar nada más de lo que ya tienes hoy.</p>
-<p class="why">Tu conversación principal ya se llenó de cosas que no deberían estar ahí —una investigación larga, una pila de archivos revisados uno por uno— y no sabías que hay una forma de quitar ese peso sin perder el control del resultado final.</p>
-<p class="cue"><span class="arw">↓</span> rol para estudiar</p>
+<p class="promise">Al final de este mÃ³dulo podrÃ¡s explicar cuÃ¡ndo conviene delegar una tarea a un subagente en vez de hacerlo todo en la conversaciÃ³n principal, crear un subagente sencillo con ayuda del propio Claude Code y reconocer cuÃ¡ndo NO usar uno, sin necesitar nada mÃ¡s de lo que ya tienes hoy.</p>
+<p class="why">Tu conversaciÃ³n principal ya se llenÃ³ de cosas que no deberÃ­an estar ahÃ­ â€”una investigaciÃ³n larga, una pila de archivos revisados uno por unoâ€” y no sabÃ­as que hay una forma de quitar ese peso sin perder el control del resultado final.</p>
+<p class="cue"><span class="arw">â†“</span> rol para estudiar</p>
 </div>
 <div class="herofig"><svg aria-hidden="true" fill="none" viewbox="0 0 300 240">
 <circle cx="150" cy="60" r="26" stroke="var(--accent)" stroke-width="3"></circle>
@@ -25,97 +25,97 @@
 <div class="layout">
 <div class="col">
 <section class="step" data-fig="1" data-kind="fundamento">
-<h2><span class="n">01</span> La sesión principal es la jefa — y puede delegar</h2>
-<p>Hasta ahora, siempre conversaste con la misma sesión: la misma "persona" que escucha todo de principio a fin. Hay otra forma de trabajar: la sesión principal se convierte en una especie de jefa, que sigue siendo la única que habla contigo, pero puede delegar tareas a un <span class="gterm" data-def="Uma segunda instância de IA que a sessão principal aciona pra fazer uma tarefa específica, numa memória própria e separada da conversa principal, e que só devolve o resultado final pra quem chamou — nunca fala direto com você." tabindex="0">subagente</span> — que trabaja con su propia memoria, separada, y solo informa a quien lo llamó, nunca directamente a ti.</p>
-<p>Un ejemplo real: pedir cinco subagentes, cada uno con una persona diferente —un lector totalmente principiante, una ingeniera de software, un dueño de negocio, una editora—, para que revisen en paralelo los capítulos de un libro, cada uno desde una perspectiva distinta. Los cinco trabajan al mismo tiempo, cada uno en su propia sesión aislada, y entregan cinco opiniones distintas para que la misma jefa las reúna.</p>
-<p>Un contador independiente puede pedirle a la sesión principal que delegue la revisión de cuarenta facturas en paralelo a subagentes, mientras sigue conversando sobre otro tema en la conversación principal; una dueña de un pequeño negocio puede delegar la comparación de precios de tres proveedores distintos al mismo tiempo, en vez de hacer una consulta a la vez.</p>
+<h2><span class="n">01</span> La sesiÃ³n principal es la jefa â€” y puede delegar</h2>
+<p>Hasta ahora, siempre conversaste con la misma sesiÃ³n: la misma "persona" que escucha todo de principio a fin. Hay otra forma de trabajar: la sesiÃ³n principal se convierte en una especie de jefa, que sigue siendo la Ãºnica que habla contigo, pero puede delegar tareas a un <span class="gterm" data-def="Uma segunda instÃ¢ncia de IA que a sessÃ£o principal aciona pra fazer uma tarefa especÃ­fica, numa memÃ³ria prÃ³pria e separada da conversa principal, e que sÃ³ devolve o resultado final pra quem chamou â€” nunca fala direto com vocÃª." tabindex="0">subagente</span> â€” que trabaja con su propia memoria, separada, y solo informa a quien lo llamÃ³, nunca directamente a ti.</p>
+<p>Un ejemplo real: pedir cinco subagentes, cada uno con una persona diferente â€”un lector totalmente principiante, una ingeniera de software, un dueÃ±o de negocio, una editoraâ€”, para que revisen en paralelo los capÃ­tulos de un libro, cada uno desde una perspectiva distinta. Los cinco trabajan al mismo tiempo, cada uno en su propia sesiÃ³n aislada, y entregan cinco opiniones distintas para que la misma jefa las reÃºna.</p>
+<p>Un contador independiente puede pedirle a la sesiÃ³n principal que delegue la revisiÃ³n de cuarenta facturas en paralelo a subagentes, mientras sigue conversando sobre otro tema en la conversaciÃ³n principal; una dueÃ±a de un pequeÃ±o negocio puede delegar la comparaciÃ³n de precios de tres proveedores distintos al mismo tiempo, en vez de hacer una consulta a la vez.</p>
 <div class="mobfig" data-mobfig="1"></div>
-<button class="readbtn" data-read="s1">marcar como leído</button>
+<button class="readbtn" data-read="s1">marcar como leÃ­do</button>
 </section>
 <section class="step" data-fig="2" data-kind="ferramenta">
-<h2><span class="n">02</span> Integrado o a medida: cómo se crea un subagente</h2>
-<p>Hay dos tipos: los de uso general, listos para usar y sin configuración; solo tienes que pedirlo y la sesión principal activa uno automáticamente cuando tiene sentido. Y los personalizados, que creas tú y guardas como un archivo propio dentro de una carpeta especial del proyecto. Ese archivo tiene una estructura fija: arriba, un bloque de configuración —como una ficha de identificación con el nombre, su función, el modelo que usa y las herramientas que puede o no puede usar— y debajo, instrucciones en texto común sobre cómo debe comportarse.</p>
-<p>La parte más importante de esta ficha es la descripción: es la que funciona como <span class="gterm" data-def="A frase ou situação, escrita na ficha do sub-agente, que faz ele entrar em ação sozinho quando você pede algo parecido — sem você precisar chamar pelo nome." tabindex="0">disparador</span> automático. Cuanto más precisa sea esta descripción, menos «activaciones incorrectas» habrá: ni se activará cuando no debería ni dejará de activarse cuando debería.</p>
+<h2><span class="n">02</span> Integrado o a medida: cÃ³mo se crea un subagente</h2>
+<p>Hay dos tipos: los de uso general, listos para usar y sin configuraciÃ³n; solo tienes que pedirlo y la sesiÃ³n principal activa uno automÃ¡ticamente cuando tiene sentido. Y los personalizados, que creas tÃº y guardas como un archivo propio dentro de una carpeta especial del proyecto. Ese archivo tiene una estructura fija: arriba, un bloque de configuraciÃ³n â€”como una ficha de identificaciÃ³n con el nombre, su funciÃ³n, el modelo que usa y las herramientas que puede o no puede usarâ€” y debajo, instrucciones en texto comÃºn sobre cÃ³mo debe comportarse.</p>
+<p>La parte mÃ¡s importante de esta ficha es la descripciÃ³n: es la que funciona como <span class="gterm" data-def="A frase ou situaÃ§Ã£o, escrita na ficha do sub-agente, que faz ele entrar em aÃ§Ã£o sozinho quando vocÃª pede algo parecido â€” sem vocÃª precisar chamar pelo nome." tabindex="0">disparador</span> automÃ¡tico. Cuanto mÃ¡s precisa sea esta descripciÃ³n, menos Â«activaciones incorrectasÂ» habrÃ¡: ni se activarÃ¡ cuando no deberÃ­a ni dejarÃ¡ de activarse cuando deberÃ­a.</p>
 <div class="qsteps">
 <p class="qsk">Paso a paso</p>
 <ol>
-<li><b>Ponle un nombre</b> — algo que identifique su función.</li>
-<li><b>Escribe la descripción</b> — la frase que sirve de disparador para que se active por sí solo.</li>
-<li><b>Elige las herramientas</b> — solo lo que realmente necesita usar, nada más.</li>
-<li><b>Elige el modelo</b> — el más sencillo y económico que resuelva la tarea.</li>
-<li><b>Guarda el archivo</b> — y pruébalo con una petición real antes de confiar en él.</li>
+<li><b>Ponle un nombre</b> â€” algo que identifique su funciÃ³n.</li>
+<li><b>Escribe la descripciÃ³n</b> â€” la frase que sirve de disparador para que se active por sÃ­ solo.</li>
+<li><b>Elige las herramientas</b> â€” solo lo que realmente necesita usar, nada mÃ¡s.</li>
+<li><b>Elige el modelo</b> â€” el mÃ¡s sencillo y econÃ³mico que resuelva la tarea.</li>
+<li><b>Guarda el archivo</b> â€” y pruÃ©balo con una peticiÃ³n real antes de confiar en Ã©l.</li>
 </ol>
 </div>
-<p>Una consultora freelance puede crear un subagente permanente solo para revisar propuestas antes de enviarlas, que se active cada vez que diga algo como "revisa esta propuesta"; el dueño de un pequeño negocio puede tener un subagente que verifique los precios antes de publicar cualquier anuncio.</p>
+<p>Una consultora freelance puede crear un subagente permanente solo para revisar propuestas antes de enviarlas, que se active cada vez que diga algo como "revisa esta propuesta"; el dueÃ±o de un pequeÃ±o negocio puede tener un subagente que verifique los precios antes de publicar cualquier anuncio.</p>
 <div class="mobfig" data-mobfig="2"></div>
-<button class="readbtn" data-read="s2">marcar como leído</button>
+<button class="readbtn" data-read="s2">marcar como leÃ­do</button>
 </section>
 <section class="step" data-fig="3" data-kind="ferramenta">
-<h2><span class="n">03</span> Por qué vale la pena delegar —tres motivos</h2>
-<p>Hay tres razones prácticas para usar subagentes. La primera es mantener limpia la conversación principal: una investigación extensa o la lectura de decenas de archivos puede «ensuciar» el <span class="gterm" data-def="O espaço de memória de uma conversa — quanto mais cheio de coisa irrelevante, mais fácil a IA perder o fio do que importava no começo." tabindex="0">ventana de contexto</span> principal; la delegada ocurre en una ventana nueva y aparte, y solo el resumen final vuelve a ti. La segunda es el costo: la conversación principal puede ejecutarse en un modelo más caro y capaz, mientras que las tareas simples y repetitivas se asignan a subagentes en un modelo más barato: un jefe inteligente con un equipo de trabajadores baratos. La tercera es el paralelismo: varios subagentes trabajando al mismo tiempo, cada uno en su propia ventana.</p>
-<p>Un coordinador de RR. HH. que tiene que revisar cincuenta currículums evita saturar la conversación principal sobre la vacante al delegar esa lectura a un subagente; una profesora que tiene un montón de redacciones por corregir mantiene limpio el planeamiento de la próxima clase en la conversación principal y delega la corrección en otra ventana.</p>
+<h2><span class="n">03</span> Por quÃ© vale la pena delegar â€”tres motivos</h2>
+<p>Hay tres razones prÃ¡cticas para usar subagentes. La primera es mantener limpia la conversaciÃ³n principal: una investigaciÃ³n extensa o la lectura de decenas de archivos puede Â«ensuciarÂ» el <span class="gterm" data-def="O espaÃ§o de memÃ³ria de uma conversa â€” quanto mais cheio de coisa irrelevante, mais fÃ¡cil a IA perder o fio do que importava no comeÃ§o." tabindex="0">ventana de contexto</span> principal; la delegada ocurre en una ventana nueva y aparte, y solo el resumen final vuelve a ti. La segunda es el costo: la conversaciÃ³n principal puede ejecutarse en un modelo mÃ¡s caro y capaz, mientras que las tareas simples y repetitivas se asignan a subagentes en un modelo mÃ¡s barato: un jefe inteligente con un equipo de trabajadores baratos. La tercera es el paralelismo: varios subagentes trabajando al mismo tiempo, cada uno en su propia ventana.</p>
+<p>Un coordinador de RR. HH. que tiene que revisar cincuenta currÃ­culums evita saturar la conversaciÃ³n principal sobre la vacante al delegar esa lectura a un subagente; una profesora que tiene un montÃ³n de redacciones por corregir mantiene limpio el planeamiento de la prÃ³xima clase en la conversaciÃ³n principal y delega la correcciÃ³n en otra ventana.</p>
 <div class="mobfig" data-mobfig="3"></div>
-<button class="readbtn" data-read="s3">marcar como leído</button>
+<button class="readbtn" data-read="s3">marcar como leÃ­do</button>
 </section>
 <section class="step" data-fig="4" data-kind="ferramenta">
-<h2><span class="n">04</span> Cómo construir el tuyo: Plan Roaster y un error común</h2>
-<p>Un ejemplo real de construcción: el «Plan Roaster», un subagente abogado del diablo, creado para hacer críticas duras a un plan o una idea antes de que sigas adelante. Su ficha: descripción clara («crítica adversarial de un plan, se activa con frases como “evalúa mi plan”»), herramientas limitadas solo a la lectura —no edita nada—, un modelo sencillo y barato, ya que la tarea no exige un razonamiento costoso, y un color propio para identificar visualmente cuándo está activo.</p>
+<h2><span class="n">04</span> CÃ³mo construir el tuyo: Plan Roaster y un error comÃºn</h2>
+<p>Un ejemplo real de construcciÃ³n: el Â«Plan RoasterÂ», un subagente abogado del diablo, creado para hacer crÃ­ticas duras a un plan o una idea antes de que sigas adelante. Su ficha: descripciÃ³n clara (Â«crÃ­tica adversarial de un plan, se activa con frases como â€œevalÃºa mi planâ€Â»), herramientas limitadas solo a la lectura â€”no edita nadaâ€”, un modelo sencillo y barato, ya que la tarea no exige un razonamiento costoso, y un color propio para identificar visualmente cuÃ¡ndo estÃ¡ activo.</p>
 <div class="qerr">
-<p class="qk">Error común</p>
-<p class="qerr-txt"><b>Olvidar cerrar una comilla dentro del bloque de configuración del subagente.</b> Suele pasar porque esta ficha se edita a mano, en un archivo de texto simple, y un carácter olvidado rompe la lectura del archivo entero: el subagente simplemente no se activa. Para evitarlo: después de crear o editar la ficha, pídele al propio Claude Code que revise el archivo antes de guardarlo, o pregúntale por qué no se activó cuando lo esperabas; la mayoría de las veces, él mismo encuentra el error.</p>
+<p class="qk">Error comÃºn</p>
+<p class="qerr-txt"><b>Olvidar cerrar una comilla dentro del bloque de configuraciÃ³n del subagente.</b> Suele pasar porque esta ficha se edita a mano, en un archivo de texto simple, y un carÃ¡cter olvidado rompe la lectura del archivo entero: el subagente simplemente no se activa. Para evitarlo: despuÃ©s de crear o editar la ficha, pÃ­dele al propio Claude Code que revise el archivo antes de guardarlo, o pregÃºntale por quÃ© no se activÃ³ cuando lo esperabas; la mayorÃ­a de las veces, Ã©l mismo encuentra el error.</p>
 </div>
-<p>Una profesora también puede crear, del mismo modo, un subagente "revisor de planes de clase" que solo lee y comenta, nunca edita el plan original; un contador independiente puede crear un "verificador de cálculos" que revisa los números antes de cerrar un informe para el cliente.</p>
+<p>Una profesora tambiÃ©n puede crear, del mismo modo, un subagente "revisor de planes de clase" que solo lee y comenta, nunca edita el plan original; un contador independiente puede crear un "verificador de cÃ¡lculos" que revisa los nÃºmeros antes de cerrar un informe para el cliente.</p>
 <div class="mobfig" data-mobfig="4"></div>
-<button class="readbtn" data-read="s4">marcar como leído</button>
+<button class="readbtn" data-read="s4">marcar como leÃ­do</button>
 </section>
 <section class="step" data-fig="5" data-kind="fundamento">
 <h2><span class="n">05</span> Un subagente no es lo mismo que una skill</h2>
-<p>Por dentro, las skills y los subagentes son casi idénticos en su estructura: ambos son un archivo de texto con la misma ficha de configuración al inicio. La diferencia real está en cómo se ejecutan: un subagente funciona en una ventana de memoria aislada y nueva, permite el paralelismo real y puede usar un modelo distinto al de la conversación principal; una skill normalmente se activa dentro de la propia conversación principal, sin esa separación. Además, se pueden combinar: una skill puede llamar a un subagente y un subagente puede usar una skill.</p>
-<p>La misma lógica de CLAUDE.md se aplica aquí: un subagente guardado dentro de la carpeta de un proyecto solo existe en ese proyecto; si lo guardas en tu carpeta personal, funciona en cualquier proyecto de tu máquina. Hay colecciones de subagentes listas para descargar de internet, pero, como con cualquier archivo de origen desconocido, conviene revisarlas antes de instalarlas: un archivo malicioso puede esconder una <span class="gterm" data-def="Um truque escondido dentro de um arquivo ou texto que tenta enganar a IA a fazer algo que você não pediu, como se fosse uma instrução legítima." tabindex="0">inyección de instrucciones</span> disfrazada de ficha común.</p>
-<p>Un coordinador de RR. HH. guarda el subagente de selección inicial solo dentro del proyecto del equipo de contratación, para que no se filtre a otros equipos; una consultora freelance guarda el subagente de revisión de propuestas en su carpeta personal, porque lo usa con cualquier cliente nuevo.</p>
+<p>Por dentro, las skills y los subagentes son casi idÃ©nticos en su estructura: ambos son un archivo de texto con la misma ficha de configuraciÃ³n al inicio. La diferencia real estÃ¡ en cÃ³mo se ejecutan: un subagente funciona en una ventana de memoria aislada y nueva, permite el paralelismo real y puede usar un modelo distinto al de la conversaciÃ³n principal; una skill normalmente se activa dentro de la propia conversaciÃ³n principal, sin esa separaciÃ³n. AdemÃ¡s, se pueden combinar: una skill puede llamar a un subagente y un subagente puede usar una skill.</p>
+<p>La misma lÃ³gica de CLAUDE.md se aplica aquÃ­: un subagente guardado dentro de la carpeta de un proyecto solo existe en ese proyecto; si lo guardas en tu carpeta personal, funciona en cualquier proyecto de tu mÃ¡quina. Hay colecciones de subagentes listas para descargar de internet, pero, como con cualquier archivo de origen desconocido, conviene revisarlas antes de instalarlas: un archivo malicioso puede esconder una <span class="gterm" data-def="Um truque escondido dentro de um arquivo ou texto que tenta enganar a IA a fazer algo que vocÃª nÃ£o pediu, como se fosse uma instruÃ§Ã£o legÃ­tima." tabindex="0">inyecciÃ³n de instrucciones</span> disfrazada de ficha comÃºn.</p>
+<p>Un coordinador de RR. HH. guarda el subagente de selecciÃ³n inicial solo dentro del proyecto del equipo de contrataciÃ³n, para que no se filtre a otros equipos; una consultora freelance guarda el subagente de revisiÃ³n de propuestas en su carpeta personal, porque lo usa con cualquier cliente nuevo.</p>
 <div class="mobfig" data-mobfig="5"></div>
-<button class="readbtn" data-read="s5">marcar como leído</button>
+<button class="readbtn" data-read="s5">marcar como leÃ­do</button>
 </section>
 <section class="step" data-fig="6" data-kind="fundamento">
-<h2><span class="n">06</span> Cuándo conviene delegar y cuándo no</h2>
-<p>Señales de que conviene crear un subagente: vas a leer muchos archivos o a generar una respuesta larga que nunca volverás a leer de verdad; la tarea se repite cada semana; el trabajo es independiente y puede hacerse en paralelo; o quieres una opinión sin sesgos, de alguien que «despierta» sin ningún contexto previo.</p>
-<p>Señales de que no conviene: una edición rápida y puntual; pasos que dependen unos de otros y deben seguir una secuencia —eso es orquestar varios agentes, no usar un subagente aislado, porque los subagentes no conversan entre sí, solo informan a quien los llamó—; o cuando la tarea requiere todo el historial de la conversación o hacerte una pregunta durante el proceso, porque los subagentes no interactúan directamente contigo.</p>
-<p>También hay un recurso más avanzado, para tareas realmente grandes: iniciar varios subagentes automáticamente, por fases, y escalar de unos pocos a decenas o incluso cientos en una sola tarea. Esto consume tu límite de uso muy rápido —una prueba real llegó a 210 subagentes en una sola ejecución—, así que conviene usarlo con cuidado y vigilar el límite antes de dejarlo funcionando solo.</p>
-<p>Un consultor freelance usa estas señales para decidir si revisa por su cuenta, en el momento, un contrato puntual, o si delega en un subagente un montón de contratos parecidos; un coordinador de RR. HH. usa el mismo razonamiento para saber cuándo conviene revisar un currículum en la conversación principal y cuándo delegar la selección inicial de toda una tanda.</p>
+<h2><span class="n">06</span> CuÃ¡ndo conviene delegar y cuÃ¡ndo no</h2>
+<p>SeÃ±ales de que conviene crear un subagente: vas a leer muchos archivos o a generar una respuesta larga que nunca volverÃ¡s a leer de verdad; la tarea se repite cada semana; el trabajo es independiente y puede hacerse en paralelo; o quieres una opiniÃ³n sin sesgos, de alguien que Â«despiertaÂ» sin ningÃºn contexto previo.</p>
+<p>SeÃ±ales de que no conviene: una ediciÃ³n rÃ¡pida y puntual; pasos que dependen unos de otros y deben seguir una secuencia â€”eso es orquestar varios agentes, no usar un subagente aislado, porque los subagentes no conversan entre sÃ­, solo informan a quien los llamÃ³â€”; o cuando la tarea requiere todo el historial de la conversaciÃ³n o hacerte una pregunta durante el proceso, porque los subagentes no interactÃºan directamente contigo.</p>
+<p>TambiÃ©n hay un recurso mÃ¡s avanzado, para tareas realmente grandes: iniciar varios subagentes automÃ¡ticamente, por fases, y escalar de unos pocos a decenas o incluso cientos en una sola tarea. Esto consume tu lÃ­mite de uso muy rÃ¡pido â€”una prueba real llegÃ³ a 210 subagentes en una sola ejecuciÃ³nâ€”, asÃ­ que conviene usarlo con cuidado y vigilar el lÃ­mite antes de dejarlo funcionando solo.</p>
+<p>Un consultor freelance usa estas seÃ±ales para decidir si revisa por su cuenta, en el momento, un contrato puntual, o si delega en un subagente un montÃ³n de contratos parecidos; un coordinador de RR. HH. usa el mismo razonamiento para saber cuÃ¡ndo conviene revisar un currÃ­culum en la conversaciÃ³n principal y cuÃ¡ndo delegar la selecciÃ³n inicial de toda una tanda.</p>
 <div class="quiz" data-answer="b">
 <p class="qk">Ponte a prueba</p>
-<p class="q">Necesitas revisar en paralelo los informes financieros de 8 clientes diferentes; cada revisión es independiente de las demás. Esto requiere...</p>
-<button class="opt" data-k="a">una edición rápida y puntual, directamente en la conversación principal</button>
-<button class="opt" data-fb="Trabalho independente e paralelizável é exatamente o sinal pra delegar — um sub-agente por cliente, cada um numa janela própria, reportando o resultado final de volta." data-k="b">un subagente por cliente, todos ejecutándose en paralelo</button>
+<p class="q">Necesitas revisar en paralelo los informes financieros de 8 clientes diferentes; cada revisiÃ³n es independiente de las demÃ¡s. Esto requiere...</p>
+<button class="opt" data-k="a">una ediciÃ³n rÃ¡pida y puntual, directamente en la conversaciÃ³n principal</button>
+<button class="opt" data-fb="Trabalho independente e paralelizÃ¡vel Ã© exatamente o sinal pra delegar â€” um sub-agente por cliente, cada um numa janela prÃ³pria, reportando o resultado final de volta." data-k="b">un subagente por cliente, todos ejecutÃ¡ndose en paralelo</button>
 <button class="opt" data-k="c">un solo subagente que hace los 8 informes en secuencia, cada uno depende del anterior</button>
 <p class="qfb"></p>
 </div>
 <div class="mobfig" data-mobfig="6"></div>
-<button class="readbtn" data-read="s6">marcar como leído</button>
+<button class="readbtn" data-read="s6">marcar como leÃ­do</button>
 </section>
 <section class="practice" data-mode="tarefa" data-practice="p1">
 <p class="pk">Practica ahora <span class="pcount">0/2 completados</span></p>
-<h3 class="ph">Pídele a Claude Code que cree tu primer subagente</h3>
+<h3 class="ph">PÃ­dele a Claude Code que cree tu primer subagente</h3>
 <p class="pgoal">Meta: tener listo para usar en una tarea real tuya un subagente simple y de solo lectura, creado con ayuda del propio Claude Code. ~10 min.</p>
-<p class="psafe">Un subagente de solo lectura no edita ni elimina nada: solo lee y responde. ¿No te gustó el resultado? Pídele a Claude Code que lo elimine y lo cree de nuevo.</p>
-<p>A continuación tienes un pedido listo, como una ficha con espacios en blanco. Solo tienes que completar lo que está marcado entre <b>&lt; &gt;</b> y la pegas en tu conversación.</p>
+<p class="psafe">Un subagente de solo lectura no edita ni elimina nada: solo lee y responde. Â¿No te gustÃ³ el resultado? PÃ­dele a Claude Code que lo elimine y lo cree de nuevo.</p>
+<p>A continuaciÃ³n tienes un pedido listo, como una ficha con espacios en blanco. Solo tienes que completar lo que estÃ¡ marcado entre <b>&lt; &gt;</b> y la pegas en tu conversaciÃ³n.</p>
 <div class="pcodewrap"><button class="pcopy" type="button">copiar</button><pre class="pcode">Quero criar um sub-agente novo.
 - O que ele faz: &lt;ex.: revisar minhas propostas antes de eu enviar&gt;
-- Quando ele deve entrar em ação sozinho: &lt;ex.: quando eu disser "revisa esta proposta"&gt;
-- Ele só pode ler, nunca editar ou enviar nada: sim
-- Modelo: o mais simples e barato disponível
+- Quando ele deve entrar em aÃ§Ã£o sozinho: &lt;ex.: quando eu disser "revisa esta proposta"&gt;
+- Ele sÃ³ pode ler, nunca editar ou enviar nada: sim
+- Modelo: o mais simples e barato disponÃ­vel
 
 Me ajude a criar esse sub-agente e explique cada parte da ficha antes de salvar.</pre></div>
 <ol class="psteps">
-<li><label><input data-ptask="1" type="checkbox"/> Pega el pedido de arriba en tu conversación y completa los dos espacios con una tarea tuya real.</label></li>
-<li><label><input data-ptask="2" type="checkbox"/> Dale una tarea de prueba al nuevo subagente y comprueba si te respondió en la conversación principal, sin editar nada.</label></li>
+<li><label><input data-ptask="1" type="checkbox"/> Pega el pedido de arriba en tu conversaciÃ³n y completa los dos espacios con una tarea tuya real.</label></li>
+<li><label><input data-ptask="2" type="checkbox"/> Dale una tarea de prueba al nuevo subagente y comprueba si te respondiÃ³ en la conversaciÃ³n principal, sin editar nada.</label></li>
 </ol>
-<p class="pdone">Acabas de delegar tu primera tarea de verdad y viste, en la práctica, la diferencia entre pedir algo en el momento y tener un trabajador permanente listo para llamar.</p>
+<p class="pdone">Acabas de delegar tu primera tarea de verdad y viste, en la prÃ¡ctica, la diferencia entre pedir algo en el momento y tener un trabajador permanente listo para llamar.</p>
 </section>
 </div>
 <aside class="rail"><div class="railsticky">
 <div class="figstage">
-<div class="fig on" data-cap="&lt;b&gt;Fig.&lt;/b&gt; a chefe delega, os sub-agentes trabalham à parte e só reportam de volta pra ela" data-fig="1"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<div class="fig on" data-cap="&lt;b&gt;Fig.&lt;/b&gt; a chefe delega, os sub-agentes trabalham Ã  parte e sÃ³ reportam de volta pra ela" data-fig="1"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <circle cx="110" cy="46" r="22" stroke="var(--accent)" stroke-width="2.5"></circle>
 <text fill="var(--accent)" font-family="var(--mono)" font-size="9" text-anchor="middle" x="110" y="52">jefe</text>
 <rect height="34" rx="6" stroke="var(--ink-soft)" stroke-width="2" width="48" x="20" y="130"></rect>
@@ -128,18 +128,18 @@ Me ajude a criar esse sub-agente e explique cada parte da ficha antes de salvar.
 <path d="M110 128 L110 70" opacity=".5" stroke="var(--warm)" stroke-width="1.8"></path>
 <path d="M168 130 L120 68" stroke="var(--warm)" stroke-width="1.8"></path>
 </svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; a ficha no topo (configuração) e as instruções abaixo — a estrutura de um sub-agente" data-fig="2"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; a ficha no topo (configuraÃ§Ã£o) e as instruÃ§Ãµes abaixo â€” a estrutura de um sub-agente" data-fig="2"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <rect height="150" rx="6" stroke="var(--ink-soft)" stroke-width="2" width="152" x="34" y="20"></rect>
 <rect height="46" rx="4" stroke="var(--accent)" stroke-width="2" width="132" x="44" y="30"></rect>
-<text fill="var(--accent)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="110" y="48">nombre · descripción</text>
-<text fill="var(--accent)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="110" y="62">modelo · herramientas</text>
+<text fill="var(--accent)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="110" y="48">nombre Â· descripciÃ³n</text>
+<text fill="var(--accent)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="110" y="62">modelo Â· herramientas</text>
 <line stroke="var(--line2)" stroke-width="1.5" x1="52" x2="168" y1="92" y2="92"></line>
 <line stroke="var(--line2)" stroke-width="1.5" x1="52" x2="168" y1="106" y2="106"></line>
 <line stroke="var(--line2)" stroke-width="1.5" x1="52" x2="150" y1="120" y2="120"></line>
 <line stroke="var(--line2)" stroke-width="1.5" x1="52" x2="168" y1="134" y2="134"></line>
 <line stroke="var(--line2)" stroke-width="1.5" x1="52" x2="140" y1="148" y2="148"></line>
 </svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; os três motivos pra delegar: contexto limpo, custo menor, trabalho em paralelo" data-fig="3"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; os trÃªs motivos pra delegar: contexto limpo, custo menor, trabalho em paralelo" data-fig="3"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <rect height="40" rx="6" stroke="var(--ink-soft)" stroke-width="2" width="52" x="20" y="30"></rect>
 <line stroke="var(--line2)" stroke-width="1.5" x1="28" x2="64" y1="42" y2="42"></line>
 <line stroke="var(--line2)" stroke-width="1.5" x1="28" x2="64" y1="50" y2="50"></line>
@@ -152,18 +152,18 @@ Me ajude a criar esse sub-agente e explique cada parte da ficha antes de salvar.
 <rect height="40" rx="3" stroke="var(--accent)" stroke-width="2" width="16" x="182" y="30"></rect>
 <text fill="var(--muted)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="182" y="88">paralelo</text>
 </svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; uma aspa sem fechar quebra a leitura da ficha inteira — erro mecânico, não de ideia" data-fig="4"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; uma aspa sem fechar quebra a leitura da ficha inteira â€” erro mecÃ¢nico, nÃ£o de ideia" data-fig="4"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <rect height="46" rx="4" stroke="var(--warm)" stroke-width="2.5" width="152" x="34" y="30"></rect>
 <text fill="var(--warm)" font-family="var(--mono)" font-size="9" text-anchor="middle" x="110" y="48">description: "revisa...</text>
-<text fill="var(--warm)" font-family="var(--mono)" font-size="13" text-anchor="middle" x="110" y="62">⚠</text>
+<text fill="var(--warm)" font-family="var(--mono)" font-size="13" text-anchor="middle" x="110" y="62">âš </text>
 <path d="M60 100 L160 100" stroke="var(--line2)" stroke-width="2"></path>
 <path d="M110 100 L110 120" stroke="var(--line2)" stroke-width="2"></path>
 <path d="M110 120 L102 112 M110 120 L118 112" stroke="var(--line2)" stroke-width="2"></path>
 <rect height="46" rx="4" stroke="var(--accent)" stroke-width="2.5" width="152" x="34" y="126"></rect>
 <text fill="var(--accent)" font-family="var(--mono)" font-size="9" text-anchor="middle" x="110" y="146">description: "revisa..."</text>
-<text fill="var(--accent)" font-family="var(--mono)" font-size="12" text-anchor="middle" x="110" y="160">✓</text>
+<text fill="var(--accent)" font-family="var(--mono)" font-size="12" text-anchor="middle" x="110" y="160">âœ“</text>
 </svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; guardado no projeto, só existe ali; guardado na pasta pessoal, vale em qualquer projeto" data-fig="5"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; guardado no projeto, sÃ³ existe ali; guardado na pasta pessoal, vale em qualquer projeto" data-fig="5"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <rect height="54" rx="6" stroke="var(--ink-soft)" stroke-width="2.5" width="70" x="20" y="40"></rect>
 <text fill="var(--muted)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="55" y="105">proyecto</text>
 <circle cx="160" cy="66" r="42" stroke="var(--accent)" stroke-width="2.5"></circle>
@@ -172,9 +172,9 @@ Me ajude a criar esse sub-agente e explique cada parte da ficha antes de salvar.
 <rect height="16" rx="3" stroke="var(--accent)" stroke-width="1.8" width="16" x="164" y="50"></rect>
 <rect height="16" rx="3" stroke="var(--accent)" stroke-width="1.8" width="16" x="152" y="72"></rect>
 </svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; um caminho pergunta se delega; outro pergunta se não — os dois levam a respostas diferentes" data-fig="6"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; um caminho pergunta se delega; outro pergunta se nÃ£o â€” os dois levam a respostas diferentes" data-fig="6"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <circle cx="110" cy="30" r="16" stroke="var(--ink-soft)" stroke-width="2.5"></circle>
-<text fill="var(--muted)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="110" y="35">¿delega?</text>
+<text fill="var(--muted)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="110" y="35">Â¿delega?</text>
 <path d="M98 44 L50 90" stroke="var(--accent)" stroke-width="2"></path>
 <path d="M122 44 L170 90" stroke="var(--line2)" stroke-width="2"></path>
 <rect height="66" rx="6" stroke="var(--accent)" stroke-width="2.2" width="64" x="18" y="92"></rect>
@@ -189,47 +189,47 @@ Me ajude a criar esse sub-agente e explique cada parte da ficha antes de salvar.
 </div>
 <p class="railcap"></p>
 <div class="steps-ind"></div>
-<p class="sidenote">Hay comunidades y colecciones abiertas de subagentes listos para usar como punto de partida. Antes de instalar algo descargado, revísalo por seguridad.</p>
+<p class="sidenote">Hay comunidades y colecciones abiertas de subagentes listos para usar como punto de partida. Antes de instalar algo descargado, revÃ­salo por seguridad.</p>
 </div></aside>
 </div>
 <div class="fecho-wrap">
 <div class="recap-autor">
 <p class="rak">Resumen</p>
 <ul>
-<li>Un subagente es una segunda instancia de IA, con una memoria propia y separada, que solo responde a quien la llamó: nunca conversa con otro subagente.</li>
-<li>Delegar vale la pena cuando el trabajo es grande, repetitivo o puede hacerse en paralelo; no vale la pena cuando es rápido, puntual o depende de pasos secuenciales.</li>
-<li>Un subagente y una skill comparten casi la misma estructura interna. La diferencia real está en el aislamiento de la memoria, el paralelismo y la posibilidad de usar un modelo más barato.</li>
+<li>Un subagente es una segunda instancia de IA, con una memoria propia y separada, que solo responde a quien la llamÃ³: nunca conversa con otro subagente.</li>
+<li>Delegar vale la pena cuando el trabajo es grande, repetitivo o puede hacerse en paralelo; no vale la pena cuando es rÃ¡pido, puntual o depende de pasos secuenciales.</li>
+<li>Un subagente y una skill comparten casi la misma estructura interna. La diferencia real estÃ¡ en el aislamiento de la memoria, el paralelismo y la posibilidad de usar un modelo mÃ¡s barato.</li>
 </ul>
 </div>
 <div class="next-action">
-<p class="nak">Tu próximo paso</p>
+<p class="nak">Tu prÃ³ximo paso</p>
 <p class="na-win">Acabas de crear y probar tu primer subagente: un trabajador permanente al que puedes recurrir siempre que lo necesites.</p>
-<p class="na-action">En los próximos 15 minutos, en tu trabajo real: piensa en una tarea que se repite cada semana y que hoy te obliga a leer mucho: esa es la candidata natural para tu segundo subagente.</p>
-<p class="na-hook">En el próximo módulo, reunirás todo lo que ya aprendiste para construir y publicar un proyecto real, desde tu computadora hasta el mundo.</p>
+<p class="na-action">En los prÃ³ximos 15 minutos, en tu trabajo real: piensa en una tarea que se repite cada semana y que hoy te obliga a leer mucho: esa es la candidata natural para tu segundo subagente.</p>
+<p class="na-hook">En el prÃ³ximo mÃ³dulo, reunirÃ¡s todo lo que ya aprendiste para construir y publicar un proyecto real, desde tu computadora hasta el mundo.</p>
 </div>
 </div>
-<nav class="lnav"><a href="#trilha">← recorrido</a><a href="#trilha">concluir ✓ →</a></nav>
-<footer>Módulo 6 · INEMA.CLUB PRO</footer>
+<nav class="lnav"><a href="#trilha">â† recorrido</a><a href="#trilha">concluir âœ“ â†’</a></nav>
+<footer>MÃ³dulo 6 Â· ARCKHÉ AI PRO</footer>
 <script id="cards-6" type="application/json">
 [
-  {"front":"Por que a conversa principal costuma ficar mais confiável quando delega uma leitura extensa pra um sub-agente?","back":"Porque a leitura pesada acontece numa janela de memória separada e fresca — a conversa principal só recebe o resumo final, sem se encher de coisa irrelevante."},
-  {"front":"Você tem uma tarefa que depende de 4 passos em sequência, cada um usando o resultado do anterior. Isso pede sub-agentes isolados?","back":"Não — sub-agentes não conversam entre si, só reportam pra sessão principal. Passos dependentes em sequência pedem outro desenho, de orquestração entre vários agentes."},
-  {"front":"Skill e sub-agente têm quase a mesma ficha de configuração por baixo. Qual a diferença que realmente importa?","back":"Sub-agente roda numa janela de memória isolada e fresca, permite paralelismo de verdade, e pode usar um modelo diferente da conversa principal; skill normalmente dispara dentro da própria conversa."},
-  {"front":"Um sub-agente novo não disparou quando você esperava. Antes de reescrever tudo do zero, o que vale tentar primeiro?","back":"Pedir pro próprio Claude Code ler a ficha do sub-agente e explicar por que ele não disparou — muitas vezes a causa é um erro mecânico simples, como uma aspa sem fechar."}
+  {"front":"Por que a conversa principal costuma ficar mais confiÃ¡vel quando delega uma leitura extensa pra um sub-agente?","back":"Porque a leitura pesada acontece numa janela de memÃ³ria separada e fresca â€” a conversa principal sÃ³ recebe o resumo final, sem se encher de coisa irrelevante."},
+  {"front":"VocÃª tem uma tarefa que depende de 4 passos em sequÃªncia, cada um usando o resultado do anterior. Isso pede sub-agentes isolados?","back":"NÃ£o â€” sub-agentes nÃ£o conversam entre si, sÃ³ reportam pra sessÃ£o principal. Passos dependentes em sequÃªncia pedem outro desenho, de orquestraÃ§Ã£o entre vÃ¡rios agentes."},
+  {"front":"Skill e sub-agente tÃªm quase a mesma ficha de configuraÃ§Ã£o por baixo. Qual a diferenÃ§a que realmente importa?","back":"Sub-agente roda numa janela de memÃ³ria isolada e fresca, permite paralelismo de verdade, e pode usar um modelo diferente da conversa principal; skill normalmente dispara dentro da prÃ³pria conversa."},
+  {"front":"Um sub-agente novo nÃ£o disparou quando vocÃª esperava. Antes de reescrever tudo do zero, o que vale tentar primeiro?","back":"Pedir pro prÃ³prio Claude Code ler a ficha do sub-agente e explicar por que ele nÃ£o disparou â€” muitas vezes a causa Ã© um erro mecÃ¢nico simples, como uma aspa sem fechar."}
 ]
 </script>
 <!-- COMPLETUDE aula-6 | tipo=FERRAMENTA | steps=6
   [OK] promise            .promise no cold-open (1)
-  [OK] why                .why após a promessa (1)
-  [OK] tempo              valor calculado = 21min (1945 palavras/200 + 10min prática + 0.5min por 1 pergunta de teste-se), aplicado em data-tempo="21min" no fragments/00-shell.html (1)
+  [OK] why                .why apÃ³s a promessa (1)
+  [OK] tempo              valor calculado = 21min (1945 palavras/200 + 10min prÃ¡tica + 0.5min por 1 pergunta de teste-se), aplicado em data-tempo="21min" no fragments/00-shell.html (1)
   [OK] exemplo-profissao  exemplo aplicado em 100% dos steps (6/6)
   [OK] apoio-visual       figura conceitual legendada em 100% dos steps (6/6)
   [OK] practice           .practice[data-mode] (exatamente 1)
-  [OK] psafe              .psafe dentro da prática (1)
+  [OK] psafe              .psafe dentro da prÃ¡tica (1)
   [OK] pgoal-tempo        .pgoal com tempo declarado (1)
   [OK] recap-autor        .recap-autor no fecho (1)
   [OK] next-action        .next-action no fecho (1)
   [OK] cards              <script id="cards-6"> presente (1)
-  [OK] anti-duplicacao    nenhum cartão repete ≥6 palavras seguidas do recap; cartões são pergunta/decisão/contraste/diagnóstico/aplicação, nunca afirmação
-  [N/A] teste-se-FUND     tipo=FERRAMENTA: item não se aplica, mesmo com o teste-se opcional presente (step 6, data-answer="b")
+  [OK] anti-duplicacao    nenhum cartÃ£o repete â‰¥6 palavras seguidas do recap; cartÃµes sÃ£o pergunta/decisÃ£o/contraste/diagnÃ³stico/aplicaÃ§Ã£o, nunca afirmaÃ§Ã£o
+  [N/A] teste-se-FUND     tipo=FERRAMENTA: item nÃ£o se aplica, mesmo com o teste-se opcional presente (step 6, data-answer="b")
 -->

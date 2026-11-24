@@ -1,44 +1,44 @@
 <!DOCTYPE html>
 
-<!-- SHELL formato-curso v5 — "Claude Code para Pessoas Normais" (INEMA · PT-BR · 40+ leigo).
-     Fase 1 do PLAN.md: só esqueleto (nav, tema, motor de progresso, roteamento, portão de
-     completude) — ZERO conteúdo de aula. Cada uma das 10 seções de módulo é um placeholder
+<!-- SHELL formato-curso v5 â€” "Claude Code para Pessoas Normais" (ARCKHÉ Â· PT-BR Â· 40+ leigo).
+     Fase 1 do PLAN.md: sÃ³ esqueleto (nav, tema, motor de progresso, roteamento, portÃ£o de
+     completude) â€” ZERO conteÃºdo de aula. Cada uma das 10 seÃ§Ãµes de mÃ³dulo Ã© um placeholder
      vazio; ver content/CONTRATO-FRAGMENTO.md para o contrato de quem vai preencher.
-     Este arquivo é o corpo do futuro curso.html (montagem final = Fase 4, concatenação
-     determinística). Os caminhos "assets/..." abaixo já são relativos à raiz do projeto,
-     onde o curso.html final vai morar — não à pasta fragments/. -->
+     Este arquivo Ã© o corpo do futuro curso.html (montagem final = Fase 4, concatenaÃ§Ã£o
+     determinÃ­stica). Os caminhos "assets/..." abaixo jÃ¡ sÃ£o relativos Ã  raiz do projeto,
+     onde o curso.html final vai morar â€” nÃ£o Ã  pasta fragments/. -->
 <html data-theme="dark" lang="pt-BR">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="ccpn:curso" name="curso"/>
-<title>Claude Code para Pessoas Normais · INEMA.CLUB PRO</title>
+<title>Claude Code para Pessoas Normais Â· ARCKHÉ AI PRO</title>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&amp;family=Inter:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet"/>
 <link href="assets/aula.css" rel="stylesheet"/>
 <script>(function(){try{var m=document.querySelector('meta[name=curso]');var CK=(m&&m.content)||'v5:curso';var s=JSON.parse(localStorage.getItem(CK));if(s&&s.prefs&&s.prefs.theme)document.documentElement.setAttribute('data-theme',s.prefs.theme);}catch(e){}})();</script>
 <!--
-  PROTOCOLO DE DESCOBERTA (formato-curso-v5/SKILL.md, Passo 0 — bloqueante, registrado como
-  metadado). Respondido pelo orquestrador em 2026-07-13; vale para os 10 módulos — todo agente
-  de conteúdo de módulo deve citar ≥2 destas profissões em CADA step (contrato §"exemplo por
-  profissão", 100% dos steps).
-  - Público específico: pessoas leigas em tecnologia, 40+ anos, "pessoas normais" no sentido do
-    curso original (Nate Herk) — profissionais de conhecimento em geral, não desenvolvedores.
-  - Profissões-alvo (≥2, banco de referência para os exemplos): contador(a) autônomo(a) ·
-    dono(a) de pequeno negócio/loja · coordenador(a) de RH · professor(a) · consultor(a)
+  PROTOCOLO DE DESCOBERTA (formato-curso-v5/SKILL.md, Passo 0 â€” bloqueante, registrado como
+  metadado). Respondido pelo orquestrador em 2026-07-13; vale para os 10 mÃ³dulos â€” todo agente
+  de conteÃºdo de mÃ³dulo deve citar â‰¥2 destas profissÃµes em CADA step (contrato Â§"exemplo por
+  profissÃ£o", 100% dos steps).
+  - PÃºblico especÃ­fico: pessoas leigas em tecnologia, 40+ anos, "pessoas normais" no sentido do
+    curso original (Nate Herk) â€” profissionais de conhecimento em geral, nÃ£o desenvolvedores.
+  - ProfissÃµes-alvo (â‰¥2, banco de referÃªncia para os exemplos): contador(a) autÃ´nomo(a) Â·
+    dono(a) de pequeno negÃ³cio/loja Â· coordenador(a) de RH Â· professor(a) Â· consultor(a)
     freelancer.
-  - Familiaridade com tecnologia: baixa/nenhuma — usa e-mail, WhatsApp, planilha; nunca abriu
-    um terminal; zero conhecimento de programação (mesma premissa do curso original).
-  - Resultado prático esperado: sair usando Claude Code no próprio trabalho — automatizar
-    tarefas repetitivas, organizar informação e "construir seu Jarvis" pessoal — sem depender
+  - Familiaridade com tecnologia: baixa/nenhuma â€” usa e-mail, WhatsApp, planilha; nunca abriu
+    um terminal; zero conhecimento de programaÃ§Ã£o (mesma premissa do curso original).
+  - Resultado prÃ¡tico esperado: sair usando Claude Code no prÃ³prio trabalho â€” automatizar
+    tarefas repetitivas, organizar informaÃ§Ã£o e "construir seu Jarvis" pessoal â€” sem depender
     de outra pessoa pra configurar nada.
-  - Tempo por sessão: sessões curtas (15–25min por aula/módulo), encaixáveis numa rotina de
+  - Tempo por sessÃ£o: sessÃµes curtas (15â€“25min por aula/mÃ³dulo), encaixÃ¡veis numa rotina de
     trabalho cheia.
 -->
 <style>
-  /* Router + estilos da view da trilha (escopados sob #v-trilha). Idêntico ao contrato v5 —
-     tokens/cores/tipografia vêm de assets/aula.css e NÃO são redeclarados aqui. */
+  /* Router + estilos da view da trilha (escopados sob #v-trilha). IdÃªntico ao contrato v5 â€”
+     tokens/cores/tipografia vÃªm de assets/aula.css e NÃƒO sÃ£o redeclarados aqui. */
   .view{display:none}.view.active{display:block}
   .lnav{max-width:1160px;margin:0 auto 5vh;padding:0 clamp(24px,5vw,60px);display:flex;justify-content:space-between;gap:12px}
   .lnav a{font-family:var(--mono);font-size:12px;color:var(--muted);text-decoration:none;border:1px solid var(--line2);border-radius:12px;padding:12px 16px}
@@ -61,130 +61,130 @@
   #v-trilha .au .prog i{display:block;height:100%;width:100%;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .5s}
   #v-trilha footer{max-width:1080px;margin:0 auto;padding:6vh clamp(24px,5vw,60px) 12vh;color:var(--faint);text-align:center;font-family:var(--serif);font-style:italic;border-top:1px solid var(--line)}
 </style>
-<link href="https://inematds.github.io/cccompletopn/fragments/00-shell.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/cccompletopn/en/fragments/00-shell.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/cccompletopn/es/fragments/00-shell.html" hreflang="es" rel="alternate"/></head>
-<body><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="00-shell.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../en/fragments/00-shell.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../es/fragments/00-shell.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="00-shell.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../en/fragments/00-shell.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../es/fragments/00-shell.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <div class="bar"><div class="bar-inner">
-<span class="brand"><a class="mark" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a><a class="pro" href="https://inema.pro" rel="noopener" target="_blank">PRO</a><a class="course" href="#trilha">Claude Code para Pessoas Normais</a></span>
-<a class="back" href="#trilha" style="display:none">← trilha</a>
+<span class="brand"><a class="mark" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a><a class="pro" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a><a class="course" href="#trilha">Claude Code para Pessoas Normais</a></span>
+<a class="back" href="#trilha" style="display:none">â† trilha</a>
 <button class="pill" id="pill" style="display:none">0 lido</button>
 <button id="revbtn">revisar <span id="revn">0</span></button>
-<button id="exbtn">exercícios</button>
+<button id="exbtn">exercÃ­cios</button>
 <button id="jorbtn">jornada</button>
 <button aria-label="Como funciona" id="helpbtn">?</button>
-<button aria-label="Preferências de leitura" id="prefsbtn">Aa</button>
+<button aria-label="PreferÃªncias de leitura" id="prefsbtn">Aa</button>
 <button id="themebtn">tema: escuro</button>
 </div></div>
-<!-- ===== TRILHA (índice dos 10 módulos) ===== -->
+<!-- ===== TRILHA (Ã­ndice dos 10 mÃ³dulos) ===== -->
 <section class="view" id="v-trilha">
 <header class="t-hero"><div class="wrap">
-<p class="kicker">Curso completo · 10 módulos</p>
+<p class="kicker">Curso completo Â· 10 mÃ³dulos</p>
 <h1>Claude Code para <em>Pessoas Normais</em></h1>
-<p class="lead">Um curso conduzido devagar, sem jargão, pra quem nunca abriu um terminal — você sai usando o Claude Code no seu trabalho de verdade, sem precisar de mais ninguém pra configurar nada.</p>
+<p class="lead">Um curso conduzido devagar, sem jargÃ£o, pra quem nunca abriu um terminal â€” vocÃª sai usando o Claude Code no seu trabalho de verdade, sem precisar de mais ninguÃ©m pra configurar nada.</p>
 </div></header>
 <section><div class="wrap">
-<!-- statcards dinâmicos (AD-8) — o motor preenche "você já fez N/M · faltam ~Xmin" -->
+<!-- statcards dinÃ¢micos (AD-8) â€” o motor preenche "vocÃª jÃ¡ fez N/M Â· faltam ~Xmin" -->
 <div class="statcards"></div>
-<p class="eyebrow">Módulos</p>
-<h2>Do início ao fim</h2>
+<p class="eyebrow">MÃ³dulos</p>
+<h2>Do inÃ­cio ao fim</h2>
 <div class="aulas">
 <a class="au on" data-aula="1" href="#aula-1">
 <div class="num">1</div>
-<div><h3>Fundamentos e mentalidade</h3><p>Entenda o que é o Claude Code de verdade e a virada de mentalidade que muda como você trabalha com IA no dia a dia.</p><div class="prog"><i></i></div></div>
-<div class="meta">abrir →</div>
+<div><h3>Fundamentos e mentalidade</h3><p>Entenda o que Ã© o Claude Code de verdade e a virada de mentalidade que muda como vocÃª trabalha com IA no dia a dia.</p><div class="prog"><i></i></div></div>
+<div class="meta">abrir â†’</div>
 </a>
 <a class="au" data-aula="2" href="#aula-2">
 <div class="num">2</div>
-<div><h3>Primeiros passos com Claude Code</h3><p>Instale, abra e dê os primeiros comandos — sem travar, mesmo sem nunca ter usado nada parecido com um terminal.</p><div class="prog"><i></i></div></div>
-<div class="meta">abrir →</div>
+<div><h3>Primeiros passos com Claude Code</h3><p>Instale, abra e dÃª os primeiros comandos â€” sem travar, mesmo sem nunca ter usado nada parecido com um terminal.</p><div class="prog"><i></i></div></div>
+<div class="meta">abrir â†’</div>
 </a>
 <a class="au" data-aula="3" href="#aula-3">
 <div class="num">3</div>
-<div><h3>Estruturação de projetos</h3><p>Organize arquivos e pastas do jeito que o Claude Code entende, pra trabalhar com ele em qualquer projeto real seu.</p><div class="prog"><i></i></div></div>
-<div class="meta">abrir →</div>
+<div><h3>EstruturaÃ§Ã£o de projetos</h3><p>Organize arquivos e pastas do jeito que o Claude Code entende, pra trabalhar com ele em qualquer projeto real seu.</p><div class="prog"><i></i></div></div>
+<div class="meta">abrir â†’</div>
 </a>
 <a class="au" data-aula="4" href="#aula-4">
 <div class="num">4</div>
-<div><h3>Construindo um sistema operacional de IA</h3><p>Monte as regras e rotinas que transformam o Claude Code num assistente que já sabe como você trabalha.</p><div class="prog"><i></i></div></div>
-<div class="meta">abrir →</div>
+<div><h3>Construindo um sistema operacional de IA</h3><p>Monte as regras e rotinas que transformam o Claude Code num assistente que jÃ¡ sabe como vocÃª trabalha.</p><div class="prog"><i></i></div></div>
+<div class="meta">abrir â†’</div>
 </a>
 <a class="au" data-aula="5" href="#aula-5">
 <div class="num">5</div>
-<div><h3>Memória e segundo cérebro</h3><p>Ensine o Claude Code a lembrar do seu contexto entre conversas, em vez de recomeçar do zero toda vez.</p><div class="prog"><i></i></div></div>
-<div class="meta">abrir →</div>
+<div><h3>MemÃ³ria e segundo cÃ©rebro</h3><p>Ensine o Claude Code a lembrar do seu contexto entre conversas, em vez de recomeÃ§ar do zero toda vez.</p><div class="prog"><i></i></div></div>
+<div class="meta">abrir â†’</div>
 </a>
 <a class="au" data-aula="6" href="#aula-6">
 <div class="num">6</div>
-<div><h3>Subagentes</h3><p>Divida tarefas grandes entre vários ajudantes especializados de IA que trabalham em paralelo por você.</p><div class="prog"><i></i></div></div>
-<div class="meta">abrir →</div>
+<div><h3>Subagentes</h3><p>Divida tarefas grandes entre vÃ¡rios ajudantes especializados de IA que trabalham em paralelo por vocÃª.</p><div class="prog"><i></i></div></div>
+<div class="meta">abrir â†’</div>
 </a>
 <a class="au" data-aula="7" href="#aula-7">
 <div class="num">7</div>
-<div><h3>Construção e publicação de projetos</h3><p>Saia de uma ideia solta e chegue a um projeto pronto, publicado e funcionando, do começo ao fim.</p><div class="prog"><i></i></div></div>
-<div class="meta">abrir →</div>
+<div><h3>ConstruÃ§Ã£o e publicaÃ§Ã£o de projetos</h3><p>Saia de uma ideia solta e chegue a um projeto pronto, publicado e funcionando, do comeÃ§o ao fim.</p><div class="prog"><i></i></div></div>
+<div class="meta">abrir â†’</div>
 </a>
 <a class="au" data-aula="8" href="#aula-8">
 <div class="num">8</div>
-<div><h3>Segundo cérebro avançado</h3><p>Aprofunde seu sistema de memória e contexto pra decisões mais consistentes com menos esforço repetido.</p><div class="prog"><i></i></div></div>
-<div class="meta">abrir →</div>
+<div><h3>Segundo cÃ©rebro avanÃ§ado</h3><p>Aprofunde seu sistema de memÃ³ria e contexto pra decisÃµes mais consistentes com menos esforÃ§o repetido.</p><div class="prog"><i></i></div></div>
+<div class="meta">abrir â†’</div>
 </a>
 <a class="au" data-aula="9" href="#aula-9">
 <div class="num">9</div>
-<div><h3>Sistemas multiagentes e automações</h3><p>Coloque vários agentes de IA trabalhando juntos em automações que rodam sozinhas, sem você precisar estar lá.</p><div class="prog"><i></i></div></div>
-<div class="meta">abrir →</div>
+<div><h3>Sistemas multiagentes e automaÃ§Ãµes</h3><p>Coloque vÃ¡rios agentes de IA trabalhando juntos em automaÃ§Ãµes que rodam sozinhas, sem vocÃª precisar estar lÃ¡.</p><div class="prog"><i></i></div></div>
+<div class="meta">abrir â†’</div>
 </a>
 <a class="au" data-aula="10" href="#aula-10">
 <div class="num">10</div>
-<div><h3>Otimização e encerramento</h3><p>Ajuste e revise o que você construiu, com um plano claro pra continuar sozinho depois do curso.</p><div class="prog"><i></i></div></div>
-<div class="meta">abrir →</div>
+<div><h3>OtimizaÃ§Ã£o e encerramento</h3><p>Ajuste e revise o que vocÃª construiu, com um plano claro pra continuar sozinho depois do curso.</p><div class="prog"><i></i></div></div>
+<div class="meta">abrir â†’</div>
 </a>
 </div>
 </div></section>
-<footer><div class="wrap">Claude Code para Pessoas Normais · INEMA.CLUB PRO</div></footer>
+<footer><div class="wrap">Claude Code para Pessoas Normais Â· ARCKHÉ AI PRO</div></footer>
 </section>
-<!-- ===== MÓDULO 1 — Fundamentos e mentalidade =====
-     Wrapper correto pro roteamento (#aula-1 → #v-aula-1 via data-aula) e pra camada de
-     retenção (tudo que o motor injeta automaticamente busca o ancestral ".view[data-aula]").
-     data-tempo é OBRIGATÓRIO no contrato v5 mas o VALOR depende do conteúdo (contagem de
-     palavras) — troque "__TEMPO__" pelo valor real (ex.: "18min") ao finalizar o módulo. -->
+<!-- ===== MÃ“DULO 1 â€” Fundamentos e mentalidade =====
+     Wrapper correto pro roteamento (#aula-1 â†’ #v-aula-1 via data-aula) e pra camada de
+     retenÃ§Ã£o (tudo que o motor injeta automaticamente busca o ancestral ".view[data-aula]").
+     data-tempo Ã© OBRIGATÃ“RIO no contrato v5 mas o VALOR depende do conteÃºdo (contagem de
+     palavras) â€” troque "__TEMPO__" pelo valor real (ex.: "18min") ao finalizar o mÃ³dulo. -->
 <section class="view" data-aula="1" data-tempo="22min" id="v-aula-1">
 <!-- MODULO-01-CONTEUDO-AQUI -->
 </section>
-<!-- ===== MÓDULO 2 — Primeiros passos com Claude Code ===== -->
+<!-- ===== MÃ“DULO 2 â€” Primeiros passos com Claude Code ===== -->
 <section class="view" data-aula="2" data-tempo="21min" id="v-aula-2">
 <!-- MODULO-02-CONTEUDO-AQUI -->
 </section>
-<!-- ===== MÓDULO 3 — Estruturação de projetos ===== -->
+<!-- ===== MÃ“DULO 3 â€” EstruturaÃ§Ã£o de projetos ===== -->
 <section class="view" data-aula="3" data-tempo="20min" id="v-aula-3">
 <!-- MODULO-03-CONTEUDO-AQUI -->
 </section>
-<!-- ===== MÓDULO 4 — Construindo um sistema operacional de IA ===== -->
+<!-- ===== MÃ“DULO 4 â€” Construindo um sistema operacional de IA ===== -->
 <section class="view" data-aula="4" data-tempo="21min" id="v-aula-4">
 <!-- MODULO-04-CONTEUDO-AQUI -->
 </section>
-<!-- ===== MÓDULO 5 — Memória e segundo cérebro ===== -->
+<!-- ===== MÃ“DULO 5 â€” MemÃ³ria e segundo cÃ©rebro ===== -->
 <section class="view" data-aula="5" data-tempo="20min" id="v-aula-5">
 <!-- MODULO-05-CONTEUDO-AQUI -->
 </section>
-<!-- ===== MÓDULO 6 — Subagentes ===== -->
+<!-- ===== MÃ“DULO 6 â€” Subagentes ===== -->
 <section class="view" data-aula="6" data-tempo="21min" id="v-aula-6">
 <!-- MODULO-06-CONTEUDO-AQUI -->
 </section>
-<!-- ===== MÓDULO 7 — Construção e publicação de projetos ===== -->
+<!-- ===== MÃ“DULO 7 â€” ConstruÃ§Ã£o e publicaÃ§Ã£o de projetos ===== -->
 <section class="view" data-aula="7" data-tempo="23min" id="v-aula-7">
 <!-- MODULO-07-CONTEUDO-AQUI -->
 </section>
-<!-- ===== MÓDULO 8 — Segundo cérebro avançado ===== -->
+<!-- ===== MÃ“DULO 8 â€” Segundo cÃ©rebro avanÃ§ado ===== -->
 <section class="view" data-aula="8" data-tempo="23min" id="v-aula-8">
 <!-- MODULO-08-CONTEUDO-AQUI -->
 </section>
-<!-- ===== MÓDULO 9 — Sistemas multiagentes e automações ===== -->
+<!-- ===== MÃ“DULO 9 â€” Sistemas multiagentes e automaÃ§Ãµes ===== -->
 <section class="view" data-aula="9" data-tempo="21min" id="v-aula-9">
 <!-- MODULO-09-CONTEUDO-AQUI -->
 </section>
-<!-- ===== MÓDULO 10 — Otimização e encerramento =====
-     ATENÇÃO (patch de motor, ver assets/curso.js): id/data-aula usam "10" sem zero à
-     esquerda — é o único módulo que exercita o patch do roteador (regex aceita 1–2 dígitos)
-     e do sort numérico de KEYS. Não copiar o padrão "0" aqui. -->
+<!-- ===== MÃ“DULO 10 â€” OtimizaÃ§Ã£o e encerramento =====
+     ATENÃ‡ÃƒO (patch de motor, ver assets/curso.js): id/data-aula usam "10" sem zero Ã 
+     esquerda â€” Ã© o Ãºnico mÃ³dulo que exercita o patch do roteador (regex aceita 1â€“2 dÃ­gitos)
+     e do sort numÃ©rico de KEYS. NÃ£o copiar o padrÃ£o "0" aqui. -->
 <section class="view" data-aula="10" data-tempo="21min" id="v-aula-10">
 <!-- MODULO-10-CONTEUDO-AQUI -->
 </section>
