@@ -115,7 +115,7 @@ Copie-cole e preencha — esta é a espinha inteira de uma aula/módulo:
 </div>
 
 <nav class="lnav"><a href="#trilha">← trilha</a><a href="#trilha">concluir ✓ →</a></nav>
-<footer>Módulo N · INEMA.CLUB PRO</footer>
+<footer>Módulo N · ARCKHÉ PRO</footer>
 
 <!-- cartões: RECUPERAÇÃO ATIVA, nunca resumo do recap acima. id = cards-<valor exato de data-aula> -->
 <script type="application/json" id="cards-N">
