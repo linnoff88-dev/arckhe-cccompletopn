@@ -1,7 +1,7 @@
 # Plano de produêÂ§êÂ£o ê¢â¬â Claude Code for Normal People (formato v5)
 
 Fonte: transcript do vêÂ­deo "Claude Code for Normal People (6 Hour Course)" (Nate Herk, YouTube).
-Formato de destino: `formato-curso-v5` (ARCKHê, dark editorial, pêÂ¡gina êÂºnica com roteamento por hash, retenêÂ§êÂ£o com portêÂ£o de completude).
+Formato de destino: `formato-curso-v5` (ARCKHÉ, dark editorial, pêÂ¡gina êÂºnica com roteamento por hash, retenêÂ§êÂ£o com portêÂ£o de completude).
 
 ## EstratêÂ©gia de tokens
 - Transcript (gigante) foi lido **uma êÂºnica vez** na sessêÂ£o principal e jêÂ¡ foi condensado em 10 briefs por mêÂ³dulo (`content/briefs/modulo-XX.md`). Nenhuma fase depois desta precisa reler o transcript bruto.
@@ -41,6 +41,6 @@ Formato de destino: `formato-curso-v5` (ARCKHê, dark editorial, pêÂ¡gina
 - Fase 2: concluêÂ­da (`a424842`, `67327f3`) ê¢â¬â `fragments/modulo-01.html`, exemplar dourado, verificado com agent-browser. 13/13 itens do manifesto.
 - Fase 3: concluêÂ­da ê¢â¬â mêÂ³dulos 2ê¢â¬â10 gerados em 3 lotes paralelos (2-4, 5-7, 8-10), usando mêÂ³dulo 1 como template. 13/13 do manifesto em cada um.
 - Fase 4: concluêÂ­da (`6060a3d`, `76473c3`) ê¢â¬â `index.html` montado (272KB, 10/10 mêÂ³dulos) e verificado de ponta a ponta com agent-browser: trilha, hash routing bidirecional, interatividade nos 10 mêÂ³dulos, portêÂ£o de completude (10/10 manifestos OK), assets sem 404.
-- Fase 5: publicado ê¢â¬â `git push` feito para `linnoff88-dev/cccompletopn` (GitHub Pages: https://linnoff88-dev.github.io/ e curso adicionado ao portal (ARCKHê AI).
+- Fase 5: publicado ê¢â¬â `git push` feito para `linnoff88-dev/cccompletopn` (GitHub Pages: https://linnoff88-dev.github.io/ e curso adicionado ao portal (ARCKHÉ AI).
 
 Curso "Claude Code para Pessoas Normais" ê¢â¬â COMPLETO, 10/10 mêÂ³dulos, publicado.
