@@ -115,7 +115,7 @@ Copie-cole e preencha ê¢â¬â esta êÂ© a espinha inteira de uma au
 </div>
 
 <nav class="lnav"><a href="#trilha">ê¢â Â trilha</a><a href="#trilha">concluir ê¢Åâ ê¢â â</a></nav>
-<footer>MêÂ³dulo N êÂ· ARCKHÉ AI PRO</footer>
+<footer>MêÂ³dulo N êÂ· ARCKHÉ AI</footer>
 
 <!-- cartêÂµes: RECUPERAêâ¡êÆO ATIVA, nunca resumo do recap acima. id = cards-<valor exato de data-aula> -->
 <script type="application/json" id="cards-N">
