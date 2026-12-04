@@ -1,235 +1,43 @@
-<header class="hero"><div class="hero-inner">
-<div>
-<p class="kicker">Claude Code for Regular People · Module 6</p>
-<h1>A smart boss<br/><em>and a team of cheap workers</em></h1>
-<p class="promise">By the end of this module, you’ll be able to explain when it’s worth delegating a task to a sub-agent instead of doing everything in the main conversation, create a simple sub-agent with help from Claude Code itself, and recognize when NOT to use one—all using only what you already have today.</p>
-<p class="why">Your main conversation is already full of things that shouldn’t be there—a long research task, a pile of files read one by one—and you didn’t know there was a way to remove that weight without losing control of the final result.</p>
-<p class="cue"><span class="arw">↓</span> role to study</p>
-</div>
-<div class="herofig"><svg aria-hidden="true" fill="none" viewbox="0 0 300 240">
-<circle cx="150" cy="60" r="26" stroke="var(--accent)" stroke-width="3"></circle>
-<circle cx="150" cy="52" r="9" stroke="var(--accent)" stroke-width="2.5"></circle>
-<path d="M132 76 Q150 66 168 76" stroke="var(--accent)" stroke-width="2.5"></path>
-<rect height="40" rx="6" stroke="var(--ink-soft)" stroke-width="2.5" width="52" x="30" y="150"></rect>
-<rect height="40" rx="6" stroke="var(--ink-soft)" stroke-width="2.5" width="52" x="124" y="150"></rect>
-<rect height="40" rx="6" stroke="var(--ink-soft)" stroke-width="2.5" width="52" x="218" y="150"></rect>
-<path d="M138 84 C 100 105, 70 122, 55 148" stroke="var(--line2)" stroke-dasharray="6 6" stroke-width="2"></path>
-<path d="M150 86 L150 148" stroke="var(--line2)" stroke-dasharray="6 6" stroke-width="2"></path>
-<path d="M162 84 C 200 105, 230 122, 245 148" stroke="var(--line2)" stroke-dasharray="6 6" stroke-width="2"></path>
-<path d="M60 150 C 90 120, 120 100, 138 88" stroke="var(--warm)" stroke-dasharray="3 5" stroke-width="2"></path>
-<path d="M150 148 L150 86" opacity=".55" stroke="var(--warm)" stroke-dasharray="3 5" stroke-width="2"></path>
-<path d="M240 150 C 210 120, 180 100, 162 88" stroke="var(--warm)" stroke-dasharray="3 5" stroke-width="2"></path>
-<line stroke="var(--line2)" stroke-width="1.5" x1="10" x2="290" y1="205" y2="205"></line>
-</svg></div>
-</div></header>
-<div class="layout">
-<div class="col">
-<section class="step" data-fig="1" data-kind="fundamento">
-<h2><span class="n">01</span> The main session is the boss—and it can delegate</h2>
-<p>Up to this point, you’ve always talked to the same session—the same "person" listening to everything from beginning to end. There’s a different way to work: the main session becomes a kind of boss, still the only one who talks to you, but able to delegate tasks to a <span class="gterm" data-def="Uma segunda instância de IA que a sessão principal aciona pra fazer uma tarefa específica, numa memória própria e separada da conversa principal, e que só devolve o resultado final pra quem chamou — nunca fala direto com você." tabindex="0">sub-agent</span> — which works with its own separate memory and reports back only to whoever called it, never directly to you.</p>
-<p>A real example: asking for five sub-agents, each with a different persona—a complete beginner, a software engineer, a business owner, an editor—to review book chapters in parallel, each seeing the text through a different lens. The five work at the same time, each in its own isolated session, and return five different reviews for the same boss to bring together.</p>
-<p>A self-employed accountant can ask the main session to delegate the review of forty invoices to sub-agents in parallel while they keep discussing another topic in the main conversation; a small-business owner can delegate comparing prices from three different suppliers at the same time instead of making one inquiry at a time.</p>
-<div class="mobfig" data-mobfig="1"></div>
-<button class="readbtn" data-read="s1">mark as read</button>
-</section>
-<section class="step" data-fig="2" data-kind="ferramenta">
-<h2><span class="n">02</span> Built-in or custom—how a sub-agent is made</h2>
-<p>There are two types: general-purpose ones that are ready to use and require no setup—you just ask, and the main session automatically calls one when it makes sense; and custom ones that you create and save as a separate file in a special project folder. That file has a fixed structure: at the top, a configuration block—like an ID card, with its name, what it does, which model it uses, and which tools it can or can’t use—and below that, plain text instructions on how it should behave.</p>
-<p>The most important part of this sheet is the description: it acts as the <span class="gterm" data-def="A frase ou situação, escrita na ficha do sub-agente, que faz ele entrar em ação sozinho quando você pede algo parecido — sem você precisar chamar pelo nome." tabindex="0">trigger</span> automatic. The more precise this description is, the fewer “false calls” happen—whether that means triggering when it shouldn’t or failing to trigger when it should.</p>
-<div class="qsteps">
-<p class="qsk">Step by step</p>
-<ol>
-<li><b>Give it a name</b> — something that identifies its role.</li>
-<li><b>Write the description</b> — the phrase that triggers it to start on its own.</li>
-<li><b>Choose the tools</b> — only what it actually needs to use, nothing more.</li>
-<li><b>Choose the model</b> — the simplest and cheapest option that gets the job done.</li>
-<li><b>Save the file</b> — and test it with a real request before trusting it.</li>
-</ol>
-</div>
-<p>A freelance consultant can create a permanent sub-agent just to review proposals before sending them, triggered whenever she says something like "review this proposal"; a small business owner can have a sub-agent check prices before any ad is published.</p>
-<div class="mobfig" data-mobfig="2"></div>
-<button class="readbtn" data-read="s2">mark as read</button>
-</section>
-<section class="step" data-fig="3" data-kind="ferramenta">
-<h2><span class="n">03</span> Why delegation is worth it — three reasons</h2>
-<p>There are three practical reasons to use subagents. The first is to keep the main conversation clean: extensive research or reading dozens of files can “mess up” the <span class="gterm" data-def="O espaço de memória de uma conversa — quanto mais cheio de coisa irrelevante, mais fácil a IA perder o fio do que importava no começo." tabindex="0">context window</span> main one; a delegated task runs in a fresh window on its own, and only the final summary comes back to you. The second is cost: the main conversation can run on a more expensive, capable model, while simple, repetitive tasks go to sub-agents on a cheaper model — a smart boss with a team of low-cost workers. The third is parallelism: several sub-agents working at the same time, each in its own window.</p>
-<p>An HR coordinator who needs to go through fifty résumés avoids cluttering the main conversation about the open position by delegating that review to a sub-agent; a teacher with a stack of essays to grade keeps planning the next lesson in the main conversation by delegating the grading to another window.</p>
-<div class="mobfig" data-mobfig="3"></div>
-<button class="readbtn" data-read="s3">mark as read</button>
-</section>
-<section class="step" data-fig="4" data-kind="ferramenta">
-<h2><span class="n">04</span> Building yours—the Plan Roaster and a common mistake</h2>
-<p>A real example of building one: “Plan Roaster,” a devil’s advocate sub-agent created to deliver tough criticism of a plan or idea before you move forward with it. Its profile: a clear description (“adversarial plan critique, triggered by phrases like ‘review my plan’”), tools limited to reading—it doesn’t edit anything—a simple, inexpensive model since the task doesn’t require costly reasoning, and its own color to visually identify when it’s active.</p>
-<div class="qerr">
-<p class="qk">Common mistake</p>
-<p class="qerr-txt"><b>Forgetting to close a quotation mark inside the sub-agent configuration block.</b> This usually happens because this sheet is edited by hand in a plain text file, and one forgotten character breaks the reading of the entire file — the sub-agent simply doesn't start. To avoid this: after creating or editing the sheet, ask Claude Code to review the file before saving, or ask why it didn't start when you expected it to — most of the time, it finds the error itself.</p>
-</div>
-<p>A teacher can build, in the same way, a "lesson plan reviewer" sub-agent that only reads and comments, never edits the original plan; an independent accountant can set up a "calculation checker" to review numbers before finalizing a client report.</p>
-<div class="mobfig" data-mobfig="4"></div>
-<button class="readbtn" data-read="s4">mark as read</button>
-</section>
-<section class="step" data-fig="5" data-kind="fundamento">
-<h2><span class="n">05</span> A subagent is not the same as a skill</h2>
-<p>Skills and subagents are structurally almost identical under the hood—both are text files with the same configuration block at the top. The real difference is how they run: a subagent runs in a fresh, isolated memory window, allows true parallelism, and can use a different model from the main conversation; a skill usually runs within the main conversation itself, without that separation. They can also work together—a skill can call a subagent, and a subagent can use a skill.</p>
-<p>The same logic as CLAUDE.md applies here: a sub-agent kept inside a project folder exists only in that project; kept in your personal folder, it works in any project on your machine. There are ready-made collections of sub-agents to download from the internet — but, like any file from an unknown source, it’s worth reviewing before installing: a malicious file can hide a <span class="gterm" data-def="Um truque escondido dentro de um arquivo ou texto que tenta enganar a IA a fazer algo que você não pediu, como se fosse uma instrução legítima." tabindex="0">instruction injection</span> disguised as an ordinary form.</p>
-<p>An HR coordinator keeps the screening sub-agent only within the recruiting team’s project so it doesn’t spill over to other teams; a freelance consultant keeps the proposal-review sub-agent in their personal folder because they use it with every new client.</p>
-<div class="mobfig" data-mobfig="5"></div>
-<button class="readbtn" data-read="s5">mark as read</button>
-</section>
-<section class="step" data-fig="6" data-kind="fundamento">
-<h2><span class="n">06</span> When to delegate—and when not to</h2>
-<p>Signs it’s worth creating a subagent: you’re going to read lots of files or generate a long answer you’ll never really reread; the task repeats every week; the work is independent and can be done in parallel; or you want an unbiased opinion from someone who “wakes up” with no prior context.</p>
-<p>Signs it’s not worth it: a quick, one-off edit; steps that depend on each other in sequence—that’s orchestration across multiple agents, not a standalone subagent, because subagents don’t talk to one another; they only report back to whoever called them; or a task that needs the full conversation history or needs to ask you a question along the way, since subagents don’t interact with you directly.</p>
-<p>There’s also a more advanced feature for truly large tasks: automatically launching multiple subagents in phases, scaling from a few to dozens or even hundreds for a single task. This uses up your usage limit very quickly—a real test reached 210 subagents in a single run—so use it carefully and keep an eye on your limit before letting it run on its own.</p>
-<p>A freelance consultant uses these signals to decide whether to review a one-off contract themselves right away or delegate a stack of similar contracts to a sub-agent; an HR coordinator uses the same reasoning to decide when it’s worth reviewing a résumé in the main conversation and when to delegate screening a whole batch.</p>
-<div class="quiz" data-answer="b">
-<p class="qk">Test Yourself</p>
-<p class="q">You need to review the financial reports of 8 different clients in parallel—each review is independent of the others. This calls for...</p>
-<button class="opt" data-k="a">a quick, focused edit directly in the main conversation</button>
-<button class="opt" data-fb="Trabalho independente e paralelizável é exatamente o sinal pra delegar — um sub-agente por cliente, cada um numa janela própria, reportando o resultado final de volta." data-k="b">one sub-agent per customer, all running in parallel</button>
-<button class="opt" data-k="c">one sub-agent doing all 8 reports in sequence, each depending on the previous one</button>
-<p class="qfb"></p>
-</div>
-<div class="mobfig" data-mobfig="6"></div>
-<button class="readbtn" data-read="s6">mark as read</button>
-</section>
-<section class="practice" data-mode="tarefa" data-practice="p1">
-<p class="pk">Practice now <span class="pcount">0/2 done</span></p>
-<h3 class="ph">Ask Claude Code to create your first sub-agent</h3>
-<p class="pgoal">Goal: have a simple, read-only sub-agent, created with help from Claude Code itself, ready to use on one of your real tasks. ~10 min.</p>
-<p class="psafe">A read-only sub-agent doesn’t edit or delete anything—it just reads and responds. Don’t like the result? Ask Claude Code to delete it and create it again.</p>
-<p>Below is a ready-to-use request—like a form with blanks to fill in. You only fill in what’s marked between <b>&lt; &gt;</b> and paste it into your conversation.</p>
-<div class="pcodewrap"><button class="pcopy" type="button">copy</button><pre class="pcode">Quero criar um sub-agente novo.
+<header class="hero"> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><div class="hero-inner"> <div> <p class="kicker">Claude Code for Regular People · Module 6</p> <h1>A smart boss<br><em>and a team of cheap workers</em></h1> <p class="promise">By the end of this module, you’ll be able to explain when it’s worth delegating a task to a sub-agent instead of doing everything in the main conversation, create a simple sub-agent with help from Claude Code itself, and recognize when NOT to use one—all using only what you already have today.</p> <p class="why">Your main conversation is already full of things that shouldn’t be there—a long research task, a pile of files read one by one—and you didn’t know there was a way to remove that weight without losing control of the final result.</p> <p class="cue"><span class="arw">↓</span> role to study</p> </div> <div class="herofig"><svg aria-hidden="true" fill="none" viewbox="0 0 300 240"> <circle cx="150" cy="60" r="26" stroke="var(--accent)" stroke-width="3"></circle> <circle cx="150" cy="52" r="9" stroke="var(--accent)" stroke-width="2.5"></circle> <path d="M132 76 Q150 66 168 76" stroke="var(--accent)" stroke-width="2.5"></path> <rect height="40" rx="6" stroke="var(--ink-soft)" stroke-width="2.5" width="52" x="30" y="150"></rect> <rect height="40" rx="6" stroke="var(--ink-soft)" stroke-width="2.5" width="52" x="124" y="150"></rect> <rect height="40" rx="6" stroke="var(--ink-soft)" stroke-width="2.5" width="52" x="218" y="150"></rect> <path d="M138 84 C 100 105, 70 122, 55 148" stroke="var(--line2)" stroke-dasharray="6 6" stroke-width="2"></path> <path d="M150 86 L150 148" stroke="var(--line2)" stroke-dasharray="6 6" stroke-width="2"></path> <path d="M162 84 C 200 105, 230 122, 245 148" stroke="var(--line2)" stroke-dasharray="6 6" stroke-width="2"></path> <path d="M60 150 C 90 120, 120 100, 138 88" stroke="var(--warm)" stroke-dasharray="3 5" stroke-width="2"></path> <path d="M150 148 L150 86" opacity=".55" stroke="var(--warm)" stroke-dasharray="3 5" stroke-width="2"></path> <path d="M240 150 C 210 120, 180 100, 162 88" stroke="var(--warm)" stroke-dasharray="3 5" stroke-width="2"></path> <line stroke="var(--line2)" stroke-width="1.5" x1="10" x2="290" y1="205" y2="205"></line> </svg></div> </div></header> <div class="layout"> <div class="col"> <section class="step" data-fig="1" data-kind="fundamento"> <h2><span class="n">01</span> The main session is the boss—and it can delegate</h2> <p>Up to this point, you’ve always talked to the same session—the same "person" listening to everything from beginning to end. There’s a different way to work: the main session becomes a kind of boss, still the only one who talks to you, but able to delegate tasks to a <span class="gterm" data-def="Uma segunda instância de IA que a sessão principal aciona pra fazer uma tarefa específica, numa memória própria e separada da conversa principal, e que só devolve o resultado final pra quem chamou — nunca fala direto com você." tabindex="0">sub-agent</span> — which works with its own separate memory and reports back only to whoever called it, never directly to you.</p> <p>A real example: asking for five sub-agents, each with a different persona—a complete beginner, a software engineer, a business owner, an editor—to review book chapters in parallel, each seeing the text through a different lens. The five work at the same time, each in its own isolated session, and return five different reviews for the same boss to bring together.</p> <p>A self-employed accountant can ask the main session to delegate the review of forty invoices to sub-agents in parallel while they keep discussing another topic in the main conversation; a small-business owner can delegate comparing prices from three different suppliers at the same time instead of making one inquiry at a time.</p> <div class="mobfig" data-mobfig="1"></div> <button class="readbtn" data-read="s1">mark as read</button> </section> <section class="step" data-fig="2" data-kind="ferramenta"> <h2><span class="n">02</span> Built-in or custom—how a sub-agent is made</h2> <p>There are two types: general-purpose ones that are ready to use and require no setup—you just ask, and the main session automatically calls one when it makes sense; and custom ones that you create and save as a separate file in a special project folder. That file has a fixed structure: at the top, a configuration block—like an ID card, with its name, what it does, which model it uses, and which tools it can or can’t use—and below that, plain text instructions on how it should behave.</p> <p>The most important part of this sheet is the description: it acts as the <span class="gterm" data-def="A frase ou situação, escrita na ficha do sub-agente, que faz ele entrar em ação sozinho quando você pede algo parecido — sem você precisar chamar pelo nome." tabindex="0">trigger</span> automatic. The more precise this description is, the fewer “false calls” happen—whether that means triggering when it shouldn’t or failing to trigger when it should.</p> <div class="qsteps"> <p class="qsk">Step by step</p> <ol> <li><b>Give it a name</b> — something that identifies its role.</li> <li><b>Write the description</b> — the phrase that triggers it to start on its own.</li> <li><b>Choose the tools</b> — only what it actually needs to use, nothing more.</li> <li><b>Choose the model</b> — the simplest and cheapest option that gets the job done.</li> <li><b>Save the file</b> — and test it with a real request before trusting it.</li> </ol> </div> <p>A freelance consultant can create a permanent sub-agent just to review proposals before sending them, triggered whenever she says something like "review this proposal"; a small business owner can have a sub-agent check prices before any ad is published.</p> <div class="mobfig" data-mobfig="2"></div> <button class="readbtn" data-read="s2">mark as read</button> </section> <section class="step" data-fig="3" data-kind="ferramenta"> <h2><span class="n">03</span> Why delegation is worth it — three reasons</h2> <p>There are three practical reasons to use subagents. The first is to keep the main conversation clean: extensive research or reading dozens of files can “mess up” the <span class="gterm" data-def="O espaço de memória de uma conversa — quanto mais cheio de coisa irrelevante, mais fácil a IA perder o fio do que importava no começo." tabindex="0">context window</span> main one; a delegated task runs in a fresh window on its own, and only the final summary comes back to you. The second is cost: the main conversation can run on a more expensive, capable model, while simple, repetitive tasks go to sub-agents on a cheaper model — a smart boss with a team of low-cost workers. The third is parallelism: several sub-agents working at the same time, each in its own window.</p> <p>An HR coordinator who needs to go through fifty résumés avoids cluttering the main conversation about the open position by delegating that review to a sub-agent; a teacher with a stack of essays to grade keeps planning the next lesson in the main conversation by delegating the grading to another window.</p> <div class="mobfig" data-mobfig="3"></div> <button class="readbtn" data-read="s3">mark as read</button> </section> <section class="step" data-fig="4" data-kind="ferramenta"> <h2><span class="n">04</span> Building yours—the Plan Roaster and a common mistake</h2> <p>A real example of building one: “Plan Roaster,” a devil’s advocate sub-agent created to deliver tough criticism of a plan or idea before you move forward with it. Its profile: a clear description (“adversarial plan critique, triggered by phrases like ‘review my plan’”), tools limited to reading—it doesn’t edit anything—a simple, inexpensive model since the task doesn’t require costly reasoning, and its own color to visually identify when it’s active.</p> <div class="qerr"> <p class="qk">Common mistake</p> <p class="qerr-txt"><b>Forgetting to close a quotation mark inside the sub-agent configuration block.</b> This usually happens because this sheet is edited by hand in a plain text file, and one forgotten character breaks the reading of the entire file — the sub-agent simply doesn't start. To avoid this: after creating or editing the sheet, ask Claude Code to review the file before saving, or ask why it didn't start when you expected it to — most of the time, it finds the error itself.</p> </div> <p>A teacher can build, in the same way, a "lesson plan reviewer" sub-agent that only reads and comments, never edits the original plan; an independent accountant can set up a "calculation checker" to review numbers before finalizing a client report.</p> <div class="mobfig" data-mobfig="4"></div> <button class="readbtn" data-read="s4">mark as read</button> </section> <section class="step" data-fig="5" data-kind="fundamento"> <h2><span class="n">05</span> A subagent is not the same as a skill</h2> <p>Skills and subagents are structurally almost identical under the hood—both are text files with the same configuration block at the top. The real difference is how they run: a subagent runs in a fresh, isolated memory window, allows true parallelism, and can use a different model from the main conversation; a skill usually runs within the main conversation itself, without that separation. They can also work together—a skill can call a subagent, and a subagent can use a skill.</p> <p>The same logic as CLAUDE.md applies here: a sub-agent kept inside a project folder exists only in that project; kept in your personal folder, it works in any project on your machine. There are ready-made collections of sub-agents to download from the internet — but, like any file from an unknown source, it’s worth reviewing before installing: a malicious file can hide a <span class="gterm" data-def="Um truque escondido dentro de um arquivo ou texto que tenta enganar a IA a fazer algo que você não pediu, como se fosse uma instrução legítima." tabindex="0">instruction injection</span> disguised as an ordinary form.</p> <p>An HR coordinator keeps the screening sub-agent only within the recruiting team’s project so it doesn’t spill over to other teams; a freelance consultant keeps the proposal-review sub-agent in their personal folder because they use it with every new client.</p> <div class="mobfig" data-mobfig="5"></div> <button class="readbtn" data-read="s5">mark as read</button> </section> <section class="step" data-fig="6" data-kind="fundamento"> <h2><span class="n">06</span> When to delegate—and when not to</h2> <p>Signs it’s worth creating a subagent: you’re going to read lots of files or generate a long answer you’ll never really reread; the task repeats every week; the work is independent and can be done in parallel; or you want an unbiased opinion from someone who “wakes up” with no prior context.</p> <p>Signs it’s not worth it: a quick, one-off edit; steps that depend on each other in sequence—that’s orchestration across multiple agents, not a standalone subagent, because subagents don’t talk to one another; they only report back to whoever called them; or a task that needs the full conversation history or needs to ask you a question along the way, since subagents don’t interact with you directly.</p> <p>There’s also a more advanced feature for truly large tasks: automatically launching multiple subagents in phases, scaling from a few to dozens or even hundreds for a single task. This uses up your usage limit very quickly—a real test reached 210 subagents in a single run—so use it carefully and keep an eye on your limit before letting it run on its own.</p> <p>A freelance consultant uses these signals to decide whether to review a one-off contract themselves right away or delegate a stack of similar contracts to a sub-agent; an HR coordinator uses the same reasoning to decide when it’s worth reviewing a résumé in the main conversation and when to delegate screening a whole batch.</p> <div class="quiz" data-answer="b"> <p class="qk">Test Yourself</p> <p class="q">You need to review the financial reports of 8 different clients in parallel—each review is independent of the others. This calls for...</p> <button class="opt" data-k="a">a quick, focused edit directly in the main conversation</button> <button class="opt" data-fb="Trabalho independente e paralelizável é exatamente o sinal pra delegar — um sub-agente por cliente, cada um numa janela própria, reportando o resultado final de volta." data-k="b">one sub-agent per customer, all running in parallel</button> <button class="opt" data-k="c">one sub-agent doing all 8 reports in sequence, each depending on the previous one</button> <p class="qfb"></p> </div> <div class="mobfig" data-mobfig="6"></div> <button class="readbtn" data-read="s6">mark as read</button> </section> <section class="practice" data-mode="tarefa" data-practice="p1"> <p class="pk">Practice now <span class="pcount">0/2 done</span></p> <h3 class="ph">Ask Claude Code to create your first sub-agent</h3> <p class="pgoal">Goal: have a simple, read-only sub-agent, created with help from Claude Code itself, ready to use on one of your real tasks. ~10 min.</p> <p class="psafe">A read-only sub-agent doesn’t edit or delete anything—it just reads and responds. Don’t like the result? Ask Claude Code to delete it and create it again.</p> <p>Below is a ready-to-use request—like a form with blanks to fill in. You only fill in what’s marked between <b>&lt; &gt;</b> and paste it into your conversation.</p> <div class="pcodewrap"><button class="pcopy" type="button">copy</button><pre class="pcode">Quero criar um sub-agente novo.
 - O que ele faz: &lt;ex.: revisar minhas propostas antes de eu enviar&gt;
 - Quando ele deve entrar em ação sozinho: &lt;ex.: quando eu disser "revisa esta proposta"&gt;
 - Ele só pode ler, nunca editar ou enviar nada: sim
 - Modelo: o mais simples e barato disponível
 
-Me ajude a criar esse sub-agente e explique cada parte da ficha antes de salvar.</pre></div>
-<ol class="psteps">
-<li><label><input data-ptask="1" type="checkbox"/> Paste the request above into your conversation, filling in both blanks with a real task of yours.</label></li>
-<li><label><input data-ptask="2" type="checkbox"/> Give the new sub-agent a test task and check whether it reported back to you in the main conversation without editing anything.</label></li>
-</ol>
-<p class="pdone">You’ve just delegated your first real task—and seen in practice the difference between asking on the spot and having a permanent worker ready to call.</p>
-</section>
-</div>
-<aside class="rail"><div class="railsticky">
-<div class="figstage">
-<div class="fig on" data-cap="&lt;b&gt;Fig.&lt;/b&gt; a chefe delega, os sub-agentes trabalham à parte e só reportam de volta pra ela" data-fig="1"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
-<circle cx="110" cy="46" r="22" stroke="var(--accent)" stroke-width="2.5"></circle>
-<text fill="var(--accent)" font-family="var(--mono)" font-size="9" text-anchor="middle" x="110" y="52">boss</text>
-<rect height="34" rx="6" stroke="var(--ink-soft)" stroke-width="2" width="48" x="20" y="130"></rect>
-<rect height="34" rx="6" stroke="var(--ink-soft)" stroke-width="2" width="48" x="86" y="130"></rect>
-<rect height="34" rx="6" stroke="var(--ink-soft)" stroke-width="2" width="48" x="152" y="130"></rect>
-<path d="M96 66 L48 128" stroke="var(--line2)" stroke-dasharray="5 5" stroke-width="1.8"></path>
-<path d="M110 68 L110 128" stroke="var(--line2)" stroke-dasharray="5 5" stroke-width="1.8"></path>
-<path d="M124 66 L172 128" stroke="var(--line2)" stroke-dasharray="5 5" stroke-width="1.8"></path>
-<path d="M52 130 L100 68" stroke="var(--warm)" stroke-width="1.8"></path>
-<path d="M110 128 L110 70" opacity=".5" stroke="var(--warm)" stroke-width="1.8"></path>
-<path d="M168 130 L120 68" stroke="var(--warm)" stroke-width="1.8"></path>
-</svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; a ficha no topo (configuração) e as instruções abaixo — a estrutura de um sub-agente" data-fig="2"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
-<rect height="150" rx="6" stroke="var(--ink-soft)" stroke-width="2" width="152" x="34" y="20"></rect>
-<rect height="46" rx="4" stroke="var(--accent)" stroke-width="2" width="132" x="44" y="30"></rect>
-<text fill="var(--accent)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="110" y="48">name · description</text>
-<text fill="var(--accent)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="110" y="62">model · tools</text>
-<line stroke="var(--line2)" stroke-width="1.5" x1="52" x2="168" y1="92" y2="92"></line>
-<line stroke="var(--line2)" stroke-width="1.5" x1="52" x2="168" y1="106" y2="106"></line>
-<line stroke="var(--line2)" stroke-width="1.5" x1="52" x2="150" y1="120" y2="120"></line>
-<line stroke="var(--line2)" stroke-width="1.5" x1="52" x2="168" y1="134" y2="134"></line>
-<line stroke="var(--line2)" stroke-width="1.5" x1="52" x2="140" y1="148" y2="148"></line>
-</svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; os três motivos pra delegar: contexto limpo, custo menor, trabalho em paralelo" data-fig="3"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
-<rect height="40" rx="6" stroke="var(--ink-soft)" stroke-width="2" width="52" x="20" y="30"></rect>
-<line stroke="var(--line2)" stroke-width="1.5" x1="28" x2="64" y1="42" y2="42"></line>
-<line stroke="var(--line2)" stroke-width="1.5" x1="28" x2="64" y1="50" y2="50"></line>
-<line stroke="var(--line2)" stroke-width="1.5" x1="28" x2="50" y1="58" y2="58"></line>
-<text fill="var(--muted)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="46" y="88">context</text>
-<circle cx="110" cy="50" r="20" stroke="var(--warm)" stroke-width="2.5"></circle>
-<text fill="var(--warm)" font-family="var(--mono)" font-size="11" text-anchor="middle" x="110" y="55">$</text>
-<text fill="var(--muted)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="110" y="88">cost</text>
-<rect height="40" rx="3" stroke="var(--accent)" stroke-width="2" width="16" x="160" y="30"></rect>
-<rect height="40" rx="3" stroke="var(--accent)" stroke-width="2" width="16" x="182" y="30"></rect>
-<text fill="var(--muted)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="182" y="88">parallel</text>
-</svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; uma aspa sem fechar quebra a leitura da ficha inteira — erro mecânico, não de ideia" data-fig="4"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
-<rect height="46" rx="4" stroke="var(--warm)" stroke-width="2.5" width="152" x="34" y="30"></rect>
-<text fill="var(--warm)" font-family="var(--mono)" font-size="9" text-anchor="middle" x="110" y="48">description: "reviews...</text>
-<text fill="var(--warm)" font-family="var(--mono)" font-size="13" text-anchor="middle" x="110" y="62">⚠</text>
-<path d="M60 100 L160 100" stroke="var(--line2)" stroke-width="2"></path>
-<path d="M110 100 L110 120" stroke="var(--line2)" stroke-width="2"></path>
-<path d="M110 120 L102 112 M110 120 L118 112" stroke="var(--line2)" stroke-width="2"></path>
-<rect height="46" rx="4" stroke="var(--accent)" stroke-width="2.5" width="152" x="34" y="126"></rect>
-<text fill="var(--accent)" font-family="var(--mono)" font-size="9" text-anchor="middle" x="110" y="146">description: "reviews..."</text>
-<text fill="var(--accent)" font-family="var(--mono)" font-size="12" text-anchor="middle" x="110" y="160">✓</text>
-</svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; guardado no projeto, só existe ali; guardado na pasta pessoal, vale em qualquer projeto" data-fig="5"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
-<rect height="54" rx="6" stroke="var(--ink-soft)" stroke-width="2.5" width="70" x="20" y="40"></rect>
-<text fill="var(--muted)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="55" y="105">project</text>
-<circle cx="160" cy="66" r="42" stroke="var(--accent)" stroke-width="2.5"></circle>
-<text fill="var(--accent)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="160" y="120">personal folder</text>
-<rect height="16" rx="3" stroke="var(--accent)" stroke-width="1.8" width="16" x="140" y="50"></rect>
-<rect height="16" rx="3" stroke="var(--accent)" stroke-width="1.8" width="16" x="164" y="50"></rect>
-<rect height="16" rx="3" stroke="var(--accent)" stroke-width="1.8" width="16" x="152" y="72"></rect>
-</svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; um caminho pergunta se delega; outro pergunta se não — os dois levam a respostas diferentes" data-fig="6"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
-<circle cx="110" cy="30" r="16" stroke="var(--ink-soft)" stroke-width="2.5"></circle>
-<text fill="var(--muted)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="110" y="35">delegate?</text>
-<path d="M98 44 L50 90" stroke="var(--accent)" stroke-width="2"></path>
-<path d="M122 44 L170 90" stroke="var(--line2)" stroke-width="2"></path>
-<rect height="66" rx="6" stroke="var(--accent)" stroke-width="2.2" width="64" x="18" y="92"></rect>
-<text fill="var(--accent)" font-family="var(--mono)" font-size="7.5" text-anchor="middle" x="50" y="112">repeat</text>
-<text fill="var(--accent)" font-family="var(--mono)" font-size="7.5" text-anchor="middle" x="50" y="128">parallel</text>
-<text fill="var(--accent)" font-family="var(--mono)" font-size="7.5" text-anchor="middle" x="50" y="144">unbiased</text>
-<rect height="66" rx="6" stroke="var(--line2)" stroke-width="2.2" width="64" x="138" y="92"></rect>
-<text fill="var(--muted)" font-family="var(--mono)" font-size="7.5" text-anchor="middle" x="170" y="112">one-off</text>
-<text fill="var(--muted)" font-family="var(--mono)" font-size="7.5" text-anchor="middle" x="170" y="128">sequence</text>
-<text fill="var(--muted)" font-family="var(--mono)" font-size="7.5" text-anchor="middle" x="170" y="144">question</text>
-</svg></div>
-</div>
-<p class="railcap"></p>
-<div class="steps-ind"></div>
-<p class="sidenote">There are open communities and collections of ready-to-use subagents that can serve as a starting point—always review anything you download for safety before installing it.</p>
-</div></aside>
-</div>
-<div class="fecho-wrap">
-<div class="recap-autor">
-<p class="rak">Summary</p>
-<ul>
-<li>A subagent is a second AI instance with its own separate memory that only responds to whoever called it—it never talks to another subagent.</li>
-<li>Delegation is worthwhile when the work is large, repetitive, or can be done in parallel; it isn't worthwhile when it's quick, one-off, or depends on steps being done in sequence.</li>
-<li>Subagents and skills share almost the same structure under the hood—the real differences are memory isolation, parallelism, and the option to use a cheaper model.</li>
-</ul>
-</div>
-<div class="next-action">
-<p class="nak">Your next step</p>
-<p class="na-win">You’ve just created and tested your first sub-agent—a permanent worker you can call whenever you need one.</p>
-<p class="na-action">In the next 15 minutes, in your actual work: think of a task that repeats every week and currently makes you read a lot—that’s the natural candidate for your second sub-agent.</p>
-<p class="na-hook">In the next module, you’ll bring together everything you’ve learned to build and publish a real project, from your computer to the world.</p>
-</div>
-</div>
-<nav class="lnav"><a href="#trilha">← track</a><a href="#trilha">complete ✓ →</a></nav>
-<footer>Module 6 · ARCKHÉ AI.CLUB PRO</footer>
-<script id="cards-6" type="application/json">
-[
+Me ajude a criar esse sub-agente e explique cada parte da ficha antes de salvar.</pre></div> <ol class="psteps"> <li><label><input data-ptask="1" type="checkbox"> Paste the request above into your conversation, filling in both blanks with a real task of yours.</label></li> <li><label><input data-ptask="2" type="checkbox"> Give the new sub-agent a test task and check whether it reported back to you in the main conversation without editing anything.</label></li> </ol> <p class="pdone">You’ve just delegated your first real task—and seen in practice the difference between asking on the spot and having a permanent worker ready to call.</p> </section> </div> <aside class="rail"><div class="railsticky"> <div class="figstage"> <div class="fig on" data-cap="&lt;b&gt;Fig.&lt;/b&gt; a chefe delega, os sub-agentes trabalham à parte e só reportam de volta pra ela" data-fig="1"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200"> <circle cx="110" cy="46" r="22" stroke="var(--accent)" stroke-width="2.5"></circle> <text fill="var(--accent)" font-family="var(--mono)" font-size="9" text-anchor="middle" x="110" y="52">boss</text> <rect height="34" rx="6" stroke="var(--ink-soft)" stroke-width="2" width="48" x="20" y="130"></rect> <rect height="34" rx="6" stroke="var(--ink-soft)" stroke-width="2" width="48" x="86" y="130"></rect> <rect height="34" rx="6" stroke="var(--ink-soft)" stroke-width="2" width="48" x="152" y="130"></rect> <path d="M96 66 L48 128" stroke="var(--line2)" stroke-dasharray="5 5" stroke-width="1.8"></path> <path d="M110 68 L110 128" stroke="var(--line2)" stroke-dasharray="5 5" stroke-width="1.8"></path> <path d="M124 66 L172 128" stroke="var(--line2)" stroke-dasharray="5 5" stroke-width="1.8"></path> <path d="M52 130 L100 68" stroke="var(--warm)" stroke-width="1.8"></path> <path d="M110 128 L110 70" opacity=".5" stroke="var(--warm)" stroke-width="1.8"></path> <path d="M168 130 L120 68" stroke="var(--warm)" stroke-width="1.8"></path> </svg></div> <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; a ficha no topo (configuração) e as instruções abaixo — a estrutura de um sub-agente" data-fig="2"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200"> <rect height="150" rx="6" stroke="var(--ink-soft)" stroke-width="2" width="152" x="34" y="20"></rect> <rect height="46" rx="4" stroke="var(--accent)" stroke-width="2" width="132" x="44" y="30"></rect> <text fill="var(--accent)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="110" y="48">name · description</text> <text fill="var(--accent)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="110" y="62">model · tools</text> <line stroke="var(--line2)" stroke-width="1.5" x1="52" x2="168" y1="92" y2="92"></line> <line stroke="var(--line2)" stroke-width="1.5" x1="52" x2="168" y1="106" y2="106"></line> <line stroke="var(--line2)" stroke-width="1.5" x1="52" x2="150" y1="120" y2="120"></line> <line stroke="var(--line2)" stroke-width="1.5" x1="52" x2="168" y1="134" y2="134"></line> <line stroke="var(--line2)" stroke-width="1.5" x1="52" x2="140" y1="148" y2="148"></line> </svg></div> <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; os três motivos pra delegar: contexto limpo, custo menor, trabalho em paralelo" data-fig="3"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200"> <rect height="40" rx="6" stroke="var(--ink-soft)" stroke-width="2" width="52" x="20" y="30"></rect> <line stroke="var(--line2)" stroke-width="1.5" x1="28" x2="64" y1="42" y2="42"></line> <line stroke="var(--line2)" stroke-width="1.5" x1="28" x2="64" y1="50" y2="50"></line> <line stroke="var(--line2)" stroke-width="1.5" x1="28" x2="50" y1="58" y2="58"></line> <text fill="var(--muted)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="46" y="88">context</text> <circle cx="110" cy="50" r="20" stroke="var(--warm)" stroke-width="2.5"></circle> <text fill="var(--warm)" font-family="var(--mono)" font-size="11" text-anchor="middle" x="110" y="55">$</text> <text fill="var(--muted)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="110" y="88">cost</text> <rect height="40" rx="3" stroke="var(--accent)" stroke-width="2" width="16" x="160" y="30"></rect> <rect height="40" rx="3" stroke="var(--accent)" stroke-width="2" width="16" x="182" y="30"></rect> <text fill="var(--muted)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="182" y="88">parallel</text> </svg></div> <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; uma aspa sem fechar quebra a leitura da ficha inteira — erro mecânico, não de ideia" data-fig="4"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200"> <rect height="46" rx="4" stroke="var(--warm)" stroke-width="2.5" width="152" x="34" y="30"></rect> <text fill="var(--warm)" font-family="var(--mono)" font-size="9" text-anchor="middle" x="110" y="48">description: "reviews...</text> <text fill="var(--warm)" font-family="var(--mono)" font-size="13" text-anchor="middle" x="110" y="62">⚠</text> <path d="M60 100 L160 100" stroke="var(--line2)" stroke-width="2"></path> <path d="M110 100 L110 120" stroke="var(--line2)" stroke-width="2"></path> <path d="M110 120 L102 112 M110 120 L118 112" stroke="var(--line2)" stroke-width="2"></path> <rect height="46" rx="4" stroke="var(--accent)" stroke-width="2.5" width="152" x="34" y="126"></rect> <text fill="var(--accent)" font-family="var(--mono)" font-size="9" text-anchor="middle" x="110" y="146">description: "reviews..."</text> <text fill="var(--accent)" font-family="var(--mono)" font-size="12" text-anchor="middle" x="110" y="160">✓</text> </svg></div> <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; guardado no projeto, só existe ali; guardado na pasta pessoal, vale em qualquer projeto" data-fig="5"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200"> <rect height="54" rx="6" stroke="var(--ink-soft)" stroke-width="2.5" width="70" x="20" y="40"></rect> <text fill="var(--muted)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="55" y="105">project</text> <circle cx="160" cy="66" r="42" stroke="var(--accent)" stroke-width="2.5"></circle> <text fill="var(--accent)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="160" y="120">personal folder</text> <rect height="16" rx="3" stroke="var(--accent)" stroke-width="1.8" width="16" x="140" y="50"></rect> <rect height="16" rx="3" stroke="var(--accent)" stroke-width="1.8" width="16" x="164" y="50"></rect> <rect height="16" rx="3" stroke="var(--accent)" stroke-width="1.8" width="16" x="152" y="72"></rect> </svg></div> <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; um caminho pergunta se delega; outro pergunta se não — os dois levam a respostas diferentes" data-fig="6"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200"> <circle cx="110" cy="30" r="16" stroke="var(--ink-soft)" stroke-width="2.5"></circle> <text fill="var(--muted)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="110" y="35">delegate?</text> <path d="M98 44 L50 90" stroke="var(--accent)" stroke-width="2"></path> <path d="M122 44 L170 90" stroke="var(--line2)" stroke-width="2"></path> <rect height="66" rx="6" stroke="var(--accent)" stroke-width="2.2" width="64" x="18" y="92"></rect> <text fill="var(--accent)" font-family="var(--mono)" font-size="7.5" text-anchor="middle" x="50" y="112">repeat</text> <text fill="var(--accent)" font-family="var(--mono)" font-size="7.5" text-anchor="middle" x="50" y="128">parallel</text> <text fill="var(--accent)" font-family="var(--mono)" font-size="7.5" text-anchor="middle" x="50" y="144">unbiased</text> <rect height="66" rx="6" stroke="var(--line2)" stroke-width="2.2" width="64" x="138" y="92"></rect> <text fill="var(--muted)" font-family="var(--mono)" font-size="7.5" text-anchor="middle" x="170" y="112">one-off</text> <text fill="var(--muted)" font-family="var(--mono)" font-size="7.5" text-anchor="middle" x="170" y="128">sequence</text> <text fill="var(--muted)" font-family="var(--mono)" font-size="7.5" text-anchor="middle" x="170" y="144">question</text> </svg></div> </div> <p class="railcap"></p> <div class="steps-ind"></div> <p class="sidenote">There are open communities and collections of ready-to-use subagents that can serve as a starting point—always review anything you download for safety before installing it.</p> </div></aside> </div> <div class="fecho-wrap"> <div class="recap-autor"> <p class="rak">Summary</p> <ul> <li>A subagent is a second AI instance with its own separate memory that only responds to whoever called it—it never talks to another subagent.</li> <li>Delegation is worthwhile when the work is large, repetitive, or can be done in parallel; it isn't worthwhile when it's quick, one-off, or depends on steps being done in sequence.</li> <li>Subagents and skills share almost the same structure under the hood—the real differences are memory isolation, parallelism, and the option to use a cheaper model.</li> </ul> </div> <div class="next-action"> <p class="nak">Your next step</p> <p class="na-win">You’ve just created and tested your first sub-agent—a permanent worker you can call whenever you need one.</p> <p class="na-action">In the next 15 minutes, in your actual work: think of a task that repeats every week and currently makes you read a lot—that’s the natural candidate for your second sub-agent.</p> <p class="na-hook">In the next module, you’ll bring together everything you’ve learned to build and publish a real project, from your computer to the world.</p> </div> </div> <nav class="lnav"><a href="#trilha">← track</a><a href="#trilha">complete ✓ →</a></nav> <footer>Module 6 · Arckhé.CLUB</footer> <script id="cards-6" type="application/json"> [
   {"front":"Por que a conversa principal costuma ficar mais confiável quando delega uma leitura extensa pra um sub-agente?","back":"Porque a leitura pesada acontece numa janela de memória separada e fresca — a conversa principal só recebe o resumo final, sem se encher de coisa irrelevante."},
   {"front":"Você tem uma tarefa que depende de 4 passos em sequência, cada um usando o resultado do anterior. Isso pede sub-agentes isolados?","back":"Não — sub-agentes não conversam entre si, só reportam pra sessão principal. Passos dependentes em sequência pedem outro desenho, de orquestração entre vários agentes."},
   {"front":"Skill e sub-agente têm quase a mesma ficha de configuração por baixo. Qual a diferença que realmente importa?","back":"Sub-agente roda numa janela de memória isolada e fresca, permite paralelismo de verdade, e pode usar um modelo diferente da conversa principal; skill normalmente dispara dentro da própria conversa."},
   {"front":"Um sub-agente novo não disparou quando você esperava. Antes de reescrever tudo do zero, o que vale tentar primeiro?","back":"Pedir pro próprio Claude Code ler a ficha do sub-agente e explicar por que ele não disparou — muitas vezes a causa é um erro mecânico simples, como uma aspa sem fechar."}
-]
-</script>
-<!-- COMPLETUDE aula-6 | tipo=FERRAMENTA | steps=6
-  [OK] promise            .promise no cold-open (1)
-  [OK] why                .why após a promessa (1)
-  [OK] tempo              valor calculado = 21min (1945 palavras/200 + 10min prática + 0.5min por 1 pergunta de teste-se), aplicado em data-tempo="21min" no fragments/00-shell.html (1)
-  [OK] exemplo-profissao  exemplo aplicado em 100% dos steps (6/6)
-  [OK] apoio-visual       figura conceitual legendada em 100% dos steps (6/6)
-  [OK] practice           .practice[data-mode] (exatamente 1)
-  [OK] psafe              .psafe dentro da prática (1)
-  [OK] pgoal-tempo        .pgoal com tempo declarado (1)
-  [OK] recap-autor        .recap-autor no fecho (1)
-  [OK] next-action        .next-action no fecho (1)
-  [OK] cards              <script id="cards-6"> presente (1)
-  [OK] anti-duplicacao    nenhum cartão repete ≥6 palavras seguidas do recap; cartões são pergunta/decisão/contraste/diagnóstico/aplicação, nunca afirmação
-  [N/A] teste-se-FUND     tipo=FERRAMENTA: item não se aplica, mesmo com o teste-se opcional presente (step 6, data-answer="b")
--->
+] </script><div class="rc-panel" role="region" aria-label="Ajustes de leitura" translate="no"><div class="rc-group" role="group" aria-label="Tema"><button type="button" class="rc-btn" data-arckhe-set-theme="papel">Papel</button><button type="button" class="rc-btn" data-arckhe-set-theme="sepia">Sepia</button><button type="button" class="rc-btn" data-arckhe-set-theme="escuro">Escuro</button></div> <div class="rc-group" role="group" aria-label="Fonte"><button type="button" class="rc-btn" data-arckhe-set-font="serif">Serif</button><button type="button" class="rc-btn" data-arckhe-set-font="sans">Sans</button><button type="button" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade máxima">Aa↹</button></div> <div class="rc-group" role="group" aria-label="Tamanho do texto"><button type="button" class="rc-btn" data-arckhe-set-fontscale="100">A</button><button type="button" class="rc-btn" data-arckhe-set-fontscale="112">A+</button><button type="button" class="rc-btn" data-arckhe-set-fontscale="125">A++</button></div> <div class="rc-group" role="group" aria-label="Largura da linha"><button type="button" class="rc-btn" data-arckhe-set-linewidth="62">Estreito</button><button type="button" class="rc-btn" data-arckhe-set-linewidth="66">Medio</button><button type="button" class="rc-btn" data-arckhe-set-linewidth="70">Largo</button></div></div> 

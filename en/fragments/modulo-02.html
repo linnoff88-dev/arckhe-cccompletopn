@@ -1,216 +1,43 @@
-<header class="hero"><div class="hero-inner">
-<div>
-<p class="kicker">Claude Code for Regular People · Module 2</p>
-<h1>From installation<br/><em>to the first result</em></h1>
-<p class="promise">By the end of this module, you’ll be able to choose how to install Claude Code, make a request using the four levers that help AI respond better—not just "write a better question"—and choose among the three available models, knowing what each one costs—all using only what you already have today.</p>
-<p class="why">You watched the demo, got excited, and now you’re stuck on the first screen: which path to follow to install it, which plan to sign up for, and whether it’s worth paying for something that might give you the same generic answer as any free chat. The feeling that “this was made for programmers, not for me” is right here too—and this module shows exactly the opposite.</p>
-<p class="cue"><span class="arw">↓</span> role to study</p>
-</div>
-<div class="herofig"><svg aria-hidden="true" fill="none" viewbox="0 0 300 240">
-<rect height="46" rx="8" stroke="var(--line2)" stroke-width="2" width="60" x="20" y="30"></rect>
-<text fill="var(--muted)" font-family="var(--mono)" font-size="10" text-anchor="middle" x="50" y="58">app</text>
-<rect height="46" rx="8" stroke="var(--line2)" stroke-width="2" width="60" x="120" y="30"></rect>
-<text fill="var(--muted)" font-family="var(--mono)" font-size="9.5" text-anchor="middle" x="150" y="58">terminal</text>
-<rect height="46" rx="8" stroke="var(--line2)" stroke-width="2" width="60" x="220" y="30"></rect>
-<text fill="var(--muted)" font-family="var(--mono)" font-size="9" text-anchor="middle" x="250" y="58">VS Code</text>
-<path d="M50 76 C 50 130, 120 140, 150 160" fill="none" stroke="var(--line2)" stroke-width="2"></path>
-<path d="M150 76 L150 160" fill="none" stroke="var(--line2)" stroke-width="2"></path>
-<path d="M250 76 C 250 130, 180 140, 150 160" fill="none" stroke="var(--line2)" stroke-width="2"></path>
-<circle cx="150" cy="192" r="34" stroke="var(--accent)" stroke-width="3"></circle>
-<circle cx="150" cy="192" fill="var(--accent)" r="8"></circle>
-<line stroke="var(--line2)" stroke-dasharray="10 8" stroke-width="2" x1="0" x2="60" y1="222" y2="222"></line>
-<line stroke="var(--line2)" stroke-dasharray="10 8" stroke-width="2" x1="240" x2="300" y1="222" y2="222"></line>
-</svg></div>
-</div></header>
-<div class="layout">
-<div class="col">
-<section class="step" data-fig="1" data-kind="ferramenta">
-<h2><span class="n">01</span> Three doors, the same engine</h2>
-<p>There are three ways to open Claude Code, and none of them changes what’s inside. The first is to type commands in a <span class="gterm" data-def="Uma tela de texto puro, sem botões nem menus, onde você digita uma linha e aperta Enter — nada mais do que isso." tabindex="0">command screen</span> (what technicians call the terminal); it’s the fastest path for people who are already comfortable with computers, but it’s not required. The second option, and the one most recommended for beginners, is Claude’s own desktop app — a window with buttons and a chat, like any program you already use. The third is an extension inside VS Code, an editor used by people who already code; it only makes sense if you already use that program for another reason.</p>
-<p>Installation itself requires a paid subscription — Claude’s free plan doesn’t include Claude Code; only the Pro and Max plans do. The Max plans (US$100 or US$200 per month) have much higher usage limits than Pro; think of it like hiring an employee: a good software engineer would cost well over US$100,000 a year, so US$200 a month for a complete "AI employee" is a different calculation. No matter which of the three doors you choose, the files, conversations, and projects stay the same if you switch doors later.</p>
-<p>A freelance consultant with no experience using a black screen can start right in the app; a teacher who already uses VS Code to organize tests may prefer the extension—they both get to the same place.</p>
-<div class="qerr">
-<p class="qk">Common mistake</p>
-<p class="qerr-txt"><b>Signing up for the free plan assuming it already gives you access to Claude Code.</b> The Free plan only unlocks regular chat; without Pro or Max, the installation won’t even start. Check your plan before following any installation tutorial.</p>
-</div>
-<div class="mobfig" data-mobfig="1"></div>
-<button class="readbtn" data-read="s1">mark as read</button>
-</section>
-<section class="step" data-fig="2" data-kind="ferramenta">
-<h2><span class="n">02</span> It doesn't just respond — it actually changes your files</h2>
-<p>The difference becomes clear with the first unusual request. A user asked Claude Code to find a logo file called "AIS Live Black" somewhere in the Downloads folder — without knowing its exact path. A regular chat couldn’t do that: it can only see what you paste on screen. Claude Code opened the folder, looked at the file names and even the images to visually confirm which one was right, found the logo, returned the full path — and even asked whether it should organize or copy the file somewhere else.</p>
-<p>This applies to the day-to-day work of anyone dealing with scattered files. A self-employed accountant with invoices in different folders for each client, or an HR coordinator comparing resumes received by email with a spreadsheet of open positions—in both cases, Claude Code sees the actual files on the computer, not a description of them.</p>
-<div class="mobfig" data-mobfig="2"></div>
-<button class="readbtn" data-read="s2">mark as read</button>
-</section>
-<section class="step" data-fig="3" data-kind="fundamento">
-<h2><span class="n">03</span> The four levers that make a request worthwhile</h2>
-<p>There are four things that turn a generic request into one that gives you exactly what you need—and none of them is “write a better question.”</p>
-<div class="qsteps">
-<p class="qsk">The four levers</p>
-<ol>
-<li><b>Role + context</b> — tell it who the AI should be and give it context about your business before asking for anything. It’s not just "you’re an expert in X"; it’s "you’re a content strategist, my business is Y, what matters to me is Z."</li>
-<li><b>Task-specific context</b> — give the real situation, not a generic request. "Help me write an email to my boss" gets you little; explaining that you’ve already been reprimanded twice this month, you’re asking for time off, and your boss is understanding but you feel guilty completely changes the answer.</li>
-<li><b>Negative prompt</b> — explicitly say what the AI must NOT do. Teaching a 45-year-old to make scrambled eggs doesn’t require saying "don’t touch the stove directly"—they already know that. A mind with no experience needs this extra instruction; with AI, the negative prompt serves that purpose, keeping the agent on track.</li>
-<li><b>Verification</b> — ask AI to prove its work before you trust it. The next step in this module explores this lever in more depth.</li>
-</ol>
-</div>
-<p>A teacher who just writes “make a lesson plan about fractions” gets something generic. If they say they teach sixth grade, that students regularly struggle with multiplication, and paste last week’s lesson plan, the response is ready to use from the start—the same four levers apply to a freelance consultant asking for a business proposal for a specific client.</p>
-<div class="mobfig" data-mobfig="3"></div>
-<button class="readbtn" data-read="s3">mark as read</button>
-</section>
-<section class="step" data-fig="4" data-kind="fundamento">
-<h2><span class="n">04</span> From a request to a finished spreadsheet</h2>
-<p>In a real demonstration, the four levers turned into a full YouTube analytics report. The request went like this: "I want an evaluation of the channel’s second quarter, pulling real data from YouTube and doing an in-depth analysis as if you were my content strategist—not just showing me numbers." Notice that this request doesn’t list the steps to follow: it describes the finished result and lets AI decide how to get there. That’s what’s called <span class="gterm" data-def="Um pedido que descreve o resultado final que você quer, não os passos — a IA continua trabalhando sozinha até essa condição ser satisfeita, em vez de parar no primeiro rascunho." tabindex="0">request with a goal</span>: instead of asking for a one-off task, you describe the "done" condition and let AI work until it gets there.</p>
-<p>The result: Claude Code went to YouTube, took screenshots to check that the numbers matched, and generated a complete Excel spreadsheet — executive dashboard, score for each video, month-by-month trend, content themes, format and length, audience, and traffic sources — in about ten minutes. Work that would take hours by hand came from a single request in plain language, without the person asking having to type a single formula.</p>
-<p>The same kind of request works for a small-business owner who wants to understand the store’s quarter, or an HR coordinator who wants a snapshot of the semester’s hiring—the request structure is the same; only what’s being evaluated changes.</p>
-<div class="mobfig" data-mobfig="4"></div>
-<button class="readbtn" data-read="s4">mark as read</button>
-</section>
-<section class="step" data-fig="5" data-kind="fundamento">
-<h2><span class="n">05</span> Ask the AI to prove its own work</h2>
-<p>The better AI gets, the easier it is to blindly trust the first answer—and that’s where the risk lies. There’s a simple question that helps: “If a human handed me this work, what would I do to approve it? Would I open it and test it? Review it three times? Try to break it on purpose?” Whatever you’d do manually to approve a human’s work, you can also ask AI to do on its own before handing it to you.</p>
-<p>A real example: asking the AI to test a hundred submissions to a website form and find email-validation bugs on its own, instead of discovering the problem weeks later when a customer complains. That changes the starting point for the result.</p>
-<div class="qbefore-after">
-<div class="qba-col qba-before"><p class="qba-lbl">Before</p><p class="qba-txt">Without asking for verification, the first result will be about 60% of what you need—and you raise that number gradually, one feedback round at a time, until you reach 100%.</p></div>
-<div class="qba-col qba-depois"><p class="qba-lbl">After</p><p class="qba-txt">Asking the AI to test and correct its own work before handing it over means the first result is already close to 80% — the gap to 100% is much shorter.</p></div>
-<p class="qba-saldo"><b>Balance:</b> fewer rounds of manual corrections, because some of the review is already done.</p>
-</div>
-<p>This applies to any profession: a small-business owner can ask the AI to independently check whether all the prices on a list match the original price sheet before publishing it; a freelance consultant can ask the AI to reread its own proposal and look for inconsistent numbers before sending it to the client.</p>
-<div class="mobfig" data-mobfig="5"></div>
-<button class="readbtn" data-read="s5">mark as read</button>
-</section>
-<section class="step" data-fig="6" data-kind="ferramenta">
-<h2><span class="n">06</span> What each answer costs</h2>
-<p>Every request and every response are measured in <span class="gterm" data-def="Um pedaço de palavra que a IA usa pra medir e cobrar o quanto ela leu ou escreveu — cerca de 3/4 de uma palavra, variando um pouco com pontuação." tabindex="0">tokens</span> — one token is equivalent to about three-quarters of a word. Three models are available, each with a different balance of speed, cost, and capability: Haiku is the fastest and cheapest; Sonnet 5 is the everyday balance; Opus 4.8 is the most capable, reserved for tasks that really need depth—and costs more than the other two. Generating a response always costs more than reading a request, because writing is the model’s active work.</p>
-<p>A real number helps put things in perspective: the Q2 analytics spreadsheet from the previous step used about 25,000 output tokens running on Opus—around US$0.63 in actual cost, within a session that used 428,000 tokens out of a 1 million limit. People who subscribe to a plan (instead of paying per use) don’t pay for each token individually: they get a usage window that renews every five hours, plus an overall weekly limit and a separate weekly limit for the more expensive models. Using up that entire allowance on a US$200-per-month plan would amount to about US$8,000 worth of usage if paid per token—a substantial discount from the pay-as-you-go price.</p>
-<p>In practice: an HR coordinator who screens batches of résumés every day saves money by using Haiku for repetitive tasks and reserving Opus for decisions that really matter; a teacher grading a complex essay benefits more from Opus than from saving money with the cheapest model on a task that requires fine judgment.</p>
-<div class="mobfig" data-mobfig="6"></div>
-<button class="readbtn" data-read="s6">mark as read</button>
-</section>
-<section class="practice" data-mode="prompt" data-practice="p1">
-<p class="pk">Practice now <span class="pcount">0/2 done</span></p>
-<h3 class="ph">Rewrite one of your requests using the four levers</h3>
-<p class="pgoal">Goal: take a request you’ve already made (or would make) to an AI and rewrite it with a role + context, task context, and a negative prompt. ~10 min.</p>
-<p class="psafe">Nothing here is published or sent to anyone—it’s just a test in the AI chat you already use. Don’t like the result? Delete the conversation and start over.</p>
-<p>Below is a ready-to-use template—like a recipe with blanks to fill in. You only fill in what’s marked between <b>&lt; &gt;</b>.</p>
-<div class="pcodewrap"><button class="pcopy" type="button">copy</button><pre class="pcode">Papel + contexto: você é &lt;o papel que a IA deve assumir, ex.: "minha assistente financeira"&gt;. Meu contexto: &lt;o que você faz, seu negócio ou situação&gt;.
+<header class="hero"> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script><div class="hero-inner"> <div> <p class="kicker">Claude Code for Regular People · Module 2</p> <h1>From installation<br><em>to the first result</em></h1> <p class="promise">By the end of this module, you’ll be able to choose how to install Claude Code, make a request using the four levers that help AI respond better—not just "write a better question"—and choose among the three available models, knowing what each one costs—all using only what you already have today.</p> <p class="why">You watched the demo, got excited, and now you’re stuck on the first screen: which path to follow to install it, which plan to sign up for, and whether it’s worth paying for something that might give you the same generic answer as any free chat. The feeling that “this was made for programmers, not for me” is right here too—and this module shows exactly the opposite.</p> <p class="cue"><span class="arw">↓</span> role to study</p> </div> <div class="herofig"><svg aria-hidden="true" fill="none" viewbox="0 0 300 240"> <rect height="46" rx="8" stroke="var(--line2)" stroke-width="2" width="60" x="20" y="30"></rect> <text fill="var(--muted)" font-family="var(--mono)" font-size="10" text-anchor="middle" x="50" y="58">app</text> <rect height="46" rx="8" stroke="var(--line2)" stroke-width="2" width="60" x="120" y="30"></rect> <text fill="var(--muted)" font-family="var(--mono)" font-size="9.5" text-anchor="middle" x="150" y="58">terminal</text> <rect height="46" rx="8" stroke="var(--line2)" stroke-width="2" width="60" x="220" y="30"></rect> <text fill="var(--muted)" font-family="var(--mono)" font-size="9" text-anchor="middle" x="250" y="58">VS Code</text> <path d="M50 76 C 50 130, 120 140, 150 160" fill="none" stroke="var(--line2)" stroke-width="2"></path> <path d="M150 76 L150 160" fill="none" stroke="var(--line2)" stroke-width="2"></path> <path d="M250 76 C 250 130, 180 140, 150 160" fill="none" stroke="var(--line2)" stroke-width="2"></path> <circle cx="150" cy="192" r="34" stroke="var(--accent)" stroke-width="3"></circle> <circle cx="150" cy="192" fill="var(--accent)" r="8"></circle> <line stroke="var(--line2)" stroke-dasharray="10 8" stroke-width="2" x1="0" x2="60" y1="222" y2="222"></line> <line stroke="var(--line2)" stroke-dasharray="10 8" stroke-width="2" x1="240" x2="300" y1="222" y2="222"></line> </svg></div> </div></header> <div class="layout"> <div class="col"> <section class="step" data-fig="1" data-kind="ferramenta"> <h2><span class="n">01</span> Three doors, the same engine</h2> <p>There are three ways to open Claude Code, and none of them changes what’s inside. The first is to type commands in a <span class="gterm" data-def="Uma tela de texto puro, sem botões nem menus, onde você digita uma linha e aperta Enter — nada mais do que isso." tabindex="0">command screen</span> (what technicians call the terminal); it’s the fastest path for people who are already comfortable with computers, but it’s not required. The second option, and the one most recommended for beginners, is Claude’s own desktop app — a window with buttons and a chat, like any program you already use. The third is an extension inside VS Code, an editor used by people who already code; it only makes sense if you already use that program for another reason.</p> <p>Installation itself requires a paid subscription — Claude’s free plan doesn’t include Claude Code; only the Pro and Max plans do. The Max plans (US$100 or US$200 per month) have much higher usage limits than Pro; think of it like hiring an employee: a good software engineer would cost well over US$100,000 a year, so US$200 a month for a complete "AI employee" is a different calculation. No matter which of the three doors you choose, the files, conversations, and projects stay the same if you switch doors later.</p> <p>A freelance consultant with no experience using a black screen can start right in the app; a teacher who already uses VS Code to organize tests may prefer the extension—they both get to the same place.</p> <div class="qerr"> <p class="qk">Common mistake</p> <p class="qerr-txt"><b>Signing up for the free plan assuming it already gives you access to Claude Code.</b> The Free plan only unlocks regular chat; without Pro or Max, the installation won’t even start. Check your plan before following any installation tutorial.</p> </div> <div class="mobfig" data-mobfig="1"></div> <button class="readbtn" data-read="s1">mark as read</button> </section> <section class="step" data-fig="2" data-kind="ferramenta"> <h2><span class="n">02</span> It doesn't just respond — it actually changes your files</h2> <p>The difference becomes clear with the first unusual request. A user asked Claude Code to find a logo file called "AIS Live Black" somewhere in the Downloads folder — without knowing its exact path. A regular chat couldn’t do that: it can only see what you paste on screen. Claude Code opened the folder, looked at the file names and even the images to visually confirm which one was right, found the logo, returned the full path — and even asked whether it should organize or copy the file somewhere else.</p> <p>This applies to the day-to-day work of anyone dealing with scattered files. A self-employed accountant with invoices in different folders for each client, or an HR coordinator comparing resumes received by email with a spreadsheet of open positions—in both cases, Claude Code sees the actual files on the computer, not a description of them.</p> <div class="mobfig" data-mobfig="2"></div> <button class="readbtn" data-read="s2">mark as read</button> </section> <section class="step" data-fig="3" data-kind="fundamento"> <h2><span class="n">03</span> The four levers that make a request worthwhile</h2> <p>There are four things that turn a generic request into one that gives you exactly what you need—and none of them is “write a better question.”</p> <div class="qsteps"> <p class="qsk">The four levers</p> <ol> <li><b>Role + context</b> — tell it who the AI should be and give it context about your business before asking for anything. It’s not just "you’re an expert in X"; it’s "you’re a content strategist, my business is Y, what matters to me is Z."</li> <li><b>Task-specific context</b> — give the real situation, not a generic request. "Help me write an email to my boss" gets you little; explaining that you’ve already been reprimanded twice this month, you’re asking for time off, and your boss is understanding but you feel guilty completely changes the answer.</li> <li><b>Negative prompt</b> — explicitly say what the AI must NOT do. Teaching a 45-year-old to make scrambled eggs doesn’t require saying "don’t touch the stove directly"—they already know that. A mind with no experience needs this extra instruction; with AI, the negative prompt serves that purpose, keeping the agent on track.</li> <li><b>Verification</b> — ask AI to prove its work before you trust it. The next step in this module explores this lever in more depth.</li> </ol> </div> <p>A teacher who just writes “make a lesson plan about fractions” gets something generic. If they say they teach sixth grade, that students regularly struggle with multiplication, and paste last week’s lesson plan, the response is ready to use from the start—the same four levers apply to a freelance consultant asking for a business proposal for a specific client.</p> <div class="mobfig" data-mobfig="3"></div> <button class="readbtn" data-read="s3">mark as read</button> </section> <section class="step" data-fig="4" data-kind="fundamento"> <h2><span class="n">04</span> From a request to a finished spreadsheet</h2> <p>In a real demonstration, the four levers turned into a full YouTube analytics report. The request went like this: "I want an evaluation of the channel’s second quarter, pulling real data from YouTube and doing an in-depth analysis as if you were my content strategist—not just showing me numbers." Notice that this request doesn’t list the steps to follow: it describes the finished result and lets AI decide how to get there. That’s what’s called <span class="gterm" data-def="Um pedido que descreve o resultado final que você quer, não os passos — a IA continua trabalhando sozinha até essa condição ser satisfeita, em vez de parar no primeiro rascunho." tabindex="0">request with a goal</span>: instead of asking for a one-off task, you describe the "done" condition and let AI work until it gets there.</p> <p>The result: Claude Code went to YouTube, took screenshots to check that the numbers matched, and generated a complete Excel spreadsheet — executive dashboard, score for each video, month-by-month trend, content themes, format and length, audience, and traffic sources — in about ten minutes. Work that would take hours by hand came from a single request in plain language, without the person asking having to type a single formula.</p> <p>The same kind of request works for a small-business owner who wants to understand the store’s quarter, or an HR coordinator who wants a snapshot of the semester’s hiring—the request structure is the same; only what’s being evaluated changes.</p> <div class="mobfig" data-mobfig="4"></div> <button class="readbtn" data-read="s4">mark as read</button> </section> <section class="step" data-fig="5" data-kind="fundamento"> <h2><span class="n">05</span> Ask the AI to prove its own work</h2> <p>The better AI gets, the easier it is to blindly trust the first answer—and that’s where the risk lies. There’s a simple question that helps: “If a human handed me this work, what would I do to approve it? Would I open it and test it? Review it three times? Try to break it on purpose?” Whatever you’d do manually to approve a human’s work, you can also ask AI to do on its own before handing it to you.</p> <p>A real example: asking the AI to test a hundred submissions to a website form and find email-validation bugs on its own, instead of discovering the problem weeks later when a customer complains. That changes the starting point for the result.</p> <div class="qbefore-after"> <div class="qba-col qba-before"><p class="qba-lbl">Before</p><p class="qba-txt">Without asking for verification, the first result will be about 60% of what you need—and you raise that number gradually, one feedback round at a time, until you reach 100%.</p></div> <div class="qba-col qba-depois"><p class="qba-lbl">After</p><p class="qba-txt">Asking the AI to test and correct its own work before handing it over means the first result is already close to 80% — the gap to 100% is much shorter.</p></div> <p class="qba-saldo"><b>Balance:</b> fewer rounds of manual corrections, because some of the review is already done.</p> </div> <p>This applies to any profession: a small-business owner can ask the AI to independently check whether all the prices on a list match the original price sheet before publishing it; a freelance consultant can ask the AI to reread its own proposal and look for inconsistent numbers before sending it to the client.</p> <div class="mobfig" data-mobfig="5"></div> <button class="readbtn" data-read="s5">mark as read</button> </section> <section class="step" data-fig="6" data-kind="ferramenta"> <h2><span class="n">06</span> What each answer costs</h2> <p>Every request and every response are measured in <span class="gterm" data-def="Um pedaço de palavra que a IA usa pra medir e cobrar o quanto ela leu ou escreveu — cerca de 3/4 de uma palavra, variando um pouco com pontuação." tabindex="0">tokens</span> — one token is equivalent to about three-quarters of a word. Three models are available, each with a different balance of speed, cost, and capability: Haiku is the fastest and cheapest; Sonnet 5 is the everyday balance; Opus 4.8 is the most capable, reserved for tasks that really need depth—and costs more than the other two. Generating a response always costs more than reading a request, because writing is the model’s active work.</p> <p>A real number helps put things in perspective: the Q2 analytics spreadsheet from the previous step used about 25,000 output tokens running on Opus—around US$0.63 in actual cost, within a session that used 428,000 tokens out of a 1 million limit. People who subscribe to a plan (instead of paying per use) don’t pay for each token individually: they get a usage window that renews every five hours, plus an overall weekly limit and a separate weekly limit for the more expensive models. Using up that entire allowance on a US$200-per-month plan would amount to about US$8,000 worth of usage if paid per token—a substantial discount from the pay-as-you-go price.</p> <p>In practice: an HR coordinator who screens batches of résumés every day saves money by using Haiku for repetitive tasks and reserving Opus for decisions that really matter; a teacher grading a complex essay benefits more from Opus than from saving money with the cheapest model on a task that requires fine judgment.</p> <div class="mobfig" data-mobfig="6"></div> <button class="readbtn" data-read="s6">mark as read</button> </section> <section class="practice" data-mode="prompt" data-practice="p1"> <p class="pk">Practice now <span class="pcount">0/2 done</span></p> <h3 class="ph">Rewrite one of your requests using the four levers</h3> <p class="pgoal">Goal: take a request you’ve already made (or would make) to an AI and rewrite it with a role + context, task context, and a negative prompt. ~10 min.</p> <p class="psafe">Nothing here is published or sent to anyone—it’s just a test in the AI chat you already use. Don’t like the result? Delete the conversation and start over.</p> <p>Below is a ready-to-use template—like a recipe with blanks to fill in. You only fill in what’s marked between <b>&lt; &gt;</b>.</p> <div class="pcodewrap"><button class="pcopy" type="button">copy</button><pre class="pcode">Papel + contexto: você é &lt;o papel que a IA deve assumir, ex.: "minha assistente financeira"&gt;. Meu contexto: &lt;o que você faz, seu negócio ou situação&gt;.
 
 Contexto da tarefa: &lt;a situação real, não só o pedido — o que já aconteceu, o que está em jogo&gt;.
 
 O que NÃO fazer: &lt;pelo menos uma coisa que a IA deve evitar, ex.: "não use linguagem informal demais"&gt;.
 
-Pedido: &lt;a tarefa em si&gt;</pre></div>
-<ol class="psteps">
-<li><label><input data-ptask="1" type="checkbox"/> Choose a real request you'd make this week and fill in the four lines.</label></li>
-<li><label><input data-ptask="2" type="checkbox"/> Paste it into the AI chat you already use and compare the result with what you’d get if you had simply written the request, without the four levers.</label></li>
-</ol>
-<p class="pdone">You’ve just applied, in practice, the difference between a generic request and a calibrated one—the foundation of any good result with AI.</p>
-</section>
-</div>
-<aside class="rail"><div class="railsticky">
-<div class="figstage">
-<div class="fig on" data-cap="&lt;b&gt;Fig.&lt;/b&gt; três jeitos de abrir a porta — o que está por dentro não muda" data-fig="1"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
-<rect height="30" rx="8" stroke="var(--line2)" stroke-width="2" width="60" x="14" y="24"></rect>
-<text fill="var(--muted)" font-family="var(--mono)" font-size="9.5" text-anchor="middle" x="44" y="43">app</text>
-<rect height="30" rx="8" stroke="var(--line2)" stroke-width="2" width="60" x="80" y="24"></rect>
-<text fill="var(--muted)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="110" y="43">terminal</text>
-<rect height="30" rx="8" stroke="var(--line2)" stroke-width="2" width="60" x="146" y="24"></rect>
-<text fill="var(--muted)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="176" y="43">VS Code</text>
-<path d="M44 54 C 44 100, 110 100, 110 130" fill="none" stroke="var(--line2)" stroke-width="1.5"></path>
-<path d="M110 54 L110 130" fill="none" stroke="var(--line2)" stroke-width="1.5"></path>
-<path d="M176 54 C 176 100, 110 100, 110 130" fill="none" stroke="var(--line2)" stroke-width="1.5"></path>
-<circle cx="110" cy="158" r="30" stroke="var(--accent)" stroke-width="2.5"></circle>
-<text fill="var(--accent)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="110" y="163">Claude Code</text>
-</svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; ele entra na pasta, confirma visualmente o arquivo certo, e devolve o caminho" data-fig="2"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
-<path d="M30 60 L30 150 Q30 158 38 158 L182 158 Q190 158 190 150 L190 80 Q190 72 182 72 L110 72 L98 56 L38 56 Q30 56 30 60 Z" stroke="var(--ink-soft)" stroke-linejoin="round" stroke-width="2.2"></path>
-<circle cx="150" cy="110" r="22" stroke="var(--accent)" stroke-width="2.5"></circle>
-<line stroke="var(--accent)" stroke-linecap="round" stroke-width="3" x1="166" x2="182" y1="126" y2="142"></line>
-<path d="M140 110 L147 117 L162 100" fill="none" stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"></path>
-</svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; quatro alavancas, cada uma puxando o resultado um degrau mais perto do que você precisa" data-fig="3"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
-<line stroke="var(--line2)" stroke-width="1.5" x1="30" x2="190" y1="170" y2="170"></line>
-<rect height="30" rx="4" stroke="var(--line2)" stroke-width="2" width="26" x="40" y="140"></rect>
-<rect height="52" rx="4" stroke="var(--line2)" stroke-width="2" width="26" x="80" y="118"></rect>
-<rect height="78" rx="4" stroke="var(--line2)" stroke-width="2" width="26" x="120" y="92"></rect>
-<rect height="110" rx="4" stroke="var(--accent)" stroke-width="2.5" width="26" x="160" y="60"></rect>
-<text fill="var(--muted)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="53" y="185">1</text>
-<text fill="var(--muted)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="93" y="185">2</text>
-<text fill="var(--muted)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="133" y="185">3</text>
-<text fill="var(--accent)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="173" y="185">4</text>
-</svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; um pedido com meta roda sozinho até bater a condição de pronto" data-fig="4"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
-<circle cx="105" cy="100" r="58" stroke="var(--line2)" stroke-dasharray="6 7" stroke-width="2"></circle>
-<path d="M105 42 L118 54 M105 42 L94 54" fill="none" stroke="var(--line2)" stroke-width="2"></path>
-<circle cx="105" cy="100" fill="var(--accent)" r="8"></circle>
-<path d="M90 130 L100 140 L124 112" fill="none" stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"></path>
-<text fill="var(--muted)" font-family="var(--mono)" font-size="9.5" text-anchor="middle" x="105" y="180">ready</text>
-</svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; sem verificação, você sobe de 60% a 100% na mão; com a IA se testando, já começa perto de 80%" data-fig="5"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
-<line stroke="var(--line2)" stroke-width="1.5" x1="20" x2="200" y1="170" y2="170"></line>
-<path d="M20 130 C 80 128, 140 100, 200 40" fill="none" stroke="var(--ink-soft)" stroke-dasharray="5 6" stroke-width="2"></path>
-<path d="M20 80 C 80 66, 140 50, 200 40" fill="none" stroke="var(--accent)" stroke-width="2.5"></path>
-<circle cx="20" cy="130" fill="var(--ink-soft)" r="4"></circle>
-<text fill="var(--muted)" font-family="var(--mono)" font-size="9" x="20" y="118">60%</text>
-<circle cx="20" cy="80" fill="var(--accent)" r="4"></circle>
-<text fill="var(--accent)" font-family="var(--mono)" font-size="9" x="20" y="68">80%</text>
-<circle cx="200" cy="40" fill="var(--warm)" r="4"></circle>
-<text fill="var(--warm)" font-family="var(--mono)" font-size="9" x="172" y="28">100%</text>
-</svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; três modelos, três equilíbrios entre custo e capacidade — a saída sempre custa mais que a entrada" data-fig="6"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
-<line stroke="var(--line2)" stroke-width="1.5" x1="26" x2="200" y1="170" y2="170"></line>
-<rect height="40" rx="4" stroke="var(--line2)" stroke-width="2" width="30" x="44" y="130"></rect>
-<text fill="var(--muted)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="59" y="185">Haiku</text>
-<rect height="74" rx="4" stroke="var(--ink-soft)" stroke-width="2" width="30" x="95" y="96"></rect>
-<text fill="var(--muted)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="110" y="185">Sonnet</text>
-<rect height="116" rx="4" stroke="var(--accent)" stroke-width="2.5" width="30" x="146" y="54"></rect>
-<text fill="var(--accent)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="161" y="185">Opus</text>
-</svg></div>
-</div>
-<p class="railcap"></p>
-<div class="steps-ind"></div>
-<p class="sidenote">Highlight any passage in this lesson to turn it into an automatic review card—it works in any step.</p>
-</div></aside>
-</div>
-<div class="fecho-wrap">
-<div class="recap-autor">
-<p class="rak">Summary</p>
-<ul>
-<li>All three ways to install Claude Code take you to the same place—choose the one that suits how much black screen you can put up with.</li>
-<li>What changes the quality of the answer isn’t writing a better question: it’s adding role+context, task context, and a negative prompt before you ask.</li>
-<li>Asking the AI to prove its own work before handing it over shortens the gap between the first result and one that's ready to use.</li>
-</ul>
-</div>
-<div class="next-action">
-<p class="nak">Your next step</p>
-<p class="na-win">You just turned a raw request into one with all four levers—the difference that underpins any good result with AI.</p>
-<p class="na-action">In the next 15 minutes, in your actual work: choose the right model for your next task—Haiku for something repetitive and simple, Opus for something that really matters.</p>
-<p class="na-hook">In the next module, you’ll organize what AI knows about your work so it can remember it on its own, without you repeating the context every time.</p>
-</div>
-</div>
-<nav class="lnav"><a href="#trilha">← track</a><a href="#trilha">complete ✓ →</a></nav>
-<footer>Module 2 · ARCKHÉ AI.CLUB PRO</footer>
-<script id="cards-2" type="application/json">
-[
+Pedido: &lt;a tarefa em si&gt;</pre></div> <ol class="psteps"> <li><label><input data-ptask="1" type="checkbox"> Choose a real request you'd make this week and fill in the four lines.</label></li> <li><label><input data-ptask="2" type="checkbox"> Paste it into the AI chat you already use and compare the result with what you’d get if you had simply written the request, without the four levers.</label></li> </ol> <p class="pdone">You’ve just applied, in practice, the difference between a generic request and a calibrated one—the foundation of any good result with AI.</p> </section> </div> <aside class="rail"><div class="railsticky"> <div class="figstage"> <div class="fig on" data-cap="&lt;b&gt;Fig.&lt;/b&gt; três jeitos de abrir a porta — o que está por dentro não muda" data-fig="1"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200"> <rect height="30" rx="8" stroke="var(--line2)" stroke-width="2" width="60" x="14" y="24"></rect> <text fill="var(--muted)" font-family="var(--mono)" font-size="9.5" text-anchor="middle" x="44" y="43">app</text> <rect height="30" rx="8" stroke="var(--line2)" stroke-width="2" width="60" x="80" y="24"></rect> <text fill="var(--muted)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="110" y="43">terminal</text> <rect height="30" rx="8" stroke="var(--line2)" stroke-width="2" width="60" x="146" y="24"></rect> <text fill="var(--muted)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="176" y="43">VS Code</text> <path d="M44 54 C 44 100, 110 100, 110 130" fill="none" stroke="var(--line2)" stroke-width="1.5"></path> <path d="M110 54 L110 130" fill="none" stroke="var(--line2)" stroke-width="1.5"></path> <path d="M176 54 C 176 100, 110 100, 110 130" fill="none" stroke="var(--line2)" stroke-width="1.5"></path> <circle cx="110" cy="158" r="30" stroke="var(--accent)" stroke-width="2.5"></circle> <text fill="var(--accent)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="110" y="163">Claude Code</text> </svg></div> <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; ele entra na pasta, confirma visualmente o arquivo certo, e devolve o caminho" data-fig="2"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200"> <path d="M30 60 L30 150 Q30 158 38 158 L182 158 Q190 158 190 150 L190 80 Q190 72 182 72 L110 72 L98 56 L38 56 Q30 56 30 60 Z" stroke="var(--ink-soft)" stroke-linejoin="round" stroke-width="2.2"></path> <circle cx="150" cy="110" r="22" stroke="var(--accent)" stroke-width="2.5"></circle> <line stroke="var(--accent)" stroke-linecap="round" stroke-width="3" x1="166" x2="182" y1="126" y2="142"></line> <path d="M140 110 L147 117 L162 100" fill="none" stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"></path> </svg></div> <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; quatro alavancas, cada uma puxando o resultado um degrau mais perto do que você precisa" data-fig="3"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200"> <line stroke="var(--line2)" stroke-width="1.5" x1="30" x2="190" y1="170" y2="170"></line> <rect height="30" rx="4" stroke="var(--line2)" stroke-width="2" width="26" x="40" y="140"></rect> <rect height="52" rx="4" stroke="var(--line2)" stroke-width="2" width="26" x="80" y="118"></rect> <rect height="78" rx="4" stroke="var(--line2)" stroke-width="2" width="26" x="120" y="92"></rect> <rect height="110" rx="4" stroke="var(--accent)" stroke-width="2.5" width="26" x="160" y="60"></rect> <text fill="var(--muted)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="53" y="185">1</text> <text fill="var(--muted)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="93" y="185">2</text> <text fill="var(--muted)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="133" y="185">3</text> <text fill="var(--accent)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="173" y="185">4</text> </svg></div> <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; um pedido com meta roda sozinho até bater a condição de pronto" data-fig="4"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200"> <circle cx="105" cy="100" r="58" stroke="var(--line2)" stroke-dasharray="6 7" stroke-width="2"></circle> <path d="M105 42 L118 54 M105 42 L94 54" fill="none" stroke="var(--line2)" stroke-width="2"></path> <circle cx="105" cy="100" fill="var(--accent)" r="8"></circle> <path d="M90 130 L100 140 L124 112" fill="none" stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"></path> <text fill="var(--muted)" font-family="var(--mono)" font-size="9.5" text-anchor="middle" x="105" y="180">ready</text> </svg></div> <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; sem verificação, você sobe de 60% a 100% na mão; com a IA se testando, já começa perto de 80%" data-fig="5"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200"> <line stroke="var(--line2)" stroke-width="1.5" x1="20" x2="200" y1="170" y2="170"></line> <path d="M20 130 C 80 128, 140 100, 200 40" fill="none" stroke="var(--ink-soft)" stroke-dasharray="5 6" stroke-width="2"></path> <path d="M20 80 C 80 66, 140 50, 200 40" fill="none" stroke="var(--accent)" stroke-width="2.5"></path> <circle cx="20" cy="130" fill="var(--ink-soft)" r="4"></circle> <text fill="var(--muted)" font-family="var(--mono)" font-size="9" x="20" y="118">60%</text> <circle cx="20" cy="80" fill="var(--accent)" r="4"></circle> <text fill="var(--accent)" font-family="var(--mono)" font-size="9" x="20" y="68">80%</text> <circle cx="200" cy="40" fill="var(--warm)" r="4"></circle> <text fill="var(--warm)" font-family="var(--mono)" font-size="9" x="172" y="28">100%</text> </svg></div> <div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; três modelos, três equilíbrios entre custo e capacidade — a saída sempre custa mais que a entrada" data-fig="6"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200"> <line stroke="var(--line2)" stroke-width="1.5" x1="26" x2="200" y1="170" y2="170"></line> <rect height="40" rx="4" stroke="var(--line2)" stroke-width="2" width="30" x="44" y="130"></rect> <text fill="var(--muted)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="59" y="185">Haiku</text> <rect height="74" rx="4" stroke="var(--ink-soft)" stroke-width="2" width="30" x="95" y="96"></rect> <text fill="var(--muted)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="110" y="185">Sonnet</text> <rect height="116" rx="4" stroke="var(--accent)" stroke-width="2.5" width="30" x="146" y="54"></rect> <text fill="var(--accent)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="161" y="185">Opus</text> </svg></div> </div> <p class="railcap"></p> <div class="steps-ind"></div> <p class="sidenote">Highlight any passage in this lesson to turn it into an automatic review card—it works in any step.</p> </div></aside> </div> <div class="fecho-wrap"> <div class="recap-autor"> <p class="rak">Summary</p> <ul> <li>All three ways to install Claude Code take you to the same place—choose the one that suits how much black screen you can put up with.</li> <li>What changes the quality of the answer isn’t writing a better question: it’s adding role+context, task context, and a negative prompt before you ask.</li> <li>Asking the AI to prove its own work before handing it over shortens the gap between the first result and one that's ready to use.</li> </ul> </div> <div class="next-action"> <p class="nak">Your next step</p> <p class="na-win">You just turned a raw request into one with all four levers—the difference that underpins any good result with AI.</p> <p class="na-action">In the next 15 minutes, in your actual work: choose the right model for your next task—Haiku for something repetitive and simple, Opus for something that really matters.</p> <p class="na-hook">In the next module, you’ll organize what AI knows about your work so it can remember it on its own, without you repeating the context every time.</p> </div> </div> <nav class="lnav"><a href="#trilha">← track</a><a href="#trilha">complete ✓ →</a></nav> <footer>Module 2 · Arckhé.CLUB</footer> <script id="cards-2" type="application/json"> [
   {"front":"Você quer instalar o Claude Code, mas só tem o plano Free. O que falta?","back":"Assinar Pro ou Max — o plano Free não dá acesso ao Claude Code, só ao chat comum."},
   {"front":"Qual a diferença entre 'escrever melhor a pergunta' e usar as quatro alavancas?","back":"As quatro alavancas somam papel+contexto, contexto da tarefa, prompt negativo e verificação — não é só melhorar a redação do pedido, é mudar o que a IA sabe antes de responder."},
   {"front":"Por que pedir pra IA testar cem envios de um formulário antes de te entregar muda o resultado?","back":"Porque o primeiro rascunho sai de ~60% pra perto de 80% pronto — parte da revisão que você faria manualmente já vem feita."},
   {"front":"Uma coordenadora de RH triando currículos repetitivos todo dia — Haiku, Sonnet ou Opus?","back":"Haiku pra volume repetitivo (mais barato e rápido); reserva o Opus pras decisões que realmente pesam."}
-]
-</script>
-<!-- COMPLETUDE aula-2 | tipo=FERRAMENTA | steps=6 | tempo=21min (palavras≈2177/200 + prática 10min → repassar pro data-tempo="__TEMPO__" do <section id="v-aula-2"> em fragments/00-shell.html)
-  [OK] promise            .promise no cold-open (1)
-  [OK] why                .why após a promessa (1)
-  [OK] tempo              valor calculado e reportado (repassar __TEMPO__ no shell) (1)
-  [OK] exemplo-profissao  exemplo aplicado em 100% dos steps (6/6)
-  [OK] apoio-visual       figura conceitual legendada em 100% dos steps (6/6)
-  [OK] practice           .practice[data-mode] (exatamente 1)
-  [OK] psafe              .psafe dentro da prática (1)
-  [OK] pgoal-tempo        .pgoal com tempo declarado (1)
-  [OK] recap-autor        .recap-autor no fecho (1)
-  [OK] next-action        .next-action no fecho (1)
-  [OK] cards              <script id="cards-2"> presente (1)
-  [OK] anti-duplicacao    nenhum cartão repete ≥6 palavras seguidas do recap; cartões são pergunta/decisão/contraste/diagnóstico/aplicação, nunca afirmação
-  [N/A] teste-se-FUND     tipo=FERRAMENTA — sempre N/A (nenhum .quiz opcional usado neste módulo)
--->
+] </script><div class="rc-panel" role="region" aria-label="Ajustes de leitura" translate="no"><div class="rc-group" role="group" aria-label="Tema"><button type="button" class="rc-btn" data-arckhe-set-theme="papel">Papel</button><button type="button" class="rc-btn" data-arckhe-set-theme="sepia">Sepia</button><button type="button" class="rc-btn" data-arckhe-set-theme="escuro">Escuro</button></div> <div class="rc-group" role="group" aria-label="Fonte"><button type="button" class="rc-btn" data-arckhe-set-font="serif">Serif</button><button type="button" class="rc-btn" data-arckhe-set-font="sans">Sans</button><button type="button" class="rc-btn" data-arckhe-set-font="hyperlegible" title="Atkinson Hyperlegible — legibilidade máxima">Aa↹</button></div> <div class="rc-group" role="group" aria-label="Tamanho do texto"><button type="button" class="rc-btn" data-arckhe-set-fontscale="100">A</button><button type="button" class="rc-btn" data-arckhe-set-fontscale="112">A+</button><button type="button" class="rc-btn" data-arckhe-set-fontscale="125">A++</button></div> <div class="rc-group" role="group" aria-label="Largura da linha"><button type="button" class="rc-btn" data-arckhe-set-linewidth="62">Estreito</button><button type="button" class="rc-btn" data-arckhe-set-linewidth="66">Medio</button><button type="button" class="rc-btn" data-arckhe-set-linewidth="70">Largo</button></div></div> 
