@@ -1,38 +1,10 @@
-<style>
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-</style>
 <header class="hero"><div class="hero-inner">
 <div>
-<p class="kicker">Claude Code for Regular People êÂ· Module 8</p>
+<p class="kicker">Claude Code for Regular People · Module 8</p>
 <h1>A place that remembers<br/><em>what you've already solved</em></h1>
-<p class="promise">By the end of this module, youê¢â¬â¢ll be able to recognize which of the 5 levels of second brain describes your organization problem today, decide whatê¢â¬â¢s worth keeping as permanent memory and what should be left out, and create your first second brain folder with AIê¢â¬â¢s helpê¢â¬âall using only what you already have today.</p>
-<p class="why">Youê¢â¬â¢ve spent half an hour looking for a document you knew youê¢â¬â¢d written, or started over on a decision youê¢â¬â¢d already made months ago because you couldnê¢â¬â¢t remember where youê¢â¬â¢d saved it. Your head shouldnê¢â¬â¢t be the only place where this information livesê¢â¬âand AI can only really help when thereê¢â¬â¢s an organized place for it to search.</p>
-<p class="cue"><span class="arw">ê¢â â</span> role to study</p>
+<p class="promise">By the end of this module, you’ll be able to recognize which of the 5 levels of second brain describes your organization problem today, decide what’s worth keeping as permanent memory and what should be left out, and create your first second brain folder with AI’s help—all using only what you already have today.</p>
+<p class="why">You’ve spent half an hour looking for a document you knew you’d written, or started over on a decision you’d already made months ago because you couldn’t remember where you’d saved it. Your head shouldn’t be the only place where this information lives—and AI can only really help when there’s an organized place for it to search.</p>
+<p class="cue"><span class="arw">↓</span> role to study</p>
 </div>
 <div class="herofig"><svg aria-hidden="true" fill="none" viewbox="0 0 300 240">
 <rect height="58" rx="3" stroke="var(--ink-soft)" stroke-width="2" transform="rotate(-6 43 89)" width="46" x="20" y="60"></rect>
@@ -57,89 +29,89 @@
 <div class="col">
 <section class="step" data-fig="1" data-kind="fundamento">
 <h2><span class="n">01</span> Stop relying only on your memory</h2>
-<p>Thereê¢â¬â¢s a simple way to give the AI access to what you already know, without needing any expensive or complicated tools. The idea became famous after Andrej Karpathy, one of the most respected people in the field, described the method he uses himself: keeping everything in <span class="gterm" data-def="Arquivo de texto simples ê¢â¬â o mesmo tipo que abre em qualquer bloco de notas, sem formataêÂ§êÂ£o especial, fêÂ¡cil de a IA ler e escrever." tabindex="0">plain text file</span> organized into two folders. A folder called <b>raw</b> stores the original sources ê¢â¬â the articles, transcripts, notes, just as they came in. Another folder called <b>wiki</b> stores what the AI itself organized from these sources: summaries, links between topics, what's important. A file <b>index.md</b> works as a summary of everything, and a <b>log.md</b> stores a history of what was done ê¢â¬â so you or the AI can later understand what has already been processed.</p>
-<p>A tool called Obsidian can display these same folders as a visual map, with connected dotsê¢â¬âbut thatê¢â¬â¢s just optional decoration on top of the same text-file system. What matters isnê¢â¬â¢t the pretty map; itê¢â¬â¢s whether the AI can find and use whatê¢â¬â¢s stored.</p>
+<p>There’s a simple way to give the AI access to what you already know, without needing any expensive or complicated tools. The idea became famous after Andrej Karpathy, one of the most respected people in the field, described the method he uses himself: keeping everything in <span class="gterm" data-def="Arquivo de texto simples — o mesmo tipo que abre em qualquer bloco de notas, sem formatação especial, fácil de a IA ler e escrever." tabindex="0">plain text file</span> organized into two folders. A folder called <b>raw</b> stores the original sources — the articles, transcripts, notes, just as they came in. Another folder called <b>wiki</b> stores what the AI itself organized from these sources: summaries, links between topics, what's important. A file <b>index.md</b> works as a summary of everything, and a <b>log.md</b> stores a history of what was done — so you or the AI can later understand what has already been processed.</p>
+<p>A tool called Obsidian can display these same folders as a visual map, with connected dots—but that’s just optional decoration on top of the same text-file system. What matters isn’t the pretty map; it’s whether the AI can find and use what’s stored.</p>
 <div class="qbefore-after">
-<div class="qba-col qba-before"><p class="qba-lbl">Before</p><p class="qba-txt">You read an important article, highlight a passage, and it gets lost among browser tabs and screenshots on your phoneê¢â¬âthree months later, you donê¢â¬â¢t even remember reading it.</p></div>
-<div class="qba-col qba-depois"><p class="qba-lbl">After</p><p class="qba-txt">You paste the text into the raw folder and ask AI to organize itê¢â¬âin minutes, it creates a summary in the wiki, linked to similar topics youê¢â¬â¢ve already saved.</p></div>
-<p class="qba-saldo"><b>Balance:</b> what you read once is never lost again ê¢â¬â it becomes part of a growing system instead of disappearing when you close the next tab.</p>
+<div class="qba-col qba-before"><p class="qba-lbl">Before</p><p class="qba-txt">You read an important article, highlight a passage, and it gets lost among browser tabs and screenshots on your phone—three months later, you don’t even remember reading it.</p></div>
+<div class="qba-col qba-depois"><p class="qba-lbl">After</p><p class="qba-txt">You paste the text into the raw folder and ask AI to organize it—in minutes, it creates a summary in the wiki, linked to similar topics you’ve already saved.</p></div>
+<p class="qba-saldo"><b>Balance:</b> what you read once is never lost again — it becomes part of a growing system instead of disappearing when you close the next tab.</p>
 </div>
-<p>An independent accountant who gets a change in the law every month can paste the official text into the raw folder and ask for a practical summary in the wiki; a teacher who collects materials from multiple courses theyê¢â¬â¢ve taken can use the same system to stop searching in three different places for the same note. In practice, processing a dense article takes 10 to 15 minutes the first timeê¢â¬âand organizing 36 transcripts at once, in a batch, takes about 14 minutes.</p>
+<p>An independent accountant who gets a change in the law every month can paste the official text into the raw folder and ask for a practical summary in the wiki; a teacher who collects materials from multiple courses they’ve taken can use the same system to stop searching in three different places for the same note. In practice, processing a dense article takes 10 to 15 minutes the first time—and organizing 36 transcripts at once, in a batch, takes about 14 minutes.</p>
 <div class="mobfig" data-mobfig="1"></div>
 <button class="readbtn" data-read="s1">mark as read</button>
 </section>
 <section class="step" data-fig="2" data-kind="fundamento">
-<h2><span class="n">02</span> The 5 levels ê¢â¬â start with the simplest one that solves the problem</h2>
-<p>There are five ways to build a second brain, each answering a different questionê¢â¬âand there isnê¢â¬â¢t a ê¢â¬Åbestê¢â¬Â level, just the right level for the problem you have right now. The practical rule: always start with the simplest option that solves your problem, and move up only when you feel real pain at your current level.</p>
-<p>O <b>Level 1</b> is exact-word search: a root file that works like a guide, plus simple foldersê¢â¬âone for general context, one for active projects, and one for decisions already made. The question it answers: "Can I find this file by searching for its name or an exact word?" The risk is that it grows too large without structure and becomes a mess that the AI itself starts to ignore.</p>
-<p>O <b>Level 2</b> is a wiki with relationshipsê¢â¬âthe raw/wiki system from the previous step, with links between saved texts (one document points to another related one), plus an automatic memory file with whatê¢â¬â¢s already been agreed on. The question it answers: "Can I bring together everything I know about a topic, even when itê¢â¬â¢s spread across different texts?" For most small businesses, this is the level to stay at for quite a while.</p>
-<p>A small-business owner who just needs to find the supplier contract by name can get by with Level 1; a freelance consultant serving several clients who wants the AI to pull together everything theyê¢â¬â¢ve discussed with one specific client across different meetings needs Level 2.</p>
+<h2><span class="n">02</span> The 5 levels — start with the simplest one that solves the problem</h2>
+<p>There are five ways to build a second brain, each answering a different question—and there isn’t a “best” level, just the right level for the problem you have right now. The practical rule: always start with the simplest option that solves your problem, and move up only when you feel real pain at your current level.</p>
+<p>O <b>Level 1</b> is exact-word search: a root file that works like a guide, plus simple folders—one for general context, one for active projects, and one for decisions already made. The question it answers: "Can I find this file by searching for its name or an exact word?" The risk is that it grows too large without structure and becomes a mess that the AI itself starts to ignore.</p>
+<p>O <b>Level 2</b> is a wiki with relationships—the raw/wiki system from the previous step, with links between saved texts (one document points to another related one), plus an automatic memory file with what’s already been agreed on. The question it answers: "Can I bring together everything I know about a topic, even when it’s spread across different texts?" For most small businesses, this is the level to stay at for quite a while.</p>
+<p>A small-business owner who just needs to find the supplier contract by name can get by with Level 1; a freelance consultant serving several clients who wants the AI to pull together everything they’ve discussed with one specific client across different meetings needs Level 2.</p>
 <div class="mobfig" data-mobfig="2"></div>
 <button class="readbtn" data-read="s2">mark as read</button>
 </section>
 <section class="step" data-fig="3" data-kind="fundamento">
-<h2><span class="n">03</span> When ê¢â¬Åsearch by meaningê¢â¬Â fails</h2>
-<p>O <b>Level 3</b> comes in when you search using different words from the ones you wrote, and still want to find what you need ê¢â¬â itê¢â¬â¢s called <span class="gterm" data-def="Jeito de guardar textos organizados nêÂ£o pela palavra exata, mas pelo significado ê¢â¬â parecido com separar mêÂºsicas por 'clima' em vez de por nome do artista ou êÂ¡lbum." tabindex="0">semantic search</span>. To make this work, each document is cut into smaller pieces, and each piece becomes a point on a kind of map of meanings, where nearby points represent similar ideas.</p>
-<p>The problem is that this map isnê¢â¬â¢t magic. If you ask, "summarize the March 5 meeting" and that meeting was split into 20 scattered chunks, the search might return only the 5 chunks most similar to the word "summary"ê¢â¬âand ignore the chunk with the most important data. One such search returned "week 6" when the periodê¢â¬â¢s biggest sale had happened in "week 19," simply because the week 19 chunk didnê¢â¬â¢t use the same words as the question.</p>
-<div class="qanchor"><p>Thereê¢â¬â¢s no perfect second brainê¢â¬âjust the right level for the problem you have today.</p></div>
-<p>For data that needs to be read in full to make sense ê¢â¬â like an entire meeting or a contract ê¢â¬â an organized text file (Level 1 or 2) is still more reliable than semantic search. An HR coordinator who saves full interviews is better off relying on an organized wiki than splitting each interview into loose pieces; a teacher with a library of hundreds of short texts, where each one already makes sense on its own, may benefit from searching by meaning.</p>
+<h2><span class="n">03</span> When “search by meaning” fails</h2>
+<p>O <b>Level 3</b> comes in when you search using different words from the ones you wrote, and still want to find what you need — it’s called <span class="gterm" data-def="Jeito de guardar textos organizados não pela palavra exata, mas pelo significado — parecido com separar músicas por 'clima' em vez de por nome do artista ou álbum." tabindex="0">semantic search</span>. To make this work, each document is cut into smaller pieces, and each piece becomes a point on a kind of map of meanings, where nearby points represent similar ideas.</p>
+<p>The problem is that this map isn’t magic. If you ask, "summarize the March 5 meeting" and that meeting was split into 20 scattered chunks, the search might return only the 5 chunks most similar to the word "summary"—and ignore the chunk with the most important data. One such search returned "week 6" when the period’s biggest sale had happened in "week 19," simply because the week 19 chunk didn’t use the same words as the question.</p>
+<div class="qanchor"><p>There’s no perfect second brain—just the right level for the problem you have today.</p></div>
+<p>For data that needs to be read in full to make sense — like an entire meeting or a contract — an organized text file (Level 1 or 2) is still more reliable than semantic search. An HR coordinator who saves full interviews is better off relying on an organized wiki than splitting each interview into loose pieces; a teacher with a library of hundreds of short texts, where each one already makes sense on its own, may benefit from searching by meaning.</p>
 <div class="mobfig" data-mobfig="3"></div>
 <button class="readbtn" data-read="s3">mark as read</button>
 </section>
 <section class="step" data-fig="4" data-kind="fundamento">
 <h2><span class="n">04</span> When the connections between things matter</h2>
-<p>O <b>Level 4</b> comes in when you donê¢â¬â¢t just need to find information, but need to follow a chain of connections between them ê¢â¬â a <span class="gterm" data-def="Sistema que guarda nêÂ£o sêÂ³ as informaêÂ§êÂµes, mas como elas se conectam entre si ê¢â¬â quem trabalha com quem, quem indicou quem, quem compete com quem." tabindex="0">knowledge graph</span>. For example: "John works at company X; company X is recommended by company Y; company Y is a competitor of company Z". This is only worth the effort of setting up when you have lots of interconnected customer or business data ê¢â¬â thatê¢â¬â¢s not the case for most independent professionals.</p>
-<p>O <b>Level 5</b> is the "always-on brain"ê¢â¬âa system that updates itself without you having to manually send anything into it. One caveat: keeping control over what goes into your second brain tends to be more worthwhile than automating the whole processê¢â¬âwithout curation, the system becomes noise over time instead of becoming more useful.</p>
-<p>An HR coordinator with hundreds of candidates, partner companies, and cross-referrals might one day have a good reason to use a knowledge graph; a small business owner who just wants to remember what theyê¢â¬â¢ve agreed with each supplier doesnê¢â¬â¢t need anything that advancedê¢â¬âand is better off being wary of any system that promises to update itself without even letting them know what went in.</p>
+<p>O <b>Level 4</b> comes in when you don’t just need to find information, but need to follow a chain of connections between them — a <span class="gterm" data-def="Sistema que guarda não só as informações, mas como elas se conectam entre si — quem trabalha com quem, quem indicou quem, quem compete com quem." tabindex="0">knowledge graph</span>. For example: "John works at company X; company X is recommended by company Y; company Y is a competitor of company Z". This is only worth the effort of setting up when you have lots of interconnected customer or business data — that’s not the case for most independent professionals.</p>
+<p>O <b>Level 5</b> is the "always-on brain"—a system that updates itself without you having to manually send anything into it. One caveat: keeping control over what goes into your second brain tends to be more worthwhile than automating the whole process—without curation, the system becomes noise over time instead of becoming more useful.</p>
+<p>An HR coordinator with hundreds of candidates, partner companies, and cross-referrals might one day have a good reason to use a knowledge graph; a small business owner who just wants to remember what they’ve agreed with each supplier doesn’t need anything that advanced—and is better off being wary of any system that promises to update itself without even letting them know what went in.</p>
 <div class="mobfig" data-mobfig="4"></div>
 <button class="readbtn" data-read="s4">mark as read</button>
 </section>
 <section class="step" data-fig="5" data-kind="fundamento">
-<h2><span class="n">05</span> Whatê¢â¬â¢s worth saving foreverê¢â¬âand what isnê¢â¬â¢t</h2>
-<p>Thereê¢â¬â¢s a practical distinction for deciding what deserves to become a permanent memory. <b>Context</b> is what doesnê¢â¬â¢t change from one week to the next: decisions already made, how your business works, information that will still be useful a year from nowê¢â¬âthatê¢â¬â¢s worth saving in your second brain. <b>Connections</b> these are details that change all the time: a conversation from yesterday, an email from today, a customer number that changes every week ê¢â¬â theyê¢â¬â¢re not worth storing permanently because they become outdated clutter too quickly.</p>
+<h2><span class="n">05</span> What’s worth saving forever—and what isn’t</h2>
+<p>There’s a practical distinction for deciding what deserves to become a permanent memory. <b>Context</b> is what doesn’t change from one week to the next: decisions already made, how your business works, information that will still be useful a year from now—that’s worth saving in your second brain. <b>Connections</b> these are details that change all the time: a conversation from yesterday, an email from today, a customer number that changes every week — they’re not worth storing permanently because they become outdated clutter too quickly.</p>
 <div class="quiz" data-answer="a">
 <p class="qk">Test Yourself</p>
 <p class="q">Your sales spreadsheet changes every day. Should it become a permanent file in your second brain?</p>
-<button class="opt" data-fb="Certo ê¢â¬â isso êÂ© 'conexêÂ£o', nêÂ£o 'contexto'. Melhor dar êÂ  IA acesso êÂ  planilha viva pra consultar quando precisar, do que copiar um retrato desatualizado pra dentro do segundo cêÂ©rebro." data-k="a">Noê¢â¬âitê¢â¬â¢s live data, so itê¢â¬â¢s better to give direct access to the spreadsheet than to copy it</button>
-<button class="opt" data-k="b">Yesê¢â¬âthe more data stored, the better</button>
-<button class="opt" data-k="c">It doesnê¢â¬â¢t matter; either place is fine</button>
+<button class="opt" data-fb="Certo — isso é 'conexão', não 'contexto'. Melhor dar à IA acesso à planilha viva pra consultar quando precisar, do que copiar um retrato desatualizado pra dentro do segundo cérebro." data-k="a">No—it’s live data, so it’s better to give direct access to the spreadsheet than to copy it</button>
+<button class="opt" data-k="b">Yes—the more data stored, the better</button>
+<button class="opt" data-k="c">It doesn’t matter; either place is fine</button>
 <p class="qfb"></p>
 </div>
-<p>If you have access to a work tool that's already in use ê¢â¬â a spreadsheet, a management system ê¢â¬â the right approach is usually to give the AI access to that live tool, rather than copy the data into the second brain. A teacher who updates student grades every week is better off letting the AI consult the current grade spreadsheet than pasting in an outdated copy; a freelance consultant with a fixed agreement with each client that rarely changes can keep that agreement as permanent context.</p>
+<p>If you have access to a work tool that's already in use — a spreadsheet, a management system — the right approach is usually to give the AI access to that live tool, rather than copy the data into the second brain. A teacher who updates student grades every week is better off letting the AI consult the current grade spreadsheet than pasting in an outdated copy; a freelance consultant with a fixed agreement with each client that rarely changes can keep that agreement as permanent context.</p>
 <div class="mobfig" data-mobfig="5"></div>
 <button class="readbtn" data-read="s5">mark as read</button>
 </section>
 <section class="step" data-fig="6" data-kind="fundamento">
-<h2><span class="n">06</span> The bottleneck isnê¢â¬â¢t AIê¢â¬âitê¢â¬â¢s getting things out of your head</h2>
-<p>Before asking the AI to build any new system, thereê¢â¬â¢s a step almost everyone skips: getting the knowledge out of your own head. A quick 5-minute summary is almost never enoughê¢â¬âyou know much more about your own work than you can remember to write down all at once. Thereê¢â¬â¢s a short, ready-to-use instruction for solving this, nicknamed <b>"interview me"</b>: you ask AI to interview you continuously about every part of a plan or process, working through one decision at a time, always giving a recommendation and asking only one question at a time ê¢â¬â until you reach a complete, shared understanding.</p>
-<p>Instead of trying to explain all at once how they handle a difficult customer, a small-business owner lets the AI interview them step by step until the process is clear even to someone who has never seen the store; an HR coordinator can use ê¢â¬Åinterview meê¢â¬Â to record how they decide between two similar candidatesê¢â¬âa criterion that existed only in their head and had never been written down. After each answer, itê¢â¬â¢s worth saving the progress to its own fileê¢â¬âa summary, decisions already made, the question-and-answer historyê¢â¬âso nothing gets lost even in a long conversation. The payoff is real: a new process created without this interview usually starts out getting about 70% of what you wanted right and improves gradually with each correction; created after a good interview, it starts out about 90% right in the first version. As the saying attributed to Lincoln goes: if he had six hours to chop down a tree, heê¢â¬â¢d spend the first four sharpening the axe.</p>
+<h2><span class="n">06</span> The bottleneck isn’t AI—it’s getting things out of your head</h2>
+<p>Before asking the AI to build any new system, there’s a step almost everyone skips: getting the knowledge out of your own head. A quick 5-minute summary is almost never enough—you know much more about your own work than you can remember to write down all at once. There’s a short, ready-to-use instruction for solving this, nicknamed <b>"interview me"</b>: you ask AI to interview you continuously about every part of a plan or process, working through one decision at a time, always giving a recommendation and asking only one question at a time — until you reach a complete, shared understanding.</p>
+<p>Instead of trying to explain all at once how they handle a difficult customer, a small-business owner lets the AI interview them step by step until the process is clear even to someone who has never seen the store; an HR coordinator can use “interview me” to record how they decide between two similar candidates—a criterion that existed only in their head and had never been written down. After each answer, it’s worth saving the progress to its own file—a summary, decisions already made, the question-and-answer history—so nothing gets lost even in a long conversation. The payoff is real: a new process created without this interview usually starts out getting about 70% of what you wanted right and improves gradually with each correction; created after a good interview, it starts out about 90% right in the first version. As the saying attributed to Lincoln goes: if he had six hours to chop down a tree, he’d spend the first four sharpening the axe.</p>
 <div class="mobfig" data-mobfig="6"></div>
 <button class="readbtn" data-read="s6">mark as read</button>
 </section>
 <section class="practice" data-mode="tarefa" data-practice="p1">
 <p class="pk">Practice now <span class="pcount">0/2 done</span></p>
-<h3 class="ph">Set up your first second-brain folder ê¢â¬â Level 1</h3>
+<h3 class="ph">Set up your first second-brain folder — Level 1</h3>
 <p class="pgoal">Goal: create two simple folders on your computer and ask AI to organize the first document in them. ~10 min.</p>
-<p class="psafe">Nothing here deletes or replaces any of your filesê¢â¬âyouê¢â¬â¢re only creating new folders and copying a document into them. Donê¢â¬â¢t like the result? Delete the folders and start over.</p>
-<p>Below is a ready-to-use instruction templateê¢â¬âlike a recipe with blanks to fill in. You only fill in whatê¢â¬â¢s marked between <b>&lt; &gt;</b>.</p>
+<p class="psafe">Nothing here deletes or replaces any of your files—you’re only creating new folders and copying a document into them. Don’t like the result? Delete the folders and start over.</p>
+<p>Below is a ready-to-use instruction template—like a recipe with blanks to fill in. You only fill in what’s marked between <b>&lt; &gt;</b>.</p>
 <div class="pcodewrap"><button class="pcopy" type="button">copy</button><pre class="pcode">Eu criei duas pastas: "raw" e "wiki".
 Vou colar um documento meu logo abaixo. Leia, e crie
 dentro da pasta wiki um resumo organizado desse documento,
-com um têÂ­tulo claro e as informaêÂ§êÂµes mais importantes em têÂ³picos.
+com um título claro e as informações mais importantes em tópicos.
 
-Documento: &lt;cole aqui um texto real seu ê¢â¬â um e-mail, uma
-decisêÂ£o, um resumo de reuniêÂ£o, qualquer coisa que vocêÂª queira
+Documento: &lt;cole aqui um texto real seu — um e-mail, uma
+decisão, um resumo de reunião, qualquer coisa que você queira
 guardar&gt;</pre></div>
 <ol class="psteps">
 <li><label><input data-ptask="1" type="checkbox"/> Create two folders on your computer called "raw" and "wiki".</label></li>
-<li><label><input data-ptask="2" type="checkbox"/> Paste the model above into the AI you already use (or Claude Code, if youê¢â¬â¢ve installed it), filled in with one of your actual documents, and check the summary it returns.</label></li>
+<li><label><input data-ptask="2" type="checkbox"/> Paste the model above into the AI you already use (or Claude Code, if you’ve installed it), filled in with one of your actual documents, and check the summary it returns.</label></li>
 </ol>
-<p class="pdone">Youê¢â¬â¢ve just created, in practice, the first level of your second brainê¢â¬âthe foundation that supports all the other levels in this module.</p>
+<p class="pdone">You’ve just created, in practice, the first level of your second brain—the foundation that supports all the other levels in this module.</p>
 </section>
 </div>
 <aside class="rail"><div class="railsticky">
 <div class="figstage">
-<div class="fig on" data-cap="&lt;b&gt;Fig.&lt;/b&gt; fontes brutas viram wiki organizada ê¢â¬â o index.md aponta o caminho pra tudo" data-fig="1"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<div class="fig on" data-cap="&lt;b&gt;Fig.&lt;/b&gt; fontes brutas viram wiki organizada — o index.md aponta o caminho pra tudo" data-fig="1"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <rect height="40" rx="6" stroke="var(--ink-soft)" stroke-width="2" width="60" x="15" y="70"></rect>
 <text fill="var(--muted)" font-family="var(--mono)" font-size="10" text-anchor="middle" x="45" y="94">raw</text>
 <path d="M78 90 L118 90" stroke="var(--line2)" stroke-width="2"></path>
@@ -150,7 +122,7 @@ guardar&gt;</pre></div>
 <text fill="var(--muted)" font-family="var(--mono)" font-size="9.5" text-anchor="middle" x="110" y="159">index.md</text>
 <path d="M110 140 L110 112" stroke="var(--line2)" stroke-dasharray="4 4" stroke-width="1.5"></path>
 </svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; cinco nêÂ­veis, uma escada ê¢â¬â comece no degrau mais baixo que resolve" data-fig="2"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; cinco níveis, uma escada — comece no degrau mais baixo que resolve" data-fig="2"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <line stroke="var(--line2)" stroke-width="2" x1="40" x2="40" y1="180" y2="20"></line>
 <line stroke="var(--accent)" stroke-width="3" x1="40" x2="90" y1="170" y2="170"></line>
 <text fill="var(--accent)" font-family="var(--mono)" font-size="9.5" x="100" y="174">level 1</text>
@@ -163,7 +135,7 @@ guardar&gt;</pre></div>
 <line stroke="var(--line2)" stroke-width="2" x1="40" x2="90" y1="30" y2="30"></line>
 <text fill="var(--faint)" font-family="var(--mono)" font-size="9.5" x="100" y="34">level 5</text>
 </svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; a busca por significado pode trazer sêÂ³ o que 'parece' com a pergunta ê¢â¬â e perder o pedaêÂ§o certo" data-fig="3"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; a busca por significado pode trazer só o que 'parece' com a pergunta — e perder o pedaço certo" data-fig="3"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <rect height="70" rx="4" stroke="var(--ink-soft)" stroke-width="2" width="50" x="20" y="30"></rect>
 <line stroke="var(--line2)" stroke-width="1.5" x1="28" x2="62" y1="45" y2="45"></line>
 <line stroke="var(--line2)" stroke-width="1.5" x1="28" x2="62" y1="58" y2="58"></line>
@@ -179,7 +151,7 @@ guardar&gt;</pre></div>
 <text fill="var(--warm)" font-family="var(--mono)" font-size="9" x="160" y="150">week 19</text>
 <line stroke="var(--warm)" stroke-dasharray="3 3" stroke-width="1.5" x1="163" x2="192" y1="145" y2="132"></line>
 </svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; grafo de conhecimento ê¢â¬â o que importa êÂ© como cada peêÂ§a se liga êÂ  outra" data-fig="4"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; grafo de conhecimento — o que importa é como cada peça se liga à outra" data-fig="4"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <circle cx="50" cy="60" r="14" stroke="var(--accent)" stroke-width="2.5"></circle>
 <text fill="var(--accent)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="50" y="64">Jordan</text>
 <circle cx="130" cy="40" r="14" stroke="var(--ink-soft)" stroke-width="2"></circle>
@@ -192,7 +164,7 @@ guardar&gt;</pre></div>
 <line stroke="var(--line2)" stroke-width="1.5" x1="142" x2="170" y1="48" y2="90"></line>
 <line stroke="var(--line2)" stroke-width="1.5" x1="180" x2="122" y1="114" y2="146"></line>
 </svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; contexto se guarda; conexêÂ£o se consulta ao vivo" data-fig="5"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; contexto se guarda; conexão se consulta ao vivo" data-fig="5"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <rect height="80" rx="8" stroke="var(--accent)" stroke-width="2.5" width="70" x="25" y="60"></rect>
 <circle cx="60" cy="90" r="12" stroke="var(--accent)" stroke-width="2"></circle>
 <line stroke="var(--accent)" stroke-width="2" x1="60" x2="60" y1="102" y2="115"></line>
@@ -203,7 +175,7 @@ guardar&gt;</pre></div>
 <path d="M133 94 L141 100 L149 90" fill="none" stroke="var(--warm)" stroke-width="2.5"></path>
 <text fill="var(--warm)" font-family="var(--mono)" font-size="9.5" text-anchor="middle" x="163" y="155">connection</text>
 </svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; uma pergunta de cada vez, gravando o progresso ê¢â¬â atêÂ© o entendimento ficar completo" data-fig="6"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; uma pergunta de cada vez, gravando o progresso — até o entendimento ficar completo" data-fig="6"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <circle cx="55" cy="70" r="26" stroke="var(--ink-soft)" stroke-width="2"></circle>
 <text fill="var(--muted)" font-family="var(--mono)" font-size="16" text-anchor="middle" x="55" y="75">?</text>
 <path d="M85 90 Q 120 110 150 100" fill="none" stroke="var(--line2)" stroke-width="2"></path>
@@ -216,48 +188,48 @@ guardar&gt;</pre></div>
 </div>
 <p class="railcap"></p>
 <div class="steps-ind"></div>
-<p class="sidenote">Highlight any passage in this lesson to turn it into an automatic review cardê¢â¬âit works in any step.</p>
+<p class="sidenote">Highlight any passage in this lesson to turn it into an automatic review card—it works in any step.</p>
 </div></aside>
 </div>
 <div class="fecho-wrap">
 <div class="recap-autor">
 <p class="rak">Summary</p>
 <ul>
-<li>The second brain has 5 levels, and the right one for you is always the simplest one that solves the problem you have today ê¢â¬â not the most advanced one available.</li>
-<li>Context (what doesnê¢â¬â¢t change) is worth keeping forever; for connections (what changes every week), itê¢â¬â¢s better to check live than to copy.</li>
+<li>The second brain has 5 levels, and the right one for you is always the simplest one that solves the problem you have today — not the most advanced one available.</li>
+<li>Context (what doesn’t change) is worth keeping forever; for connections (what changes every week), it’s better to check live than to copy.</li>
 <li>Before building any new process with AI, letting it interview you can prevent much of the rework later.</li>
 </ul>
 </div>
 <div class="next-action">
 <p class="nak">Your next step</p>
-<p class="na-win">You just built, in practice, the first level of your second brainê¢â¬âand you know how to recognize when (and whether) itê¢â¬â¢s worth leveling up.</p>
-<p class="na-action">In the next 15 minutes, in your actual work: choose a document or decision youê¢â¬â¢ve already explained from memory more than once to different people, and save it in your wiki folder.</p>
-<p class="na-hook">In the next module, youê¢â¬â¢ll put together a team of AI agents that debate a decision youê¢â¬â¢re making, and set up automations that run on their ownê¢â¬âeven when your computer is off.</p>
+<p class="na-win">You just built, in practice, the first level of your second brain—and you know how to recognize when (and whether) it’s worth leveling up.</p>
+<p class="na-action">In the next 15 minutes, in your actual work: choose a document or decision you’ve already explained from memory more than once to different people, and save it in your wiki folder.</p>
+<p class="na-hook">In the next module, you’ll put together a team of AI agents that debate a decision you’re making, and set up automations that run on their own—even when your computer is off.</p>
 </div>
 </div>
-<nav class="lnav"><a href="#trilha">ê¢â Â track</a><a href="#trilha">complete ê¢Åâ ê¢â â</a></nav>
-<footer>Module 8 êÂ· ARCKHÉ AI</footer>
+<nav class="lnav"><a href="#trilha">← track</a><a href="#trilha">complete ✓ →</a></nav>
+<footer>Module 8 · ARCKHÉ AI.CLUB PRO</footer>
 <script id="cards-8" type="application/json">
 [
-  {"front":"VocêÂª tem uma pasta bagunêÂ§ada de anotaêÂ§êÂµes e sêÂ³ precisa achar um arquivo pelo nome de vez em quando. Qual nêÂ­vel de segundo cêÂ©rebro resolve, sem exagero?","back":"NêÂ­vel 1 ê¢â¬â busca por palavra exata, com pastas simples. Subir de nêÂ­vel sem sentir a dor de verdade sêÂ³ cria complexidade desnecessêÂ¡ria."},
-  {"front":"Uma busca semêÂ¢ntica trouxe 5 pedaêÂ§os parecidos com 'resumo de vendas', mas perdeu o pedaêÂ§o com a maior venda do perêÂ­odo. O que deu errado?","back":"O documento foi cortado em pedaêÂ§os antes de virar busca por significado, e a busca priorizou os pedaêÂ§os mais parecidos com as palavras da pergunta ê¢â¬â nêÂ£o necessariamente os mais importantes. Pra dados que precisam ser lidos inteiros, arquivo organizado supera busca semêÂ¢ntica."},
-  {"front":"Sua planilha de estoque muda todo dia. Ela deveria virar um arquivo fixo no seu segundo cêÂ©rebro?","back":"NêÂ£o ê¢â¬â êÂ© conexêÂ£o, nêÂ£o contexto. Melhor dar êÂ  IA acesso êÂ  planilha viva do que guardar uma cêÂ³pia que fica desatualizada em poucos dias."},
-  {"front":"Antes de pedir pra IA construir um processo novo pro seu negêÂ³cio, o que rende mais: descrever tudo em 5 minutos, ou deixar a IA te interrogar primeiro?","back":"Deixar a IA te interrogar (a têÂ©cnica 'me interroga'). Um processo sem entrevista nasce perto de 70% certo; com entrevista antes, jêÂ¡ nasce perto de 90%."},
-  {"front":"VocêÂª tem uma central de clientes com centenas de empresas parceiras e indicaêÂ§êÂµes cruzadas entre elas. Isso pede wiki simples ou grafo de conhecimento?","back":"Grafo de conhecimento (NêÂ­vel 4) ê¢â¬â quando o que importa êÂ© seguir a cadeia de ligaêÂ§êÂµes entre muitos registros interligados, nêÂ£o sêÂ³ achar um deles."}
+  {"front":"Você tem uma pasta bagunçada de anotações e só precisa achar um arquivo pelo nome de vez em quando. Qual nível de segundo cérebro resolve, sem exagero?","back":"Nível 1 — busca por palavra exata, com pastas simples. Subir de nível sem sentir a dor de verdade só cria complexidade desnecessária."},
+  {"front":"Uma busca semântica trouxe 5 pedaços parecidos com 'resumo de vendas', mas perdeu o pedaço com a maior venda do período. O que deu errado?","back":"O documento foi cortado em pedaços antes de virar busca por significado, e a busca priorizou os pedaços mais parecidos com as palavras da pergunta — não necessariamente os mais importantes. Pra dados que precisam ser lidos inteiros, arquivo organizado supera busca semântica."},
+  {"front":"Sua planilha de estoque muda todo dia. Ela deveria virar um arquivo fixo no seu segundo cérebro?","back":"Não — é conexão, não contexto. Melhor dar à IA acesso à planilha viva do que guardar uma cópia que fica desatualizada em poucos dias."},
+  {"front":"Antes de pedir pra IA construir um processo novo pro seu negócio, o que rende mais: descrever tudo em 5 minutos, ou deixar a IA te interrogar primeiro?","back":"Deixar a IA te interrogar (a técnica 'me interroga'). Um processo sem entrevista nasce perto de 70% certo; com entrevista antes, já nasce perto de 90%."},
+  {"front":"Você tem uma central de clientes com centenas de empresas parceiras e indicações cruzadas entre elas. Isso pede wiki simples ou grafo de conhecimento?","back":"Grafo de conhecimento (Nível 4) — quando o que importa é seguir a cadeia de ligações entre muitos registros interligados, não só achar um deles."}
 ]
 </script>
 <!-- COMPLETUDE aula-8 | tipo=FUNDAMENTO | steps=6
   [OK] promise            .promise no cold-open (1)
-  [OK] why                .why apêÂ³s a promessa (1)
+  [OK] why                .why após a promessa (1)
   [OK] tempo              data-tempo no view + render no cold-open (1)
   [OK] exemplo-profissao  exemplo aplicado em 100% dos steps (6/6)
   [OK] apoio-visual       figura conceitual legendada em 100% dos steps (6/6)
   [OK] practice           .practice[data-mode] (exatamente 1)
-  [OK] psafe              .psafe dentro da prêÂ¡tica (1)
+  [OK] psafe              .psafe dentro da prática (1)
   [OK] pgoal-tempo        .pgoal com tempo declarado (1)
   [OK] recap-autor        .recap-autor no fecho (1)
   [OK] next-action        .next-action no fecho (1)
   [OK] cards              <script id="cards-8"> presente (1)
-  [OK] anti-duplicacao    nenhum cartêÂ£o repete ê¢â°Â¥6 palavras seguidas do recap; cartêÂµes sêÂ£o pergunta/decisêÂ£o/contraste/diagnêÂ³stico/aplicaêÂ§êÂ£o, nunca afirmaêÂ§êÂ£o
+  [OK] anti-duplicacao    nenhum cartão repete ≥6 palavras seguidas do recap; cartões são pergunta/decisão/contraste/diagnóstico/aplicação, nunca afirmação
   [OK] teste-se-FUND      tipo=FUNDAMENTO: 1 quiz data-fb presente (step 5, data-answer="a")
 -->

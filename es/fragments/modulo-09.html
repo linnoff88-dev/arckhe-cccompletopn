@@ -1,38 +1,10 @@
-<style>
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-</style>
 <header class="hero"><div class="hero-inner">
 <div>
-<p class="kicker">Claude Code para Personas Normales êÂ· MêÂ³dulo 9</p>
+<p class="kicker">Claude Code para Personas Normales · Módulo 9</p>
 <h1>Un equipo de IAs<br/><em>trabajando mientras duermes</em></h1>
-<p class="promise">Al final de este mêÂ³dulo podrêÂ¡s diferenciar los subagentes de un equipo de agentes de verdad y elegir entre ellos para una decisiêÂ³n tuya, ademêÂ¡s de reconocer si una automatizaciêÂ³n deberêÂ­a ejecutarse segêÂºn un horario (a una hora fija) o por evento (solo cuando ocurre algo), sin necesitar nada mêÂ¡s de lo que ya tienes hoy.</p>
-<p class="why">Ya delegaste una tarea a alguien y recibiste un trabajo que no encajaba con el resto del equipo: cada persona resolviêÂ³ su parte, sin que nadie integrara el conjunto. Con la IA pasa lo mismo, y saber la diferencia entre êÂ«delegarêÂ» y êÂ«formar un equipo de verdadêÂ» evita perder tiempo intentando que una cosa se comporte como la otra.</p>
-<p class="cue"><span class="arw">ê¢â â</span> rol para estudiar</p>
+<p class="promise">Al final de este módulo podrás diferenciar los subagentes de un equipo de agentes de verdad y elegir entre ellos para una decisión tuya, además de reconocer si una automatización debería ejecutarse según un horario (a una hora fija) o por evento (solo cuando ocurre algo), sin necesitar nada más de lo que ya tienes hoy.</p>
+<p class="why">Ya delegaste una tarea a alguien y recibiste un trabajo que no encajaba con el resto del equipo: cada persona resolvió su parte, sin que nadie integrara el conjunto. Con la IA pasa lo mismo, y saber la diferencia entre «delegar» y «formar un equipo de verdad» evita perder tiempo intentando que una cosa se comporte como la otra.</p>
+<p class="cue"><span class="arw">↓</span> rol para estudiar</p>
 </div>
 <div class="herofig"><svg aria-hidden="true" fill="none" viewbox="0 0 300 240">
 <rect height="30" rx="5" stroke="var(--ink-soft)" stroke-width="2" width="40" x="25" y="40"></rect>
@@ -58,94 +30,94 @@
 <div class="col">
 <section class="step" data-fig="1" data-kind="ferramenta">
 <h2><span class="n">01</span> Delegar no es lo mismo que formar un equipo</h2>
-<p>Un <span class="gterm" data-def="Um assistente de IA que a sessêÂ£o principal manda fazer uma tarefa especêÂ­fica, comeêÂ§a do zero e devolve sêÂ³ o resultado ê¢â¬â sem conversar com outros assistentes." tabindex="0">subagente</span> funciona como un êÂ«1 para muchosêÂ»: la sesiêÂ³n principal delega una tarea, el subagente la resuelve por su cuenta en una ventana nueva y solo informa a la sesiêÂ³n principal; los subagentes no conversan entre sêÂ­. En cambio, un <span class="gterm" data-def="Um grupo de assistentes de IA que trabalham ao mesmo tempo, compartilham uma lista de tarefas e conversam entre si ê¢â¬â diferente de pedir a mesma IA pra fazer uma coisa de cada vez." tabindex="0">agent team</span> es otra cosa: la sesiêÂ³n principal crea el equipo, hay una lista de tareas compartida y los miembros pueden comunicarse entre sêÂ­ y asignarse tareas de esa lista: es colaboraciêÂ³n de verdad, no delegaciêÂ³n aislada.</p>
-<p>La compensaciêÂ³n es real: un agent team consume muchos mêÂ¡s tokens y lêÂ­mite de sesiêÂ³n que los subagentes comunes, porque cada miembro mantiene su propio contexto y ademêÂ¡s intercambia mensajes con los demêÂ¡s. Conviene usarlo con moderaciêÂ³n, solo cuando el valor de contar con varias perspectivas debatiendo entre sêÂ­ compense el costo.</p>
+<p>Un <span class="gterm" data-def="Um assistente de IA que a sessão principal manda fazer uma tarefa específica, começa do zero e devolve só o resultado — sem conversar com outros assistentes." tabindex="0">subagente</span> funciona como un «1 para muchos»: la sesión principal delega una tarea, el subagente la resuelve por su cuenta en una ventana nueva y solo informa a la sesión principal; los subagentes no conversan entre sí. En cambio, un <span class="gterm" data-def="Um grupo de assistentes de IA que trabalham ao mesmo tempo, compartilham uma lista de tarefas e conversam entre si — diferente de pedir a mesma IA pra fazer uma coisa de cada vez." tabindex="0">agent team</span> es otra cosa: la sesión principal crea el equipo, hay una lista de tareas compartida y los miembros pueden comunicarse entre sí y asignarse tareas de esa lista: es colaboración de verdad, no delegación aislada.</p>
+<p>La compensación es real: un agent team consume muchos más tokens y límite de sesión que los subagentes comunes, porque cada miembro mantiene su propio contexto y además intercambia mensajes con los demás. Conviene usarlo con moderación, solo cuando el valor de contar con varias perspectivas debatiendo entre sí compense el costo.</p>
 <div class="qbefore-after">
-<div class="qba-col qba-before"><p class="qba-lbl">Antes</p><p class="qba-txt">Le pides a la IA que êÂ«resuelva esto en equipoêÂ» y recibes 3 respuestas separadas, cada una buena por sêÂ­ sola, pero que nunca se conectan: nadie debatiêÂ³ nada.</p></div>
-<div class="qba-col qba-depois"><p class="qba-lbl">DespuêÂ©s</p><p class="qba-txt">Formas un agent team de verdad: sus integrantes comparten una lista de tareas y conversan entre sêÂ­ antes de llegar a una respuesta.</p></div>
-<p class="qba-saldo"><b>Saldo:</b> decisiones con mêÂ¡s de una perspectiva real, a cambio de gastar mêÂ¡s tokens; por eso solo vale la pena cuando el debate compensa el costo.</p>
+<div class="qba-col qba-before"><p class="qba-lbl">Antes</p><p class="qba-txt">Le pides a la IA que «resuelva esto en equipo» y recibes 3 respuestas separadas, cada una buena por sí sola, pero que nunca se conectan: nadie debatió nada.</p></div>
+<div class="qba-col qba-depois"><p class="qba-lbl">Después</p><p class="qba-txt">Formas un agent team de verdad: sus integrantes comparten una lista de tareas y conversan entre sí antes de llegar a una respuesta.</p></div>
+<p class="qba-saldo"><b>Saldo:</b> decisiones con más de una perspectiva real, a cambio de gastar más tokens; por eso solo vale la pena cuando el debate compensa el costo.</p>
 </div>
-<p>Una consultora freelance que necesita dar formato a tres propuestas parecidas al mismo tiempo puede resolverlo bien con subagentes sencillos, cada uno a cargo de una propuesta; en cambio, una coordinadora de RR. HH. que debe decidir entre dos formatos de proceso de selecciêÂ³n, algo que realmente importa, obtiene mêÂ¡s beneficio de un equipo de agentes que debate los pros y los contras.</p>
+<p>Una consultora freelance que necesita dar formato a tres propuestas parecidas al mismo tiempo puede resolverlo bien con subagentes sencillos, cada uno a cargo de una propuesta; en cambio, una coordinadora de RR. HH. que debe decidir entre dos formatos de proceso de selección, algo que realmente importa, obtiene más beneficio de un equipo de agentes que debate los pros y los contras.</p>
 <div class="mobfig" data-mobfig="1"></div>
-<button class="readbtn" data-read="s1">marcar como leêÂ­do</button>
+<button class="readbtn" data-read="s1">marcar como leído</button>
 </section>
 <section class="step" data-fig="2" data-kind="ferramenta">
 <h2><span class="n">02</span> El consejo que debate por ti</h2>
-<p>El uso mêÂ¡s comêÂºn de agent team es formar una especie de "consejo" o "sala de guerra": un equipo con distintos perfiles ê¢â¬âpor ejemplo, dueêÂ±o de un pequeêÂ±o negocio, dueêÂ±o de un negocio grande y un empleado jêÂºniorê¢â¬â que discuten el mismo informe o decisiêÂ³n, con varias rondas de debate hasta llegar a un veredicto colectivo. La base cientêÂ­fica detrêÂ¡s de esto proviene de una investigaciêÂ³n de la Universidad de Stanford: una investigaciêÂ³n realizada con varios perfiles que abordan el mismo tema desde distintos êÂ¡ngulos produce un resultado mêÂ¡s completo y riguroso que una sola perspectiva.</p>
-<p>Un dueêÂ±o de un pequeêÂ±o negocio que estêÂ¡ decidiendo si sube el precio de un producto puede armar este consejo y ver cêÂ³mo se debate el mismo dato desde distintas perspectivas antes de decidir; un profesor puede organizar un debate entre personas que representan distintos enfoques pedagêÂ³gicos para elegir cuêÂ¡l explica mejor un tema difêÂ­cil a su clase.</p>
+<p>El uso más común de agent team es formar una especie de "consejo" o "sala de guerra": un equipo con distintos perfiles —por ejemplo, dueño de un pequeño negocio, dueño de un negocio grande y un empleado júnior— que discuten el mismo informe o decisión, con varias rondas de debate hasta llegar a un veredicto colectivo. La base científica detrás de esto proviene de una investigación de la Universidad de Stanford: una investigación realizada con varios perfiles que abordan el mismo tema desde distintos ángulos produce un resultado más completo y riguroso que una sola perspectiva.</p>
+<p>Un dueño de un pequeño negocio que está decidiendo si sube el precio de un producto puede armar este consejo y ver cómo se debate el mismo dato desde distintas perspectivas antes de decidir; un profesor puede organizar un debate entre personas que representan distintos enfoques pedagógicos para elegir cuál explica mejor un tema difícil a su clase.</p>
 <div class="mobfig" data-mobfig="2"></div>
-<button class="readbtn" data-read="s2">marcar como leêÂ­do</button>
+<button class="readbtn" data-read="s2">marcar como leído</button>
 </section>
 <section class="step" data-fig="3" data-kind="ferramenta">
-<h2><span class="n">03</span> SêÂ© explêÂ­cito o la IA volverêÂ¡ al camino sencillo</h2>
+<h2><span class="n">03</span> Sé explícito o la IA volverá al camino sencillo</h2>
 <div class="qerr">
-<p class="qk">Error comêÂºn</p>
-<p class="qerr-txt"><b>Pedir "crea un equipo de agentes" y recibir subagentes comunes, sin ningêÂºn debate entre ellos.</b> De forma predeterminada, la IA puede confundir la solicitud con los subagentes paralelos de siempre. EvêÂ­talo siendo explêÂ­cito: pide una funciêÂ³n de equipo de verdad y comprueba si hay una lista de tareas compartida entre ellos, y no solo respuestas paralelas.</p>
+<p class="qk">Error común</p>
+<p class="qerr-txt"><b>Pedir "crea un equipo de agentes" y recibir subagentes comunes, sin ningún debate entre ellos.</b> De forma predeterminada, la IA puede confundir la solicitud con los subagentes paralelos de siempre. Evítalo siendo explícito: pide una función de equipo de verdad y comprueba si hay una lista de tareas compartida entre ellos, y no solo respuestas paralelas.</p>
 </div>
-<p>DespuêÂ©s de un debate o una investigaciêÂ³n larga, puedes pedir "empaqueta esto en una pêÂ¡gina para compartir": la IA genera una pêÂ¡gina bien formateada, alojada en un enlace real (no solo en tu computadora), que se actualiza sola si luego pides cambios, sin tener que enviar un archivo nuevo a quien recibiêÂ³ el enlace.</p>
-<p>Una contadora independiente que pide "arma un equipo para revisar mi propuesta de honorarios" debe fijarse en si el resultado realmente provino de un debate o si solo son respuestas paralelas disfrazadas de equipo; una consultora freelance puede pedir la misma pêÂ¡gina compartible para enviar el resultado de una investigaciêÂ³n a un cliente mediante un enlace directo, sin tener que volver a enviarlo despuêÂ©s de hacer ajustes.</p>
+<p>Después de un debate o una investigación larga, puedes pedir "empaqueta esto en una página para compartir": la IA genera una página bien formateada, alojada en un enlace real (no solo en tu computadora), que se actualiza sola si luego pides cambios, sin tener que enviar un archivo nuevo a quien recibió el enlace.</p>
+<p>Una contadora independiente que pide "arma un equipo para revisar mi propuesta de honorarios" debe fijarse en si el resultado realmente provino de un debate o si solo son respuestas paralelas disfrazadas de equipo; una consultora freelance puede pedir la misma página compartible para enviar el resultado de una investigación a un cliente mediante un enlace directo, sin tener que volver a enviarlo después de hacer ajustes.</p>
 <div class="mobfig" data-mobfig="3"></div>
-<button class="readbtn" data-read="s3">marcar como leêÂ­do</button>
+<button class="readbtn" data-read="s3">marcar como leído</button>
 </section>
 <section class="step" data-fig="4" data-kind="ferramenta">
 <h2><span class="n">04</span> Automatizaciones que funcionan sin la computadora encendida</h2>
-<p>Una <span class="gterm" data-def="Sistema que fica configurado uma vez e roda sozinho, num horêÂ¡rio ou intervalo que vocêÂª escolhe, direto na internet ê¢â¬â sem precisar do seu computador ligado." tabindex="0">rutina</span> es diferente de un recordatorio programado en tu computadora: funciona en internet, en una estructura mantenida por quienes hacen la IA; no necesitas dejar nada encendido. Para configurar una, defines: un nombre; un prompt êÂºnico (la instrucciêÂ³n debe estar completa, porque no habrêÂ¡ nadie para responder preguntas durante la ejecuciêÂ³n); quêÂ© modelo de IA usar; el repositorio del que la rutina obtendrêÂ¡ informaciêÂ³n; las claves de acceso que usarêÂ¡ (pegadas manualmente, ya que por seguridad estas claves normalmente no se transfieren junto con el resto del proyecto); la frecuencia (como mêÂ­nimo, una vez por hora); y el nivel de acceso a internet: solo sitios confiables y verificados, cualquier sitio o una lista especêÂ­fica que têÂº elijas.</p>
-<p>Cada ejecuciêÂ³n se realiza en una mêÂ¡quina temporal que se borra despuêÂ©s, excepto por dos cosas que se guardan: cualquier cambio de cêÂ³digo se convierte en una propuesta de revisiêÂ³n para que la apruebes despuêÂ©s, y el historial de ejecuciones queda guardado. Regla prêÂ¡ctica: si algo solo existe en tu computadora (una sesiêÂ³n guardada en el navegador, por ejemplo) o no estêÂ¡ accesible desde fuera, la rutina simplemente no puede usarlo.</p>
-<p>Un dueêÂ±o de un pequeêÂ±o negocio puede configurar una rutina que envêÂ­e cada maêÂ±ana un recordatorio de los compromisos del dêÂ­a; una coordinadora de RR. HH. puede configurar una que revise a los nuevos candidatos cada semana, sin tener que acordarse de hacerlo manualmente.</p>
+<p>Una <span class="gterm" data-def="Sistema que fica configurado uma vez e roda sozinho, num horário ou intervalo que você escolhe, direto na internet — sem precisar do seu computador ligado." tabindex="0">rutina</span> es diferente de un recordatorio programado en tu computadora: funciona en internet, en una estructura mantenida por quienes hacen la IA; no necesitas dejar nada encendido. Para configurar una, defines: un nombre; un prompt único (la instrucción debe estar completa, porque no habrá nadie para responder preguntas durante la ejecución); qué modelo de IA usar; el repositorio del que la rutina obtendrá información; las claves de acceso que usará (pegadas manualmente, ya que por seguridad estas claves normalmente no se transfieren junto con el resto del proyecto); la frecuencia (como mínimo, una vez por hora); y el nivel de acceso a internet: solo sitios confiables y verificados, cualquier sitio o una lista específica que tú elijas.</p>
+<p>Cada ejecución se realiza en una máquina temporal que se borra después, excepto por dos cosas que se guardan: cualquier cambio de código se convierte en una propuesta de revisión para que la apruebes después, y el historial de ejecuciones queda guardado. Regla práctica: si algo solo existe en tu computadora (una sesión guardada en el navegador, por ejemplo) o no está accesible desde fuera, la rutina simplemente no puede usarlo.</p>
+<p>Un dueño de un pequeño negocio puede configurar una rutina que envíe cada mañana un recordatorio de los compromisos del día; una coordinadora de RR. HH. puede configurar una que revise a los nuevos candidatos cada semana, sin tener que acordarse de hacerlo manualmente.</p>
 <div class="mobfig" data-mobfig="4"></div>
-<button class="readbtn" data-read="s4">marcar como leêÂ­do</button>
+<button class="readbtn" data-read="s4">marcar como leído</button>
 </section>
 <section class="step" data-fig="5" data-kind="ferramenta">
-<h2><span class="n">05</span> Un ejemplo real: informe automêÂ¡tico cada maêÂ±ana</h2>
-<p>Una automatizaciêÂ³n bien diseêÂ±ada sigue la regla de usar siempre la herramienta mêÂ¡s sencilla que resuelve el problema: un informe diario, programado para las 6h, puede diseêÂ±arse como un proceso de pasos fijos ê¢â¬â investigar un tema, escribir un resumen con IA y enviar el mensaje listo ê¢â¬â en vez de dejar que una IA decida todo por su cuenta en cada ejecuciêÂ³n. La medida de seguridad mêÂ¡s importante: fijar en el propio cêÂ³digo el destino del mensaje en un êÂºnico lugar privado especêÂ­fico, nunca un canal pêÂºblico, y probarlo de verdad antes de activar la automatizaciêÂ³n, para no repetir el error de que un mensaje termine en el lugar equivocado.</p>
+<h2><span class="n">05</span> Un ejemplo real: informe automático cada mañana</h2>
+<p>Una automatización bien diseñada sigue la regla de usar siempre la herramienta más sencilla que resuelve el problema: un informe diario, programado para las 6h, puede diseñarse como un proceso de pasos fijos — investigar un tema, escribir un resumen con IA y enviar el mensaje listo — en vez de dejar que una IA decida todo por su cuenta en cada ejecución. La medida de seguridad más importante: fijar en el propio código el destino del mensaje en un único lugar privado específico, nunca un canal público, y probarlo de verdad antes de activar la automatización, para no repetir el error de que un mensaje termine en el lugar equivocado.</p>
 <div class="qsteps">
 <p class="qsk">Paso a paso</p>
 <ol>
-<li><b>Define el prompt</b> ê¢â¬â una instrucciêÂ³n êÂºnica y completa, porque no habrêÂ¡ nadie allêÂ­ para responder preguntas durante la ejecuciêÂ³n.</li>
-<li><b>Indica el repositorio y las claves</b> ê¢â¬â la rutina solo ve lo que estêÂ¡ en el repositorio clonado o pegado en las variables de acceso del entorno en la nube.</li>
-<li><b>Fija el destino</b> ê¢â¬â en el cêÂ³digo de una automatizaciêÂ³n que envêÂ­a mensajes, limita el destino a uno privado y especêÂ­fico; nunca a un canal pêÂºblico.</li>
-<li><b>Elige la frecuencia</b> ê¢â¬â como mêÂ­nimo, una vez por hora, y revisa el panel de ejecuciones despuêÂ©s de ejecutarla por primera vez.</li>
+<li><b>Define el prompt</b> — una instrucción única y completa, porque no habrá nadie allí para responder preguntas durante la ejecución.</li>
+<li><b>Indica el repositorio y las claves</b> — la rutina solo ve lo que está en el repositorio clonado o pegado en las variables de acceso del entorno en la nube.</li>
+<li><b>Fija el destino</b> — en el código de una automatización que envía mensajes, limita el destino a uno privado y específico; nunca a un canal público.</li>
+<li><b>Elige la frecuencia</b> — como mínimo, una vez por hora, y revisa el panel de ejecuciones después de ejecutarla por primera vez.</li>
 </ol>
 </div>
-<p>AsêÂ­, un profesor puede recibir un resumen diario de novedades de su propia êÂ¡rea sin tener que buscarlas; una consultora freelance puede recibir un informe diario con posibles nuevos clientes, listo cuando empieza su jornada laboral.</p>
+<p>Así, un profesor puede recibir un resumen diario de novedades de su propia área sin tener que buscarlas; una consultora freelance puede recibir un informe diario con posibles nuevos clientes, listo cuando empieza su jornada laboral.</p>
 <div class="mobfig" data-mobfig="5"></div>
-<button class="readbtn" data-read="s5">marcar como leêÂ­do</button>
+<button class="readbtn" data-read="s5">marcar como leído</button>
 </section>
 <section class="step" data-fig="6" data-kind="ferramenta">
-<h2><span class="n">06</span> êÂ¿Tocar el timbre o volver a revisar la puerta?</h2>
-<p>Hay una segunda forma de automatizaciêÂ³n que se activa por un evento en vez de por un horario. La diferencia es la misma que hay entre un timbre y revisar la puerta cada 10 minutos: un <span class="gterm" data-def="Aviso automêÂ¡tico que um sistema manda pro outro sêÂ³ quando algo realmente acontece ê¢â¬â diferente de ficar checando de tempos em tempos se algo mudou." tabindex="0">aviso automêÂ¡tico entre sistemas</span> se activa solo cuando algo sucede de verdad; por ejemplo, cuando alguien completa un formulario, en lugar de estar verificando en bucle. Un ejemplo real: un formulario de contacto sencillo activa, en el momento en que se envêÂ­a, una notificaciêÂ³n ya preparada para ti. Un punto importante: esta automatizaciêÂ³n especêÂ­fica no usa IA a propêÂ³sito; es solo una plantilla que completa espacios en blanco, porque agregar IA ahêÂ­ solo aêÂ±adirêÂ­a costo y riesgo (como "corregir" un error tipogrêÂ¡fico de la persona) sin aportar ningêÂºn beneficio real.</p>
-<p>Como extra, hay un comando que expone una sesiêÂ³n activa a la aplicaciêÂ³n mêÂ³vil de la misma cuenta. Es êÂºtil para seguir el trabajo o incluso enviar nuevas instrucciones a distancia cuando tienes que salir de casa, pero quieres que el trabajo siga avanzando.</p>
-<p>El dueêÂ±o de un pequeêÂ±o negocio con un formulario de contacto en su sitio web se beneficia del aviso automêÂ¡tico (sin IA, mêÂ¡s barato y confiable); una contadora independiente que sale a visitar clientes puede usar el acceso desde el celular para supervisar una automatizaciêÂ³n sin tener que volver a la computadora.</p>
+<h2><span class="n">06</span> ¿Tocar el timbre o volver a revisar la puerta?</h2>
+<p>Hay una segunda forma de automatización que se activa por un evento en vez de por un horario. La diferencia es la misma que hay entre un timbre y revisar la puerta cada 10 minutos: un <span class="gterm" data-def="Aviso automático que um sistema manda pro outro só quando algo realmente acontece — diferente de ficar checando de tempos em tempos se algo mudou." tabindex="0">aviso automático entre sistemas</span> se activa solo cuando algo sucede de verdad; por ejemplo, cuando alguien completa un formulario, en lugar de estar verificando en bucle. Un ejemplo real: un formulario de contacto sencillo activa, en el momento en que se envía, una notificación ya preparada para ti. Un punto importante: esta automatización específica no usa IA a propósito; es solo una plantilla que completa espacios en blanco, porque agregar IA ahí solo añadiría costo y riesgo (como "corregir" un error tipográfico de la persona) sin aportar ningún beneficio real.</p>
+<p>Como extra, hay un comando que expone una sesión activa a la aplicación móvil de la misma cuenta. Es útil para seguir el trabajo o incluso enviar nuevas instrucciones a distancia cuando tienes que salir de casa, pero quieres que el trabajo siga avanzando.</p>
+<p>El dueño de un pequeño negocio con un formulario de contacto en su sitio web se beneficia del aviso automático (sin IA, más barato y confiable); una contadora independiente que sale a visitar clientes puede usar el acceso desde el celular para supervisar una automatización sin tener que volver a la computadora.</p>
 <div class="mobfig" data-mobfig="6"></div>
-<button class="readbtn" data-read="s6">marcar como leêÂ­do</button>
+<button class="readbtn" data-read="s6">marcar como leído</button>
 </section>
 <section class="practice" data-mode="tarefa" data-practice="p1">
 <p class="pk">Practica ahora <span class="pcount">0/2 completados</span></p>
-<h3 class="ph">Decide: êÂ¿equipo o delegaciêÂ³n? êÂ¿Agenda o evento?</h3>
+<h3 class="ph">Decide: ¿equipo o delegación? ¿Agenda o evento?</h3>
 <p class="pgoal">Meta: tomar una tarea repetitiva tuya y decidir, por escrito, estas dos cosas. ~10 min.</p>
-<p class="psafe">Nada de esto activa una automatizaciêÂ³n real: es solo un ejercicio de decisiêÂ³n en papel, sin tocar ninguna herramienta real. êÂ¿No te gustêÂ³ la respuesta? TêÂ¡chala y vuelve a escribirla.</p>
-<p>A continuaciêÂ³n tienes un modelo listo, como una receta con espacios en blanco. Solo tienes que completar lo que estêÂ¡ marcado entre <b>&lt; &gt;</b>.</p>
+<p class="psafe">Nada de esto activa una automatización real: es solo un ejercicio de decisión en papel, sin tocar ninguna herramienta real. ¿No te gustó la respuesta? Táchala y vuelve a escribirla.</p>
+<p>A continuación tienes un modelo listo, como una receta con espacios en blanco. Solo tienes que completar lo que está marcado entre <b>&lt; &gt;</b>.</p>
 <div class="pcodewrap"><button class="pcopy" type="button">copiar</button><pre class="pcode">Tarefa que se repete no meu trabalho: &lt;descreva&gt;
 
-Pergunta 1 ê¢â¬â time ou delegaêÂ§êÂ£o?
-Essa tarefa precisa de vêÂ¡rias perspectivas debatendo antes de decidir,
-ou sêÂ³ precisa que pedaêÂ§os dela sejam feitos em paralelo, sem conversa entre si?
-Resposta: &lt;time / delegaêÂ§êÂ£o&gt;
+Pergunta 1 — time ou delegação?
+Essa tarefa precisa de várias perspectivas debatendo antes de decidir,
+ou só precisa que pedaços dela sejam feitos em paralelo, sem conversa entre si?
+Resposta: &lt;time / delegação&gt;
 
-Pergunta 2 ê¢â¬â agenda ou evento?
-Essa tarefa deveria rodar sempre no mesmo horêÂ¡rio (ex.: toda manhêÂ£),
-ou sêÂ³ quando algo especêÂ­fico acontece (ex.: alguêÂ©m preenche um formulêÂ¡rio)?
+Pergunta 2 — agenda ou evento?
+Essa tarefa deveria rodar sempre no mesmo horário (ex.: toda manhã),
+ou só quando algo específico acontece (ex.: alguém preenche um formulário)?
 Resposta: &lt;agenda / evento&gt;</pre></div>
 <ol class="psteps">
 <li><label><input data-ptask="1" type="checkbox"/> Elige una tarea real tuya que se repite cada semana y responde las dos preguntas del modelo.</label></li>
-<li><label><input data-ptask="2" type="checkbox"/> Vuelve a leer tu respuesta y comprueba si de verdad coincide con lo que harêÂ­as, sin exagerar la complejidad.</label></li>
+<li><label><input data-ptask="2" type="checkbox"/> Vuelve a leer tu respuesta y comprueba si de verdad coincide con lo que harías, sin exagerar la complejidad.</label></li>
 </ol>
 <p class="pdone">Acabas de aplicar, en una tarea real tuya, la misma pregunta que evita perder tiempo y tokens intentando que la herramienta equivocada se comporte como la adecuada.</p>
 </section>
 </div>
 <aside class="rail"><div class="railsticky">
 <div class="figstage">
-<div class="fig on" data-cap="&lt;b&gt;Fig.&lt;/b&gt; sub-agentes reportam sêÂ³ pra sessêÂ£o principal; agent team divide uma lista de tarefas compartilhada" data-fig="1"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<div class="fig on" data-cap="&lt;b&gt;Fig.&lt;/b&gt; sub-agentes reportam só pra sessão principal; agent team divide uma lista de tarefas compartilhada" data-fig="1"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <circle cx="45" cy="40" r="14" stroke="var(--ink-soft)" stroke-width="2"></circle>
 <line stroke="var(--line2)" stroke-width="1.5" x1="45" x2="30" y1="54" y2="90"></line>
 <line stroke="var(--line2)" stroke-width="1.5" x1="45" x2="45" y1="54" y2="90"></line>
@@ -159,7 +131,7 @@ Resposta: &lt;agenda / evento&gt;</pre></div>
 <circle cx="60" cy="150" r="10" stroke="var(--accent)" stroke-width="2"></circle>
 <circle cx="160" cy="150" r="10" stroke="var(--accent)" stroke-width="2"></circle>
 </svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; personas diferentes atacando o mesmo relatêÂ³rio ê¢â¬â pesquisa mais completa que uma perspectiva sêÂ³" data-fig="2"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; personas diferentes atacando o mesmo relatório — pesquisa mais completa que uma perspectiva só" data-fig="2"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <rect height="40" rx="5" stroke="var(--ink-soft)" stroke-width="2" width="50" x="85" y="80"></rect>
 <circle cx="50" cy="40" r="12" stroke="var(--accent)" stroke-width="2"></circle>
 <circle cx="170" cy="40" r="12" stroke="var(--accent)" stroke-width="2"></circle>
@@ -170,17 +142,17 @@ Resposta: &lt;agenda / evento&gt;</pre></div>
 <line stroke="var(--line2)" stroke-width="1.2" x1="58" x2="92" y1="150" y2="115"></line>
 <line stroke="var(--line2)" stroke-width="1.2" x1="162" x2="128" y1="150" y2="115"></line>
 </svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; o mesmo pedido pode virar 2 coisas diferentes ê¢â¬â o padrêÂ£o erra pro lado mais simples" data-fig="3"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; o mesmo pedido pode virar 2 coisas diferentes — o padrão erra pro lado mais simples" data-fig="3"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <rect height="30" rx="6" stroke="var(--line2)" stroke-width="2" width="60" x="15" y="85"></rect>
-<text fill="var(--muted)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="45" y="104">êÂ«crea un equipoêÂ»</text>
+<text fill="var(--muted)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="45" y="104">«crea un equipo»</text>
 <path d="M78 92 L140 55" stroke="var(--warm)" stroke-width="2"></path>
 <path d="M131 52 L141 55 L138 65" stroke="var(--warm)" stroke-width="2"></path>
-<text fill="var(--warm)" font-family="var(--mono)" font-size="7.5" x="140" y="45">estêÂ¡ndar: subagentes</text>
+<text fill="var(--warm)" font-family="var(--mono)" font-size="7.5" x="140" y="45">estándar: subagentes</text>
 <path d="M78 108 L140 145" stroke="var(--accent)" stroke-width="2.5"></path>
 <path d="M131 148 L141 145 L138 135" stroke="var(--accent)" stroke-width="2.5"></path>
-<text fill="var(--accent)" font-family="var(--mono)" font-size="7.5" x="140" y="163">explêÂ­cito: team_create</text>
+<text fill="var(--accent)" font-family="var(--mono)" font-size="7.5" x="140" y="163">explícito: team_create</text>
 </svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; uma rotina precisa de 5 peêÂ§as pra rodar sozinha na nuvem" data-fig="4"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; uma rotina precisa de 5 peças pra rodar sozinha na nuvem" data-fig="4"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <circle cx="110" cy="100" r="34" stroke="var(--accent)" stroke-width="2.5"></circle>
 <text fill="var(--accent)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="110" y="104">rutina</text>
 <text fill="var(--muted)" font-family="var(--mono)" font-size="8" x="45" y="35">prompt</text>
@@ -194,7 +166,7 @@ Resposta: &lt;agenda / evento&gt;</pre></div>
 <line stroke="var(--line2)" stroke-width="1.2" x1="168" x2="142" y1="110" y2="105"></line>
 <line stroke="var(--line2)" stroke-width="1.2" x1="105" x2="108" y1="170" y2="132"></line>
 </svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; pesquisar ê¢â â resumir ê¢â â enviar, travado num êÂºnico destino privado" data-fig="5"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; pesquisar → resumir → enviar, travado num único destino privado" data-fig="5"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <rect height="30" rx="6" stroke="var(--ink-soft)" stroke-width="2" width="50" x="10" y="85"></rect>
 <text fill="var(--muted)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="35" y="104">investigar</text>
 <path d="M63 100 L83 100" stroke="var(--line2)" stroke-width="2"></path>
@@ -209,58 +181,58 @@ Resposta: &lt;agenda / evento&gt;</pre></div>
 <path d="M178 130 L178 122 A8 8 0 0 1 194 122 L194 130" fill="none" stroke="var(--warm)" stroke-width="2"></path>
 <line stroke="var(--line2)" stroke-dasharray="3 3" stroke-width="1.2" x1="186" x2="186" y1="115" y2="130"></line>
 </svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; aviso automêÂ¡tico dispara na hora certa; agenda fica checando de tempos em tempos" data-fig="6"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; aviso automático dispara na hora certa; agenda fica checando de tempos em tempos" data-fig="6"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <circle cx="55" cy="90" r="30" stroke="var(--ink-soft)" stroke-width="2.5"></circle>
 <path d="M55 75 L55 90 L67 98" stroke="var(--ink-soft)" stroke-linecap="round" stroke-width="2.5"></path>
 <text fill="var(--muted)" font-family="var(--mono)" font-size="9" text-anchor="middle" x="55" y="140">agenda</text>
 <path d="M150 60 Q150 45 165 45 Q180 45 180 60 Q180 75 165 90 L165 100" fill="none" stroke="var(--accent)" stroke-width="2.5"></path>
 <circle cx="165" cy="112" fill="var(--accent)" r="4"></circle>
-<text fill="var(--accent)" font-family="var(--mono)" font-size="9" text-anchor="middle" x="165" y="140">aviso automêÂ¡tico</text>
+<text fill="var(--accent)" font-family="var(--mono)" font-size="9" text-anchor="middle" x="165" y="140">aviso automático</text>
 </svg></div>
 </div>
 <p class="railcap"></p>
 <div class="steps-ind"></div>
-<p class="sidenote">Un agent team cuesta muchos mêÂ¡s tokens que los subagentes comunes: êÂºsalo cuando el debate entre perspectivas realmente justifique el costo.</p>
+<p class="sidenote">Un agent team cuesta muchos más tokens que los subagentes comunes: úsalo cuando el debate entre perspectivas realmente justifique el costo.</p>
 </div></aside>
 </div>
 <div class="fecho-wrap">
 <div class="recap-autor">
 <p class="rak">Resumen</p>
 <ul>
-<li>Los subagentes delegan e informan solo a la sesiêÂ³n principal; un verdadero equipo de agentes comparte una lista de tareas y conversa entre sêÂ­. Consume muchos mêÂ¡s tokens, asêÂ­ que êÂºsalo con moderaciêÂ³n.</li>
-<li>Las rutinas se ejecutan en la nube sin que la computadora estêÂ© encendida, pero solo ven lo que estêÂ¡ en el repositorio o es accesible desde fuera: nada de lo que estêÂ© êÂºnicamente en tu computadora.</li>
-<li>No toda automatizaciêÂ³n necesita IA: cuando la tarea siempre es igual, un flujo fijo (agenda o evento, sin IA de por medio) es mêÂ¡s barato y confiable.</li>
+<li>Los subagentes delegan e informan solo a la sesión principal; un verdadero equipo de agentes comparte una lista de tareas y conversa entre sí. Consume muchos más tokens, así que úsalo con moderación.</li>
+<li>Las rutinas se ejecutan en la nube sin que la computadora esté encendida, pero solo ven lo que está en el repositorio o es accesible desde fuera: nada de lo que esté únicamente en tu computadora.</li>
+<li>No toda automatización necesita IA: cuando la tarea siempre es igual, un flujo fijo (agenda o evento, sin IA de por medio) es más barato y confiable.</li>
 </ul>
 </div>
 <div class="next-action">
-<p class="nak">Tu prêÂ³ximo paso</p>
+<p class="nak">Tu próximo paso</p>
 <p class="na-win">Acabas de aplicar, en una tarea real tuya, la diferencia entre delegar y formar un equipo, y entre programar y reaccionar ante un evento.</p>
-<p class="na-action">En los prêÂ³ximos 15 minutos, en tu trabajo de verdad: elige la automatizaciêÂ³n mêÂ¡s obvia que todavêÂ­a haces manualmente cada semana y decide si requiere un horario o un evento.</p>
-<p class="na-hook">En el prêÂ³ximo y êÂºltimo mêÂ³dulo, aprenderêÂ¡s a mantener ligeras y econêÂ³micas tus conversaciones con la IA, y terminarêÂ¡s el curso con un plan prêÂ¡ctico para los prêÂ³ximos pasos.</p>
+<p class="na-action">En los próximos 15 minutos, en tu trabajo de verdad: elige la automatización más obvia que todavía haces manualmente cada semana y decide si requiere un horario o un evento.</p>
+<p class="na-hook">En el próximo y último módulo, aprenderás a mantener ligeras y económicas tus conversaciones con la IA, y terminarás el curso con un plan práctico para los próximos pasos.</p>
 </div>
 </div>
-<nav class="lnav"><a href="#trilha">ê¢â Â recorrido</a><a href="#trilha">concluir ê¢Åâ ê¢â â</a></nav>
-<footer>MêÂ³dulo 9 êÂ· ARCKHÉ AI</footer>
+<nav class="lnav"><a href="#trilha">← recorrido</a><a href="#trilha">concluir ✓ →</a></nav>
+<footer>Módulo 9 · ARCKHÉ AI.CLUB PRO</footer>
 <script id="cards-9" type="application/json">
 [
-  {"front":"VocêÂª pediu 'cria um time de agentes' e recebeu 3 respostas paralelas que nêÂ£o conversam entre si. O que provavelmente aconteceu?","back":"A IA caiu no padrêÂ£o de sub-agentes comuns em vez de montar um agent team de verdade ê¢â¬â êÂ© preciso pedir explicitamente a funêÂ§êÂ£o de time (nêÂ£o sub-agentes paralelos) e observar se existe uma lista de tarefas compartilhada."},
-  {"front":"Uma automaêÂ§êÂ£o sua deveria rodar toda segunda-feira êÂ s 6h, sempre. Ela pede aviso automêÂ¡tico por evento ou agenda?","back":"Agenda (horêÂ¡rio fixo) ê¢â¬â evento previsêÂ­vel nêÂ£o precisa esperar um gatilho externo, sêÂ³ um horêÂ¡rio certo."},
-  {"front":"Um formulêÂ¡rio de contato do seu site deveria notificar vocêÂª assim que alguêÂ©m preenche. Isso pede evento ou agenda?","back":"Evento (aviso automêÂ¡tico) ê¢â¬â sêÂ³ dispara quando algo acontece de fato, em vez de ficar checando de tempos em tempos."},
-  {"front":"Por que uma automaêÂ§êÂ£o simples de notificaêÂ§êÂ£o (formulêÂ¡rio ê¢â â aviso) nêÂ£o precisa de IA generativa no meio?","back":"Porque êÂ© sêÂ³ um modelo preenchendo espaêÂ§os em branco ê¢â¬â IA ali sêÂ³ adicionaria custo e risco (como 'corrigir' um erro de digitaêÂ§êÂ£o) sem ganho real. Use sempre a soluêÂ§êÂ£o mais simples que resolve."}
+  {"front":"Você pediu 'cria um time de agentes' e recebeu 3 respostas paralelas que não conversam entre si. O que provavelmente aconteceu?","back":"A IA caiu no padrão de sub-agentes comuns em vez de montar um agent team de verdade — é preciso pedir explicitamente a função de time (não sub-agentes paralelos) e observar se existe uma lista de tarefas compartilhada."},
+  {"front":"Uma automação sua deveria rodar toda segunda-feira às 6h, sempre. Ela pede aviso automático por evento ou agenda?","back":"Agenda (horário fixo) — evento previsível não precisa esperar um gatilho externo, só um horário certo."},
+  {"front":"Um formulário de contato do seu site deveria notificar você assim que alguém preenche. Isso pede evento ou agenda?","back":"Evento (aviso automático) — só dispara quando algo acontece de fato, em vez de ficar checando de tempos em tempos."},
+  {"front":"Por que uma automação simples de notificação (formulário → aviso) não precisa de IA generativa no meio?","back":"Porque é só um modelo preenchendo espaços em branco — IA ali só adicionaria custo e risco (como 'corrigir' um erro de digitação) sem ganho real. Use sempre a solução mais simples que resolve."}
 ]
 </script>
 <!-- COMPLETUDE aula-9 | tipo=FERRAMENTA | steps=6
   [OK] promise            .promise no cold-open (1)
-  [OK] why                .why apêÂ³s a promessa (1)
+  [OK] why                .why após a promessa (1)
   [OK] tempo              data-tempo no view + render no cold-open (1)
   [OK] exemplo-profissao  exemplo aplicado em 100% dos steps (6/6)
   [OK] apoio-visual       figura conceitual legendada em 100% dos steps (6/6)
   [OK] practice           .practice[data-mode] (exatamente 1)
-  [OK] psafe              .psafe dentro da prêÂ¡tica (1)
+  [OK] psafe              .psafe dentro da prática (1)
   [OK] pgoal-tempo        .pgoal com tempo declarado (1)
   [OK] recap-autor        .recap-autor no fecho (1)
   [OK] next-action        .next-action no fecho (1)
   [OK] cards              <script id="cards-9"> presente (1)
-  [OK] anti-duplicacao    nenhum cartêÂ£o repete ê¢â°Â¥6 palavras seguidas do recap; cartêÂµes sêÂ£o pergunta/decisêÂ£o/contraste/diagnêÂ³stico/aplicaêÂ§êÂ£o, nunca afirmaêÂ§êÂ£o
-  [N/A] teste-se-FUND     tipo=FERRAMENTA: item nêÂ£o se aplica (sem teste-se nesta aula)
+  [OK] anti-duplicacao    nenhum cartão repete ≥6 palavras seguidas do recap; cartões são pergunta/decisão/contraste/diagnóstico/aplicação, nunca afirmação
+  [N/A] teste-se-FUND     tipo=FERRAMENTA: item não se aplica (sem teste-se nesta aula)
 -->

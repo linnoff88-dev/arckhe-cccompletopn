@@ -1,38 +1,10 @@
-<style>
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-</style>
 <header class="hero"><div class="hero-inner">
 <div>
-<p class="kicker">Claude Code para Personas Normales êÂ· MêÂ³dulo 10</p>
-<h1>La êÂºltima pieza:<br/><em>mantener todo ligero</em></h1>
-<p class="promise">Al final de este mêÂ³dulo podrêÂ¡s explicar por quêÂ© una conversaciêÂ³n larga con IA se vuelve cara sin que te des cuenta, descubrir en la prêÂ¡ctica adêÂ³nde van tus tokens y adoptar el primer hêÂ¡bito para reducir ese gasto, ademêÂ¡s de terminar este curso con un plan concreto para lo que sigue, sin necesitar nada mêÂ¡s de lo que ya tienes hoy.</p>
-<p class="why">Ya notaste que la sesiêÂ³n de IA se vuelve mêÂ¡s lenta, mêÂ¡s cara o da respuestas peores despuêÂ©s de mucha conversaciêÂ³n, y no sabêÂ­as muy bien por quêÂ©. No es una impresiêÂ³n tuya: cada mensaje nuevo vuelve a cargar toda la conversaciêÂ³n desde el principio, y eso tiene un costo real, tanto en dinero como en la calidad de la respuesta.</p>
-<p class="cue"><span class="arw">ê¢â â</span> rol para estudiar</p>
+<p class="kicker">Claude Code para Personas Normales · Módulo 10</p>
+<h1>La última pieza:<br/><em>mantener todo ligero</em></h1>
+<p class="promise">Al final de este módulo podrás explicar por qué una conversación larga con IA se vuelve cara sin que te des cuenta, descubrir en la práctica adónde van tus tokens y adoptar el primer hábito para reducir ese gasto, además de terminar este curso con un plan concreto para lo que sigue, sin necesitar nada más de lo que ya tienes hoy.</p>
+<p class="why">Ya notaste que la sesión de IA se vuelve más lenta, más cara o da respuestas peores después de mucha conversación, y no sabías muy bien por qué. No es una impresión tuya: cada mensaje nuevo vuelve a cargar toda la conversación desde el principio, y eso tiene un costo real, tanto en dinero como en la calidad de la respuesta.</p>
+<p class="cue"><span class="arw">↓</span> rol para estudiar</p>
 </div>
 <div class="herofig"><svg aria-hidden="true" fill="none" viewbox="0 0 300 240">
 <rect height="18" rx="3" stroke="var(--ink-soft)" stroke-width="2" width="18" x="20" y="170"></rect>
@@ -48,83 +20,83 @@
 <div class="layout">
 <div class="col">
 <section class="step" data-fig="1" data-kind="fundamento">
-<h2><span class="n">01</span> Por quêÂ© la conversaciêÂ³n se vuelve costosa sin que te des cuenta</h2>
-<p>Cada vez que envêÂ­as un mensaje, la IA vuelve a leer toda la conversaciêÂ³n desde el principio: el costo no se suma, se multiplica. Un primer mensaje puede costar una pequeêÂ±a cantidad de tokens (la unidad que mide cuêÂ¡nto êÂ«leeêÂ» y êÂ«escribeêÂ» una IA); el mensaje nêÂºmero treinta de la misma conversaciêÂ³n puede costar treinta veces mêÂ¡s, porque vuelve a leer todo lo anterior. Un desarrollador midiêÂ³ una sesiêÂ³n de mêÂ¡s de 100 mensajes y descubriêÂ³ que el 98,5% de todo el costo correspondêÂ­a solo a releer el historial antiguo, no a procesar informaciêÂ³n nueva.</p>
-<p>TambiêÂ©n hay un costo invisible: con cada mensaje, los archivos de instrucciones, las herramientas conectadas y las reglas del sistema se vuelven a cargar en segundo plano, incluso con un simple êÂ«holaêÂ». AdemêÂ¡s del dinero, las sesiones muy largas empeoran la calidad de las respuestas: la IA tiende a prestar mêÂ¡s atenciêÂ³n al principio y al final de la conversaciêÂ³n, y a êÂ«olvidarêÂ» un poco lo que quedêÂ³ en medio.</p>
+<h2><span class="n">01</span> Por qué la conversación se vuelve costosa sin que te des cuenta</h2>
+<p>Cada vez que envías un mensaje, la IA vuelve a leer toda la conversación desde el principio: el costo no se suma, se multiplica. Un primer mensaje puede costar una pequeña cantidad de tokens (la unidad que mide cuánto «lee» y «escribe» una IA); el mensaje número treinta de la misma conversación puede costar treinta veces más, porque vuelve a leer todo lo anterior. Un desarrollador midió una sesión de más de 100 mensajes y descubrió que el 98,5% de todo el costo correspondía solo a releer el historial antiguo, no a procesar información nueva.</p>
+<p>También hay un costo invisible: con cada mensaje, los archivos de instrucciones, las herramientas conectadas y las reglas del sistema se vuelven a cargar en segundo plano, incluso con un simple «hola». Además del dinero, las sesiones muy largas empeoran la calidad de las respuestas: la IA tiende a prestar más atención al principio y al final de la conversación, y a «olvidar» un poco lo que quedó en medio.</p>
 <div class="qbefore-after">
-<div class="qba-col qba-before"><p class="qba-lbl">Antes</p><p class="qba-txt">EnvêÂ­as 30 mensajes sueltos en una sesiêÂ³n, sin limpiarla nunca: cada mensaje nuevo vuelve a leer todo desde el primero y, alrededor del trigêÂ©simo, ya cuesta decenas de veces mêÂ¡s que el primero.</p></div>
-<div class="qba-col qba-depois"><p class="qba-lbl">DespuêÂ©s</p><p class="qba-txt">Limpias la conversaciêÂ³n cada vez que cambias de tema, juntas las solicitudes en un solo mensaje y revisas de vez en cuando adêÂ³nde van los tokens.</p></div>
-<p class="qba-saldo"><b>Saldo:</b> la misma cantidad de trabajo, por una fracciêÂ³n del costo y con respuestas mêÂ¡s precisas, porque la sesiêÂ³n nunca se vuelve demasiado pesada.</p>
+<div class="qba-col qba-before"><p class="qba-lbl">Antes</p><p class="qba-txt">Envías 30 mensajes sueltos en una sesión, sin limpiarla nunca: cada mensaje nuevo vuelve a leer todo desde el primero y, alrededor del trigésimo, ya cuesta decenas de veces más que el primero.</p></div>
+<div class="qba-col qba-depois"><p class="qba-lbl">Después</p><p class="qba-txt">Limpias la conversación cada vez que cambias de tema, juntas las solicitudes en un solo mensaje y revisas de vez en cuando adónde van los tokens.</p></div>
+<p class="qba-saldo"><b>Saldo:</b> la misma cantidad de trabajo, por una fracción del costo y con respuestas más precisas, porque la sesión nunca se vuelve demasiado pesada.</p>
 </div>
-<p>Una consultora freelance que nota respuestas mêÂ¡s genêÂ©ricas despuêÂ©s de una hora de conversaciêÂ³n no se lo estêÂ¡ imaginando: es el efecto de una sesiêÂ³n pesada. Un profesor que se sorprendiêÂ³ por una cuenta mêÂ¡s alta un mes descubriêÂ³ despuêÂ©s que habêÂ­a dejado una sola conversaciêÂ³n abierta durante semanas, sin limpiarla nunca.</p>
+<p>Una consultora freelance que nota respuestas más genéricas después de una hora de conversación no se lo está imaginando: es el efecto de una sesión pesada. Un profesor que se sorprendió por una cuenta más alta un mes descubrió después que había dejado una sola conversación abierta durante semanas, sin limpiarla nunca.</p>
 <div class="mobfig" data-mobfig="1"></div>
-<button class="readbtn" data-read="s1">marcar como leêÂ­do</button>
+<button class="readbtn" data-read="s1">marcar como leído</button>
 </section>
 <section class="step" data-fig="2" data-kind="ferramenta">
-<h2><span class="n">02</span> Los hêÂ¡bitos bêÂ¡sicos ê¢â¬âpara todos</h2>
-<p>Un puêÂ±ado de hêÂ¡bitos sencillos ya resuelve buena parte del desperdicio. Limpiar la conversaciêÂ³n cada vez que cambia el tema, en vez de cargar un tema nuevo sobre el anterior. Desactivar las herramientas conectadas que no estêÂ¡s usando: cada una carga sus propias instrucciones en cada mensaje, y algunas consumen por sêÂ­ solas miles de tokens por mensaje. Reunir las solicitudes en un solo mensaje en vez de enviar tres por separado (y, si algo saliêÂ³ mal, editar el mensaje original cuesta menos que enviar una correcciêÂ³n nueva encima). Usar el modo de planificaciêÂ³n antes de cualquier tarea real, para que la IA trace el enfoque y haga preguntas antes de gastar tokens en una direcciêÂ³n equivocada. Y hay dos comandos que muestran exactamente lo que normalmente queda oculto: uno muestra adêÂ³nde van los tokens (historial, herramientas conectadas, archivos cargados); el otro muestra el gasto estimado de la sesiêÂ³n.</p>
-<p>Un dueêÂ±o de un pequeêÂ±o negocio que envêÂ­a tres solicitudes separadas en una maêÂ±ana ajetreada paga el costo de tres lecturas completas: reunirlas en un solo mensaje ya supone un ahorro real; una coordinadora de RR. HH. que desactiva una herramienta conectada que ya no usa esa semana nota la diferencia directamente en el costo de esa sesiêÂ³n.</p>
+<h2><span class="n">02</span> Los hábitos básicos —para todos</h2>
+<p>Un puñado de hábitos sencillos ya resuelve buena parte del desperdicio. Limpiar la conversación cada vez que cambia el tema, en vez de cargar un tema nuevo sobre el anterior. Desactivar las herramientas conectadas que no estás usando: cada una carga sus propias instrucciones en cada mensaje, y algunas consumen por sí solas miles de tokens por mensaje. Reunir las solicitudes en un solo mensaje en vez de enviar tres por separado (y, si algo salió mal, editar el mensaje original cuesta menos que enviar una corrección nueva encima). Usar el modo de planificación antes de cualquier tarea real, para que la IA trace el enfoque y haga preguntas antes de gastar tokens en una dirección equivocada. Y hay dos comandos que muestran exactamente lo que normalmente queda oculto: uno muestra adónde van los tokens (historial, herramientas conectadas, archivos cargados); el otro muestra el gasto estimado de la sesión.</p>
+<p>Un dueño de un pequeño negocio que envía tres solicitudes separadas en una mañana ajetreada paga el costo de tres lecturas completas: reunirlas en un solo mensaje ya supone un ahorro real; una coordinadora de RR. HH. que desactiva una herramienta conectada que ya no usa esa semana nota la diferencia directamente en el costo de esa sesión.</p>
 <div class="mobfig" data-mobfig="2"></div>
-<button class="readbtn" data-read="s2">marcar como leêÂ­do</button>
+<button class="readbtn" data-read="s2">marcar como leído</button>
 </section>
 <section class="step" data-fig="3" data-kind="ferramenta">
-<h2><span class="n">03</span> HêÂ¡bitos de quienes ya la usan cada semana</h2>
-<p>Hay un archivo especial, llamado <span class="gterm" data-def="Arquivo especial que funciona como a constituiêÂ§êÂ£o do seu projeto ê¢â¬â as regras e informaêÂ§êÂµes fixas que a IA relêÂª no inêÂ­cio de toda conversa nova." tabindex="0">CLAUDE.md</span>, que guarda las reglas fijas de tu proyecto y se vuelve a leer en cada mensaje, incluso en un simple êÂ«holaêÂ». Por eso conviene mantenerlo conciso y tratarlo como un êÂ­ndice que apunta a dêÂ³nde estêÂ¡ la demêÂ¡s informaciêÂ³n, no como una enciclopedia que intenta guardarlo todo. Otro hêÂ¡bito êÂºtil es seêÂ±alar con precisiêÂ³n un documento especêÂ­fico, en vez de pedirle a la IA que êÂ«busque en todoêÂ». TambiêÂ©n conviene limpiar o resumir la conversaciêÂ³n cuando la ventana llegue a cerca del 60 % de uso, sin esperar al lêÂ­mite mêÂ¡ximo. Y ten cuidado con las pausas largas, porque el descuento por reutilizaciêÂ³n (explicado en el siguiente paso) vence despuêÂ©s de un tiempo sin actividad.</p>
+<h2><span class="n">03</span> Hábitos de quienes ya la usan cada semana</h2>
+<p>Hay un archivo especial, llamado <span class="gterm" data-def="Arquivo especial que funciona como a constituição do seu projeto — as regras e informações fixas que a IA relê no início de toda conversa nova." tabindex="0">CLAUDE.md</span>, que guarda las reglas fijas de tu proyecto y se vuelve a leer en cada mensaje, incluso en un simple «hola». Por eso conviene mantenerlo conciso y tratarlo como un índice que apunta a dónde está la demás información, no como una enciclopedia que intenta guardarlo todo. Otro hábito útil es señalar con precisión un documento específico, en vez de pedirle a la IA que «busque en todo». También conviene limpiar o resumir la conversación cuando la ventana llegue a cerca del 60 % de uso, sin esperar al límite máximo. Y ten cuidado con las pausas largas, porque el descuento por reutilización (explicado en el siguiente paso) vence después de un tiempo sin actividad.</p>
 <div class="qsteps">
 <p class="qsk">Paso a paso</p>
 <ol>
-<li><b>Revisa</b> ê¢â¬â abre tu CLAUDE.md de vez en cuando y comprueba que siga siendo conciso.</li>
-<li><b>Indica, no copies</b> ê¢â¬â reemplaza los bloques largos por una lêÂ­nea corta que indique dêÂ³nde estêÂ¡ la informaciêÂ³n completa.</li>
-<li><b>Resume pronto</b> ê¢â¬â en cuanto notes que la sesiêÂ³n supera el 60% de uso, sin esperar el aviso automêÂ¡tico del lêÂ­mite.</li>
+<li><b>Revisa</b> — abre tu CLAUDE.md de vez en cuando y comprueba que siga siendo conciso.</li>
+<li><b>Indica, no copies</b> — reemplaza los bloques largos por una línea corta que indique dónde está la información completa.</li>
+<li><b>Resume pronto</b> — en cuanto notes que la sesión supera el 60% de uso, sin esperar el aviso automático del límite.</li>
 </ol>
 </div>
-<p>Un profesor que mantiene un êÂ«cuaderno de instruccionesêÂ» conciso para la IA, en vez de pegar todo el material del curso cada vez, nota la diferencia en la velocidad y el costo de las respuestas; una contadora independiente que procura no dejar nunca una sesiêÂ³n pausada durante mucho tiempo evita volver a procesarlo todo desde cero en el siguiente mensaje.</p>
+<p>Un profesor que mantiene un «cuaderno de instrucciones» conciso para la IA, en vez de pegar todo el material del curso cada vez, nota la diferencia en la velocidad y el costo de las respuestas; una contadora independiente que procura no dejar nunca una sesión pausada durante mucho tiempo evita volver a procesarlo todo desde cero en el siguiente mensaje.</p>
 <div class="mobfig" data-mobfig="3"></div>
-<button class="readbtn" data-read="s3">marcar como leêÂ­do</button>
+<button class="readbtn" data-read="s3">marcar como leído</button>
 </section>
 <section class="step" data-fig="4" data-kind="ferramenta">
-<h2><span class="n">04</span> CêÂ³mo elegir la herramienta adecuada para cada tarea</h2>
-<p>No todas las tareas necesitan el modelo de IA mêÂ¡s caro y potente. Un modelo mêÂ¡s rêÂ¡pido y barato resuelve bien las tareas simples y repetitivas; el modelo estêÂ¡ndar se encarga del trabajo diario; y el modelo mêÂ¡s caro, lento y profundo vale la pena reservarlo solo para la planificaciêÂ³n importante, de preferencia menos de una quinta parte de tu uso total. Los subagentes cuestan muchos mêÂ¡s tokens que una sesiêÂ³n normal, porque cada uno empieza desde cero con el contexto completo; aun asêÂ­, valen la pena para tareas puntuales y paralelas, sobre todo con un modelo mêÂ¡s barato.</p>
-<p>TambiêÂ©n conviene entender que el consumo aumenta mêÂ¡s rêÂ¡pido en las horas pico: dejar las refactorizaciones grandes o las tareas con varios agentes para fuera de ese horario rinde mêÂ¡s. Y el CLAUDE.md funciona bien como la "constituciêÂ³n" de tu forma de trabajar: guarda allêÂ­ las decisiones estables y evita volver a explicar lo mismo dos veces.</p>
-<p>Una consultora freelance que solo necesita dar formato a un documento sencillo ahorra tiempo usando el modelo mêÂ¡s rêÂ¡pido y reservando el mêÂ¡s costoso para decisiones que requieren un razonamiento profundo; el dueêÂ±o de un pequeêÂ±o negocio que evita enviar una tarea grande justo en la hora de mayor demanda nota que la sesiêÂ³n rinde mêÂ¡s.</p>
+<h2><span class="n">04</span> Cómo elegir la herramienta adecuada para cada tarea</h2>
+<p>No todas las tareas necesitan el modelo de IA más caro y potente. Un modelo más rápido y barato resuelve bien las tareas simples y repetitivas; el modelo estándar se encarga del trabajo diario; y el modelo más caro, lento y profundo vale la pena reservarlo solo para la planificación importante, de preferencia menos de una quinta parte de tu uso total. Los subagentes cuestan muchos más tokens que una sesión normal, porque cada uno empieza desde cero con el contexto completo; aun así, valen la pena para tareas puntuales y paralelas, sobre todo con un modelo más barato.</p>
+<p>También conviene entender que el consumo aumenta más rápido en las horas pico: dejar las refactorizaciones grandes o las tareas con varios agentes para fuera de ese horario rinde más. Y el CLAUDE.md funciona bien como la "constitución" de tu forma de trabajar: guarda allí las decisiones estables y evita volver a explicar lo mismo dos veces.</p>
+<p>Una consultora freelance que solo necesita dar formato a un documento sencillo ahorra tiempo usando el modelo más rápido y reservando el más costoso para decisiones que requieren un razonamiento profundo; el dueño de un pequeño negocio que evita enviar una tarea grande justo en la hora de mayor demanda nota que la sesión rinde más.</p>
 <div class="mobfig" data-mobfig="4"></div>
-<button class="readbtn" data-read="s4">marcar como leêÂ­do</button>
+<button class="readbtn" data-read="s4">marcar como leído</button>
 </section>
 <section class="step" data-fig="5" data-kind="fundamento">
-<h2><span class="n">05</span> El descuento que ya estêÂ¡s pagando sin saberlo</h2>
-<p>Hay un mecanismo llamado <span class="gterm" data-def="Guardar uma cêÂ³pia do que jêÂ¡ foi processado, pra reaproveitar depois por um preêÂ§o bem menor, em vez de reprocessar tudo de novo do zero." tabindex="0">cachêÂ© de prompt</span> detrêÂ¡s de buena parte del ahorro: los tokens reutilizados de esta manera cuestan solo el 10% del precio normal. En la suscripciêÂ³n comêÂºn, esta ventana de reutilizaciêÂ³n dura 1 hora: si pasas mêÂ¡s de una hora sin enviar un mensaje, la siguiente vez se vuelve a procesar toda la conversaciêÂ³n desde cero, al precio completo. Lo que interrumpe este descuento a mitad de camino: cambiar de modelo durante la misma sesiêÂ³n reinicia la reutilizaciêÂ³n, aunque sea solo para ahorrar en otro aspecto; es una compensaciêÂ³n consciente. Editar CLAUDE.md no interrumpe el descuento de inmediato, sino solo cuando la sesiêÂ³n realmente se reinicia.</p>
-<p>Tres hêÂ¡bitos cubren la mayorêÂ­a de los casos: no dejar una sesiêÂ³n pausada durante mêÂ¡s de una hora si no hace falta; limpiar o resumir cada vez que cambies de tema; y, para los documentos grandes que usas cada semana, guardarlos en un êÂºnico lugar de referencia en vez de volver a pegarlos en cada conversaciêÂ³n aislada.</p>
-<p>Una coordinadora de RR. HH. que sale a almorzar por mêÂ¡s de una hora y vuelve a la misma conversaciêÂ³n nota que la siguiente respuesta tarda mêÂ¡s y cuesta mêÂ¡s: es el descuento que estêÂ¡ venciendo. Un profesor que siempre usa el mismo plan de clase como referencia ahorra tiempo guardêÂ¡ndolo en un êÂºnico lugar de consulta, en vez de volver a pegarlo en cada conversaciêÂ³n nueva.</p>
+<h2><span class="n">05</span> El descuento que ya estás pagando sin saberlo</h2>
+<p>Hay un mecanismo llamado <span class="gterm" data-def="Guardar uma cópia do que já foi processado, pra reaproveitar depois por um preço bem menor, em vez de reprocessar tudo de novo do zero." tabindex="0">caché de prompt</span> detrás de buena parte del ahorro: los tokens reutilizados de esta manera cuestan solo el 10% del precio normal. En la suscripción común, esta ventana de reutilización dura 1 hora: si pasas más de una hora sin enviar un mensaje, la siguiente vez se vuelve a procesar toda la conversación desde cero, al precio completo. Lo que interrumpe este descuento a mitad de camino: cambiar de modelo durante la misma sesión reinicia la reutilización, aunque sea solo para ahorrar en otro aspecto; es una compensación consciente. Editar CLAUDE.md no interrumpe el descuento de inmediato, sino solo cuando la sesión realmente se reinicia.</p>
+<p>Tres hábitos cubren la mayoría de los casos: no dejar una sesión pausada durante más de una hora si no hace falta; limpiar o resumir cada vez que cambies de tema; y, para los documentos grandes que usas cada semana, guardarlos en un único lugar de referencia en vez de volver a pegarlos en cada conversación aislada.</p>
+<p>Una coordinadora de RR. HH. que sale a almorzar por más de una hora y vuelve a la misma conversación nota que la siguiente respuesta tarda más y cuesta más: es el descuento que está venciendo. Un profesor que siempre usa el mismo plan de clase como referencia ahorra tiempo guardándolo en un único lugar de consulta, en vez de volver a pegarlo en cada conversación nueva.</p>
 <div class="mobfig" data-mobfig="5"></div>
-<button class="readbtn" data-read="s5">marcar como leêÂ­do</button>
+<button class="readbtn" data-read="s5">marcar como leído</button>
 </section>
 <section class="step" data-fig="6" data-kind="fundamento">
-<h2><span class="n">06</span> Llegar al lêÂ­mite puede ser una buena seêÂ±al</h2>
-<p>Hay una forma mêÂ¡s justa de pensar en llegar al lêÂ­mite de uso: si ya practicas los hêÂ¡bitos de este mêÂ³dulo y aun asêÂ­ llegas al lêÂ­mite, eso no es necesariamente malo; es seêÂ±al de que estêÂ¡s usando la herramienta en serio y aprovechando su valor real, no desperdiciêÂ¡ndola. El problema casi nunca es êÂ«necesito un plan mêÂ¡s grandeêÂ»; por lo general, es higiene del contexto: dejar de reenviar la misma conversaciêÂ³n completa decenas de veces cuando podrêÂ­as enviar mucho menos, de forma mêÂ¡s concisa.</p>
-<div class="qanchor"><p>No se trata de saber mêÂ¡s. Se trata de adêÂ³nde va tu mano por reflejo cuando aparece la tarea.</p></div>
-<p>Este curso cubriêÂ³ los fundamentos, la estructura de proyectos, el segundo cerebro, los equipos de agentes, las automatizaciones y ahora la gestiêÂ³n de tokens: diez mêÂ³dulos que forman la base para que te conviertas en alguien que ya piensa con IA por defecto. La invitaciêÂ³n final es sencilla: sigue practicando, trata este recorrido como algo que nunca "termina" y ve construyendo tu propia forma de trabajar en torno a cuatro piezas: lo que guardas (contexto), lo que conectas en vivo (conexiones), lo que la IA puede hacer por ti (capacidades) y la frecuencia con la que repites este ciclo (frecuencia).</p>
-<p>Una profesora que aplique solo un hêÂ¡bito de este mêÂ³dulo por semana ya sentirêÂ¡ la diferencia en un mes; el dueêÂ±o de un pequeêÂ±o negocio que considera este aprendizaje como algo continuo, y no como algo "terminado" con un certificado, es quien realmente aprovecha todo lo que ofrece este curso.</p>
+<h2><span class="n">06</span> Llegar al límite puede ser una buena señal</h2>
+<p>Hay una forma más justa de pensar en llegar al límite de uso: si ya practicas los hábitos de este módulo y aun así llegas al límite, eso no es necesariamente malo; es señal de que estás usando la herramienta en serio y aprovechando su valor real, no desperdiciándola. El problema casi nunca es «necesito un plan más grande»; por lo general, es higiene del contexto: dejar de reenviar la misma conversación completa decenas de veces cuando podrías enviar mucho menos, de forma más concisa.</p>
+<div class="qanchor"><p>No se trata de saber más. Se trata de adónde va tu mano por reflejo cuando aparece la tarea.</p></div>
+<p>Este curso cubrió los fundamentos, la estructura de proyectos, el segundo cerebro, los equipos de agentes, las automatizaciones y ahora la gestión de tokens: diez módulos que forman la base para que te conviertas en alguien que ya piensa con IA por defecto. La invitación final es sencilla: sigue practicando, trata este recorrido como algo que nunca "termina" y ve construyendo tu propia forma de trabajar en torno a cuatro piezas: lo que guardas (contexto), lo que conectas en vivo (conexiones), lo que la IA puede hacer por ti (capacidades) y la frecuencia con la que repites este ciclo (frecuencia).</p>
+<p>Una profesora que aplique solo un hábito de este módulo por semana ya sentirá la diferencia en un mes; el dueño de un pequeño negocio que considera este aprendizaje como algo continuo, y no como algo "terminado" con un certificado, es quien realmente aprovecha todo lo que ofrece este curso.</p>
 <div class="mobfig" data-mobfig="6"></div>
-<button class="readbtn" data-read="s6">marcar como leêÂ­do</button>
+<button class="readbtn" data-read="s6">marcar como leído</button>
 </section>
 <section class="practice" data-mode="tarefa" data-practice="p1">
 <p class="pk">Practica ahora <span class="pcount">0/2 completados</span></p>
-<h3 class="ph">Descubre en quêÂ© se estêÂ¡n usando tus tokens y elimina el primer peso</h3>
-<p class="pgoal">Meta: ejecutar dos comandos de diagnêÂ³stico en tu sesiêÂ³n y aplicar 1 hêÂ¡bito de este mêÂ³dulo esta semana. ~10 min.</p>
-<p class="psafe">Nada de esto borra ni modifica nada: los comandos de abajo solo muestran informaciêÂ³n, no cambian tu sesiêÂ³n. êÂ¿No te gustêÂ³ el resultado? Solo vuelve a ejecutarlos cuando quieras.</p>
-<p>Escribe los dos comandos de abajo, uno a la vez, en la misma conversaciêÂ³n que ya tienes abierta con Claude Code.</p>
+<h3 class="ph">Descubre en qué se están usando tus tokens y elimina el primer peso</h3>
+<p class="pgoal">Meta: ejecutar dos comandos de diagnóstico en tu sesión y aplicar 1 hábito de este módulo esta semana. ~10 min.</p>
+<p class="psafe">Nada de esto borra ni modifica nada: los comandos de abajo solo muestran información, no cambian tu sesión. ¿No te gustó el resultado? Solo vuelve a ejecutarlos cuando quieras.</p>
+<p>Escribe los dos comandos de abajo, uno a la vez, en la misma conversación que ya tienes abierta con Claude Code.</p>
 <div class="pcodewrap"><button class="pcopy" type="button">copiar</button><pre class="pcode">/context
 /cost</pre></div>
 <ol class="psteps">
-<li><label><input data-ptask="1" type="checkbox"/> Ejecuta /context y revisa cuêÂ¡nto espacio de tu ventana ocupan el historial, las herramientas conectadas y los archivos cargados.</label></li>
-<li><label><input data-ptask="2" type="checkbox"/> Elige 1 hêÂ¡bito de este mêÂ³dulo (por ejemplo, limpiar la conversaciêÂ³n entre temas o desactivar una herramienta que no usas) y aplêÂ­calo esta semana.</label></li>
+<li><label><input data-ptask="1" type="checkbox"/> Ejecuta /context y revisa cuánto espacio de tu ventana ocupan el historial, las herramientas conectadas y los archivos cargados.</label></li>
+<li><label><input data-ptask="2" type="checkbox"/> Elige 1 hábito de este módulo (por ejemplo, limpiar la conversación entre temas o desactivar una herramienta que no usas) y aplícalo esta semana.</label></li>
 </ol>
-<p class="pdone">Acabas de hacer visible algo que estaba oculto: el primer paso para mantener cualquier sesiêÂ³n de IA ligera, econêÂ³mica y con mejores respuestas.</p>
+<p class="pdone">Acabas de hacer visible algo que estaba oculto: el primer paso para mantener cualquier sesión de IA ligera, económica y con mejores respuestas.</p>
 </section>
 </div>
 <aside class="rail"><div class="railsticky">
 <div class="figstage">
-<div class="fig on" data-cap="&lt;b&gt;Fig.&lt;/b&gt; cada mensagem relêÂª tudo desde o inêÂ­cio ê¢â¬â o custo cresce, nêÂ£o soma" data-fig="1"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<div class="fig on" data-cap="&lt;b&gt;Fig.&lt;/b&gt; cada mensagem relê tudo desde o início — o custo cresce, não soma" data-fig="1"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <line stroke="var(--line2)" stroke-width="1.5" x1="20" x2="200" y1="175" y2="175"></line>
 <rect height="10" stroke="var(--ink-soft)" stroke-width="2" width="16" x="30" y="165"></rect>
 <rect height="35" stroke="var(--ink-soft)" stroke-width="2" width="16" x="60" y="140"></rect>
@@ -134,7 +106,7 @@
 <text fill="var(--warm)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="128" y="188">msg 30</text>
 <text fill="var(--warm)" font-family="var(--mono)" font-size="8.5" text-anchor="middle" x="128" y="50">decenas de x</text>
 </svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; juntar pedidos numa mensagem sêÂ³ custa uma releitura, nêÂ£o trêÂªs" data-fig="2"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; juntar pedidos numa mensagem só custa uma releitura, não três" data-fig="2"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <rect height="20" rx="5" stroke="var(--line2)" stroke-width="1.5" width="70" x="30" y="40"></rect>
 <rect height="20" rx="5" stroke="var(--line2)" stroke-width="1.5" width="70" x="30" y="70"></rect>
 <rect height="20" rx="5" stroke="var(--line2)" stroke-width="1.5" width="70" x="30" y="100"></rect>
@@ -145,7 +117,7 @@
 <line stroke="var(--faint)" stroke-width="2" x1="36" x2="54" y1="141" y2="159"></line>
 <text fill="var(--faint)" font-family="var(--mono)" font-size="8" x="100" y="155">herramienta desactivada</text>
 </svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; um CLAUDE.md enxuto funciona como êÂ­ndice, nêÂ£o como enciclopêÂ©dia" data-fig="3"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; um CLAUDE.md enxuto funciona como índice, não como enciclopédia" data-fig="3"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <rect height="90" rx="6" stroke="var(--accent)" stroke-width="2.5" width="70" x="60" y="30"></rect>
 <line stroke="var(--accent)" stroke-width="1.5" x1="72" x2="118" y1="50" y2="50"></line>
 <line stroke="var(--accent)" stroke-width="1.5" x1="72" x2="118" y1="65" y2="65"></line>
@@ -157,23 +129,23 @@
 <line stroke="var(--line2)" stroke-dasharray="3 3" stroke-width="1.2" x1="95" x2="112" y1="120" y2="140"></line>
 <line stroke="var(--line2)" stroke-dasharray="3 3" stroke-width="1.2" x1="110" x2="177" y1="120" y2="140"></line>
 </svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; modelo rêÂ¡pido pro simples, padrêÂ£o pro trabalho, o mais caro sêÂ³ pra planejar fundo" data-fig="4"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; modelo rápido pro simples, padrão pro trabalho, o mais caro só pra planejar fundo" data-fig="4"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <circle cx="45" cy="130" r="16" stroke="var(--line2)" stroke-width="2"></circle>
-<text fill="var(--muted)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="45" y="160">rêÂ¡pido</text>
+<text fill="var(--muted)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="45" y="160">rápido</text>
 <circle cx="110" cy="110" r="26" stroke="var(--accent)" stroke-width="2.5"></circle>
-<text fill="var(--accent)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="110" y="160">estêÂ¡ndar</text>
+<text fill="var(--accent)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="110" y="160">estándar</text>
 <circle cx="185" cy="85" r="36" stroke="var(--warm)" stroke-width="2"></circle>
 <text fill="var(--warm)" font-family="var(--mono)" font-size="8" text-anchor="middle" x="185" y="145">~1/5 del uso</text>
 </svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; dentro de 1h, o token custa 10% do preêÂ§o ê¢â¬â depois disso, reprocessa tudo de novo" data-fig="5"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; dentro de 1h, o token custa 10% do preço — depois disso, reprocessa tudo de novo" data-fig="5"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <circle cx="80" cy="100" r="55" stroke="var(--accent)" stroke-width="2.5"></circle>
 <line stroke="var(--accent)" stroke-linecap="round" stroke-width="2.5" x1="80" x2="80" y1="100" y2="60"></line>
 <line stroke="var(--accent)" stroke-linecap="round" stroke-width="2.5" x1="80" x2="108" y1="100" y2="112"></line>
-<text fill="var(--accent)" font-family="var(--mono)" font-size="9" text-anchor="middle" x="80" y="170">1h êÂ· 10% del precio</text>
+<text fill="var(--accent)" font-family="var(--mono)" font-size="9" text-anchor="middle" x="80" y="170">1h · 10% del precio</text>
 <path d="M150 60 A40 40 0 1 1 149 140" fill="none" stroke="var(--warm)" stroke-dasharray="5 4" stroke-width="2"></path>
-<text fill="var(--warm)" font-family="var(--mono)" font-size="8" x="185" y="103">despuêÂ©s: 100%</text>
+<text fill="var(--warm)" font-family="var(--mono)" font-size="8" x="185" y="103">después: 100%</text>
 </svg></div>
-<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; contexto, conexêÂµes, capacidades, cadêÂªncia ê¢â¬â as 4 peêÂ§as que continuam depois do curso" data-fig="6"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
+<div class="fig" data-cap="&lt;b&gt;Fig.&lt;/b&gt; contexto, conexões, capacidades, cadência — as 4 peças que continuam depois do curso" data-fig="6"><svg aria-hidden="true" fill="none" viewbox="0 0 220 200">
 <circle cx="45" cy="60" r="16" stroke="var(--accent)" stroke-width="2.5"></circle>
 <text fill="var(--accent)" font-family="var(--mono)" font-size="7.5" text-anchor="middle" x="45" y="64">contexto</text>
 <circle cx="140" cy="50" r="16" stroke="var(--accent)" stroke-width="2.5"></circle>
@@ -188,47 +160,47 @@
 </div>
 <p class="railcap"></p>
 <div class="steps-ind"></div>
-<p class="sidenote">Resalta cualquier fragmento de esta clase para convertirlo en una tarjeta de repaso automêÂ¡tica; funciona en cualquier step.</p>
+<p class="sidenote">Resalta cualquier fragmento de esta clase para convertirlo en una tarjeta de repaso automática; funciona en cualquier step.</p>
 </div></aside>
 </div>
 <div class="fecho-wrap">
 <div class="recap-autor">
 <p class="rak">Resumen</p>
 <ul>
-<li>El costo de una conversaciêÂ³n con IA aumenta porque cada mensaje vuelve a leer todo desde el principio: no es una impresiêÂ³n tuya, es un efecto acumulativo real.</li>
-<li>Un puêÂ±ado de hêÂ¡bitos simples ê¢â¬â limpiar la conversaciêÂ³n entre temas, mantener el CLAUDE.md conciso, elegir el modelo adecuado para cada tarea ê¢â¬â resuelve la mayor parte del desperdicio, sin necesidad de nada avanzado.</li>
-<li>Llegar al lêÂ­mite no es un fallo si ya practicas buenos hêÂ¡bitos de contexto: es seêÂ±al de que estêÂ¡s aprovechando la herramienta.</li>
+<li>El costo de una conversación con IA aumenta porque cada mensaje vuelve a leer todo desde el principio: no es una impresión tuya, es un efecto acumulativo real.</li>
+<li>Un puñado de hábitos simples — limpiar la conversación entre temas, mantener el CLAUDE.md conciso, elegir el modelo adecuado para cada tarea — resuelve la mayor parte del desperdicio, sin necesidad de nada avanzado.</li>
+<li>Llegar al límite no es un fallo si ya practicas buenos hábitos de contexto: es señal de que estás aprovechando la herramienta.</li>
 </ul>
 </div>
 <div class="next-action">
-<p class="nak">Tu prêÂ³ximo paso</p>
-<p class="na-win">Acabas de hacer visible adêÂ³nde iban tus tokens y terminaste los diez mêÂ³dulos de este curso con una forma concreta de mantener todo ligero.</p>
-<p class="na-action">En los prêÂ³ximos 15 minutos, en tu trabajo de verdad: elige 1 hêÂ¡bito de este mêÂ³dulo, el mêÂ¡s fêÂ¡cil para ti, y aplêÂ­calo en la prêÂ³xima conversaciêÂ³n que abras con la IA.</p>
-<p class="na-hook">Este curso no tiene un capêÂ­tulo 11: el prêÂ³ximo capêÂ­tulo es tu rutina real. Vuelve a cualquier mêÂ³dulo cuando lo necesites y deja que cada semana convierta otra parte de tu trabajo en un sistema.</p>
+<p class="nak">Tu próximo paso</p>
+<p class="na-win">Acabas de hacer visible adónde iban tus tokens y terminaste los diez módulos de este curso con una forma concreta de mantener todo ligero.</p>
+<p class="na-action">En los próximos 15 minutos, en tu trabajo de verdad: elige 1 hábito de este módulo, el más fácil para ti, y aplícalo en la próxima conversación que abras con la IA.</p>
+<p class="na-hook">Este curso no tiene un capítulo 11: el próximo capítulo es tu rutina real. Vuelve a cualquier módulo cuando lo necesites y deja que cada semana convierta otra parte de tu trabajo en un sistema.</p>
 </div>
 </div>
-<nav class="lnav"><a href="#trilha">ê¢â Â recorrido</a><a href="#trilha">concluir ê¢Åâ ê¢â â</a></nav>
-<footer>MêÂ³dulo 10 êÂ· ARCKHÉ AI</footer>
+<nav class="lnav"><a href="#trilha">← recorrido</a><a href="#trilha">concluir ✓ →</a></nav>
+<footer>Módulo 10 · ARCKHÉ AI.CLUB PRO</footer>
 <script id="cards-10" type="application/json">
 [
-  {"front":"Sua conversa com a IA estêÂ¡ na mensagem 30 e parece mais lenta e mais cara que a mensagem 3. Por quêÂª?","back":"Cada mensagem nova relêÂª a conversa inteira desde o inêÂ­cio ê¢â¬â o custo êÂ© cumulativo, nêÂ£o linear. Em sessêÂµes longas, boa parte dos tokens gastos êÂ© sêÂ³ relendo histêÂ³rico antigo."},
-  {"front":"VocêÂª ficou 2 horas sem mandar mensagem numa sessêÂ£o e voltou. O que acontece com o preêÂ§o da prêÂ³xima mensagem?","back":"O desconto de reaproveitamento (cache) expira depois de 1 hora parado ê¢â¬â a prêÂ³xima mensagem reprocessa a conversa inteira do zero, no preêÂ§o cheio, em vez do desconto de uma resposta reaproveitada."},
-  {"front":"VocêÂª trocou de modelo mais caro pro mais barato no meio da mesma sessêÂ£o pra economizar. Isso tem um custo escondido ê¢â¬â qual?","back":"Trocar de modelo reinicia o desconto de reaproveitamento (cache), mesmo dentro da mesma sessêÂ£o ê¢â¬â êÂ© um trade-off consciente entre economizar no modelo e perder esse desconto."},
-  {"front":"VocêÂª segue as boas prêÂ¡ticas de token e mesmo assim bate no limite toda semana. Isso êÂ© sinal de desperdêÂ­cio?","back":"NêÂ£o necessariamente ê¢â¬â se a higiene de contexto jêÂ¡ estêÂ¡ sendo aplicada, bater no limite êÂ© sinal de que vocêÂª estêÂ¡ extraindo o valor real da ferramenta, nêÂ£o de que precisa de um plano maior."}
+  {"front":"Sua conversa com a IA está na mensagem 30 e parece mais lenta e mais cara que a mensagem 3. Por quê?","back":"Cada mensagem nova relê a conversa inteira desde o início — o custo é cumulativo, não linear. Em sessões longas, boa parte dos tokens gastos é só relendo histórico antigo."},
+  {"front":"Você ficou 2 horas sem mandar mensagem numa sessão e voltou. O que acontece com o preço da próxima mensagem?","back":"O desconto de reaproveitamento (cache) expira depois de 1 hora parado — a próxima mensagem reprocessa a conversa inteira do zero, no preço cheio, em vez do desconto de uma resposta reaproveitada."},
+  {"front":"Você trocou de modelo mais caro pro mais barato no meio da mesma sessão pra economizar. Isso tem um custo escondido — qual?","back":"Trocar de modelo reinicia o desconto de reaproveitamento (cache), mesmo dentro da mesma sessão — é um trade-off consciente entre economizar no modelo e perder esse desconto."},
+  {"front":"Você segue as boas práticas de token e mesmo assim bate no limite toda semana. Isso é sinal de desperdício?","back":"Não necessariamente — se a higiene de contexto já está sendo aplicada, bater no limite é sinal de que você está extraindo o valor real da ferramenta, não de que precisa de um plano maior."}
 ]
 </script>
 <!-- COMPLETUDE aula-10 | tipo=PRATICA | steps=6
   [OK] promise            .promise no cold-open (1)
-  [OK] why                .why apêÂ³s a promessa (1)
+  [OK] why                .why após a promessa (1)
   [OK] tempo              data-tempo no view + render no cold-open (1)
   [OK] exemplo-profissao  exemplo aplicado em 100% dos steps (6/6)
   [OK] apoio-visual       figura conceitual legendada em 100% dos steps (6/6)
   [OK] practice           .practice[data-mode] (exatamente 1)
-  [OK] psafe              .psafe dentro da prêÂ¡tica (1)
+  [OK] psafe              .psafe dentro da prática (1)
   [OK] pgoal-tempo        .pgoal com tempo declarado (1)
   [OK] recap-autor        .recap-autor no fecho (1)
   [OK] next-action        .next-action no fecho (1)
   [OK] cards              <script id="cards-10"> presente (1)
-  [OK] anti-duplicacao    nenhum cartêÂ£o repete ê¢â°Â¥6 palavras seguidas do recap; cartêÂµes sêÂ£o pergunta/decisêÂ£o/contraste/diagnêÂ³stico/aplicaêÂ§êÂ£o, nunca afirmaêÂ§êÂ£o
-  [N/A] teste-se-FUND     tipo=PRATICA: item nêÂ£o se aplica (sem teste-se nesta aula)
+  [OK] anti-duplicacao    nenhum cartão repete ≥6 palavras seguidas do recap; cartões são pergunta/decisão/contraste/diagnóstico/aplicação, nunca afirmação
+  [N/A] teste-se-FUND     tipo=PRATICA: item não se aplica (sem teste-se nesta aula)
 -->
