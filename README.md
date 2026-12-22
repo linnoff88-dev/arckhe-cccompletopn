@@ -1,27 +1,28 @@
-[![arckhe-cccompletopn — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-cccompletopn/)
-
 # arckhe-cccompletopn — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-cccompletopn](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-cccompletopn/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-cccompletopn/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-cccompletopn/](https://linnoff88-dev.github.io/arckhe-cccompletopn/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `assets/` | Conteúdo publicado |
-| `content/` | Conteúdo publicado |
-| `en/` | Conteúdo publicado |
-| `es/` | Conteúdo publicado |
-| `fragments/` | Conteúdo publicado |
-| `i18n/` | Conteúdo publicado |
+- `PLAN.md`
+- `assets`
+- `content`
+- `en`
+- `es`
+- `fragments`
+- `i18n`
+- `index.html`
 
-## Navegação
+## Na mesma família (N14)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-cccompletopn/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-cccompletopn)
+Outros projetos do núcleo **N14** — Claude Code / Codex (ferramentas e cursos):
+
+- [claude-code-2-na-pratica](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica/guia/)
+- [claude-gestor-agentes](https://linnoff88-dev.github.io/arckhe-claude-gestor-agentes/guia/)
+- [medidor-de-limite](https://linnoff88-dev.github.io/arckhe-medidor-de-limite/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-cccompletopn](https://github.com/linnoff88-dev/arckhe-cccompletopn)
+ARCKHÉ AI · [arckhe-cccompletopn](https://github.com/linnoff88-dev/arckhe-cccompletopn)
